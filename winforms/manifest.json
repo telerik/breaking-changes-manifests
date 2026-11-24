@@ -6,112 +6,315 @@
       "toVersion": "2026.4.1111",
       "file": "2026.3.1007-to-2026.4.1111.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "c3eb9351c5d8b0d267829e646b95369d8695c7e92407936da82a38a95a706c91"
+      "sha256": "c3eb9351c5d8b0d267829e646b95369d8695c7e92407936da82a38a95a706c91",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.3.1006",
+          "toVersion": "2026.4.1109"
+        }
+      ]
     },
     {
       "fromVersion": "2026.3.812",
       "toVersion": "2026.3.1007",
       "file": "2026.3.812-to-2026.3.1007.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "95507b1dcbb30a033f9af07cb3f3138f818563f8ddc5645a3aea175f6a0b6136"
+      "sha256": "95507b1dcbb30a033f9af07cb3f3138f818563f8ddc5645a3aea175f6a0b6136",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.3.810",
+          "toVersion": "2026.3.1006"
+        }
+      ]
     },
     {
       "fromVersion": "2026.2.702",
       "toVersion": "2026.3.812",
       "file": "2026.2.702-to-2026.3.812.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "842cf4a2070114fe5be715cf15800ae3477ccf1f6f19a18c2e8c8e200b023226"
+      "sha256": "842cf4a2070114fe5be715cf15800ae3477ccf1f6f19a18c2e8c8e200b023226",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.2.624",
+          "toVersion": "2026.3.810"
+        }
+      ]
     },
     {
       "fromVersion": "2026.2.520",
       "toVersion": "2026.2.702",
       "file": "2026.2.520-to-2026.2.702.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "9460aac2ece4525bdeb67656dab0f3a554df9948ac08de0cb2860b064c7ae7ea"
+      "sha256": "9460aac2ece4525bdeb67656dab0f3a554df9948ac08de0cb2860b064c7ae7ea",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.2.519",
+          "toVersion": "2026.2.624"
+        }
+      ]
     },
     {
       "fromVersion": "2026.1.415",
       "toVersion": "2026.2.520",
       "file": "2026.1.415-to-2026.2.520.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "d0744057e2eeb3b1ec3cad8a29d3055553f9e9100fc286eb6380d950ae8230da"
+      "sha256": "d0744057e2eeb3b1ec3cad8a29d3055553f9e9100fc286eb6380d950ae8230da",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.1.402",
+          "toVersion": "2026.2.519"
+        }
+      ]
     },
     {
       "fromVersion": "2026.1.210",
       "toVersion": "2026.1.415",
       "file": "2026.1.210-to-2026.1.415.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "ed8964a428d849de9b9e8892ae2f3439ee995495839b4b90e921c84e812e4bd1"
+      "sha256": "ed8964a428d849de9b9e8892ae2f3439ee995495839b4b90e921c84e812e4bd1",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.1.210",
+          "toVersion": "2026.1.402"
+        }
+      ]
     },
     {
       "fromVersion": "2025.4.1111",
       "toVersion": "2026.1.210",
       "file": "2025.4.1111-to-2026.1.210.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "4ee888b02c9d7fdc963f4ebe3a440cd10fd6c6f9ee0063b10e9f1e4b6373862c"
+      "sha256": "4ee888b02c9d7fdc963f4ebe3a440cd10fd6c6f9ee0063b10e9f1e4b6373862c",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2025.4.1104",
+          "toVersion": "2026.1.210"
+        }
+      ]
     },
     {
       "fromVersion": "2025.3.812",
       "toVersion": "2025.4.1111",
       "file": "2025.3.812-to-2025.4.1111.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "dee117ba9a273aecfd7cdbc8070c1e6e7facfc797f2f16820ce776c7630d9c76"
+      "sha256": "dee117ba9a273aecfd7cdbc8070c1e6e7facfc797f2f16820ce776c7630d9c76",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2025.3.806",
+          "toVersion": "2025.4.1104"
+        }
+      ]
     },
     {
       "fromVersion": "2025.2.520",
       "toVersion": "2025.3.812",
       "file": "2025.2.520-to-2025.3.812.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "e27f2148988ba3a65888d747ab4f18ff2bd52ba6bd45671d6036dc9cd69682e6"
+      "sha256": "e27f2148988ba3a65888d747ab4f18ff2bd52ba6bd45671d6036dc9cd69682e6",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2025.2.520",
+          "toVersion": "2025.3.806"
+        }
+      ]
     },
     {
       "fromVersion": "2025.1.211",
       "toVersion": "2025.2.520",
       "file": "2025.1.211-to-2025.2.520.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "45621a4725d74a1e87e39a069379b17f5d10472987ae669689be70fa2760e075"
+      "sha256": "45621a4725d74a1e87e39a069379b17f5d10472987ae669689be70fa2760e075",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2025.1.205",
+          "toVersion": "2025.2.520"
+        }
+      ]
     },
     {
       "fromVersion": "2024.4.1113",
       "toVersion": "2025.1.211",
       "file": "2024.4.1113-to-2025.1.211.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "5c2945943acd3567850dbfdc7c565448c39c9ffa8fbed7041330aa3e08324089"
+      "sha256": "5c2945943acd3567850dbfdc7c565448c39c9ffa8fbed7041330aa3e08324089",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2024.4.1106",
+          "toVersion": "2025.1.205"
+        }
+      ]
     },
     {
       "fromVersion": "2024.3.806",
       "toVersion": "2024.4.1113",
       "file": "2024.3.806-to-2024.4.1113.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "8aeed900705183f80449506ab25399b72fb366404c67a518815fe270e2b666ca"
+      "sha256": "8aeed900705183f80449506ab25399b72fb366404c67a518815fe270e2b666ca",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2024.3.806",
+          "toVersion": "2024.4.1106"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2024.2.514",
+      "toVersion": "2024.3.806",
+      "file": "2024.2.514-to-2024.3.806.json",
+      "commit": "",
+      "sha256": "ebdb932d3d10660cfd766bf12a61d04448a14f547b88b48ffb08ec582cebbd42",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2024.1.124",
+          "toVersion": "2024.3.806"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2024.1.130",
+      "toVersion": "2024.2.514",
+      "file": "2024.1.130-to-2024.2.514.json",
+      "commit": "",
+      "sha256": "b42667a04e2914d2066f93165ac2f37ee62f6e8a3a2f55a0b0f8b5cc6ff8e861"
     },
     {
       "fromVersion": "2023.3.1114",
       "toVersion": "2024.1.130",
       "file": "2023.3.1114-to-2024.1.130.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "f84c1e182c4a97d9e1f072d90882d7fc8fa599fb12195ed9ece56388441b25ec"
+      "sha256": "f84c1e182c4a97d9e1f072d90882d7fc8fa599fb12195ed9ece56388441b25ec",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2023.3.1106",
+          "toVersion": "2024.1.124"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2023.3.1010",
+      "toVersion": "2023.3.1114",
+      "file": "2023.3.1010-to-2023.3.1114.json",
+      "commit": "",
+      "sha256": "78c7754429d67511a42aeee73de0bb6818061a2acfd5b1d759694fa381f96127",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2023.2.713",
+          "toVersion": "2023.3.1106"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2023.2.718",
+      "toVersion": "2023.3.1010",
+      "file": "2023.2.718-to-2023.3.1010.json",
+      "commit": "",
+      "sha256": "005da2d5882f1506e89aae153d313ae87777d39b92e926bd126ce7624fd152d4"
+    },
+    {
+      "fromVersion": "2023.2.606",
+      "toVersion": "2023.2.718",
+      "file": "2023.2.606-to-2023.2.718.json",
+      "commit": "",
+      "sha256": "8b7b9329c11aa058b05c956b58eb6e8f7f5fe41b07e13113fe4ba63502809a82",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2023.2.519",
+          "toVersion": "2023.2.713"
+        }
+      ]
     },
     {
       "fromVersion": "2023.1.314",
       "toVersion": "2023.2.606",
       "file": "2023.1.314-to-2023.2.606.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "a503b00d8f770a5aa9ae5e9b754d5d0389631e73f893095838d0ae615b66f3ca"
+      "sha256": "a503b00d8f770a5aa9ae5e9b754d5d0389631e73f893095838d0ae615b66f3ca",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2023.1.307",
+          "toVersion": "2023.2.519"
+        }
+      ]
     },
     {
       "fromVersion": "2023.1.117",
       "toVersion": "2023.1.314",
       "file": "2023.1.117-to-2023.1.314.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "05f8a798b67d3a030155a540864f18e79d0c305afb98d43fb5f4a12ef33ae759"
+      "sha256": "05f8a798b67d3a030155a540864f18e79d0c305afb98d43fb5f4a12ef33ae759",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2023.1.104",
+          "toVersion": "2023.1.307"
+        }
+      ]
     },
     {
       "fromVersion": "2022.3.1109",
       "toVersion": "2023.1.117",
       "file": "2022.3.1109-to-2023.1.117.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "25e194ddb408608e2ed6b3a576fb8bbb6143cd3c8297941dc59ed36b8dc1578b"
+      "sha256": "25e194ddb408608e2ed6b3a576fb8bbb6143cd3c8297941dc59ed36b8dc1578b",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2022.3.1108",
+          "toVersion": "2023.1.104"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2022.3.921",
+      "toVersion": "2022.3.1109",
+      "file": "2022.3.921-to-2022.3.1109.json",
+      "commit": "",
+      "sha256": "17879904b4ef91439652b29877b610ccbdc15a42154c4a11eca9e0518c70a746",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2022.3.906",
+          "toVersion": "2022.3.1108"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2022.3.913",
+      "toVersion": "2022.3.921",
+      "file": "2022.3.913-to-2022.3.921.json",
+      "commit": "",
+      "sha256": "3434e0dafb2d2100debe1eafe9640b07943a620395594d75ac010550ab169bed"
+    },
+    {
+      "fromVersion": "2022.2.622",
+      "toVersion": "2022.3.913",
+      "file": "2022.2.622-to-2022.3.913.json",
+      "commit": "",
+      "sha256": "993cce9b427d2a73d3e3ace2db43152dfb3aa48a50257ec93958a055ec235014",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2022.2.428",
+          "toVersion": "2022.3.906"
+        }
+      ]
     },
     {
       "fromVersion": "2022.2.510",
@@ -125,7 +328,42 @@
       "toVersion": "2022.2.510",
       "file": "2022.1.222-to-2022.2.510.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "5c5ca3b0cce99b22f42d9425caa3f998707aae5a9be9b596b813ba128f39722f"
+      "sha256": "5c5ca3b0cce99b22f42d9425caa3f998707aae5a9be9b596b813ba128f39722f",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2022.1.217",
+          "toVersion": "2022.2.428"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2022.1.118",
+      "toVersion": "2022.1.222",
+      "file": "2022.1.118-to-2022.1.222.json",
+      "commit": "",
+      "sha256": "0cf3b206433ab8e5f0167430cd1635213e75aedc5c3681bae905f17da78df761",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2021.2.507",
+          "toVersion": "2022.1.217"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2021.3.1123",
+      "toVersion": "2022.1.118",
+      "file": "2021.3.1123-to-2022.1.118.json",
+      "commit": "",
+      "sha256": "9a0e08019dc7544fa6ba26cfd707e5dbba8c1664b1a04b55a18e0d48fcde66b8"
+    },
+    {
+      "fromVersion": "2021.3.1109",
+      "toVersion": "2021.3.1123",
+      "file": "2021.3.1109-to-2021.3.1123.json",
+      "commit": "",
+      "sha256": "e8484b56a11fb5e79f745e3a905a5c88ba70f0a0d3e19a53f7be3cc2ee4ce9d7"
     },
     {
       "fromVersion": "2021.3.914",
@@ -135,6 +373,13 @@
       "sha256": "cbf6cc80d8d3b098ebba3325fcfcd08de11dc470bbbd137accc4b40bb4107634"
     },
     {
+      "fromVersion": "2021.2.615",
+      "toVersion": "2021.3.914",
+      "file": "2021.2.615-to-2021.3.914.json",
+      "commit": "",
+      "sha256": "5c0c113922c8881b96b033d6842ff80bba9c8f8611e153c034368c9d85c5b75f"
+    },
+    {
       "fromVersion": "2021.2.511",
       "toVersion": "2021.2.615",
       "file": "2021.2.511-to-2021.2.615.json",
@@ -142,18 +387,81 @@
       "sha256": "b50b387b218dc21d3df41bedb2f80d724eb67159fc6f2eafa9590b4a4d79fc67"
     },
     {
+      "fromVersion": "2021.1.326",
+      "toVersion": "2021.2.511",
+      "file": "2021.1.326-to-2021.2.511.json",
+      "commit": "",
+      "sha256": "ca329883c9f0e995a426d5b8f5e5b76056ead122e56b7877cbc79103a875c748",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2021.1.322",
+          "toVersion": "2021.2.507"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2021.1.223",
+      "toVersion": "2021.1.326",
+      "file": "2021.1.223-to-2021.1.326.json",
+      "commit": "",
+      "sha256": "9454ad7d9bc5d4b3cf58ed77c2a3292534bcc2d3827c66df9c43953426d7575b",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2021.1.222",
+          "toVersion": "2021.1.322"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2021.1.204",
+      "toVersion": "2021.1.223",
+      "file": "2021.1.204-to-2021.1.223.json",
+      "commit": "",
+      "sha256": "428e74e47bf864505a01454d7d482479601459549473c7107efd464c2f630c9c",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2021.1.118",
+          "toVersion": "2021.1.222"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2021.1.122",
+      "toVersion": "2021.1.204",
+      "file": "2021.1.122-to-2021.1.204.json",
+      "commit": "",
+      "sha256": "712b46df6880a35dd2c04b73498bce1f4b4c4e31b0ffc7eca63a3b496b35751b"
+    },
+    {
       "fromVersion": "2020.3.1020",
       "toVersion": "2021.1.122",
       "file": "2020.3.1020-to-2021.1.122.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "5096246a03c481de4e9f08d0fa41c43879730242e88db9c10040589bf8a25d19"
+      "sha256": "5096246a03c481de4e9f08d0fa41c43879730242e88db9c10040589bf8a25d19",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2020.3.1019",
+          "toVersion": "2021.1.118"
+        }
+      ]
     },
     {
       "fromVersion": "2020.3.915",
       "toVersion": "2020.3.1020",
       "file": "2020.3.915-to-2020.3.1020.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "595859286f2ba0390fa13a2d019458a8d6f4c350ac09fada2ad9e0b850b2d553"
+      "sha256": "595859286f2ba0390fa13a2d019458a8d6f4c350ac09fada2ad9e0b850b2d553",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2020.1.109",
+          "toVersion": "2020.3.1019"
+        }
+      ]
     },
     {
       "fromVersion": "2020.2.616",
@@ -170,6 +478,13 @@
       "sha256": "d3c245d72ac856ac6bf9d6caa9d95b5d784cb58e7ce89c279f8e6f95badf9a07"
     },
     {
+      "fromVersion": "2020.1.218",
+      "toVersion": "2020.2.512",
+      "file": "2020.1.218-to-2020.2.512.json",
+      "commit": "",
+      "sha256": "6f57751237edd05307b28a1e60129ced42d827660ad18a6dbb00f2c876654a21"
+    },
+    {
       "fromVersion": "2020.1.113",
       "toVersion": "2020.1.218",
       "file": "2020.1.113-to-2020.1.218.json",
@@ -181,21 +496,84 @@
       "toVersion": "2020.1.113",
       "file": "2019.3.1022-to-2020.1.113.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "9f5713f2a5a343d5181dba37f68f830c57a928dd112b0d038c6d15c93d878b18"
+      "sha256": "9f5713f2a5a343d5181dba37f68f830c57a928dd112b0d038c6d15c93d878b18",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2019.3.1021",
+          "toVersion": "2020.1.109"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2019.3.917",
+      "toVersion": "2019.3.1022",
+      "file": "2019.3.917-to-2019.3.1022.json",
+      "commit": "",
+      "sha256": "9cd73e52cb37f81402ff77a10d6bb28349595208ece72811698ce7dc7ae156e8",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2019.3.903",
+          "toVersion": "2019.3.1021"
+        }
+      ]
     },
     {
       "fromVersion": "2019.2.618",
       "toVersion": "2019.3.917",
       "file": "2019.2.618-to-2019.3.917.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "400419b45ab5fa05821c6eb6e611ca312f39557ad35957989246dd3ab48f8c8e"
+      "sha256": "400419b45ab5fa05821c6eb6e611ca312f39557ad35957989246dd3ab48f8c8e",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2019.2.612",
+          "toVersion": "2019.3.903"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2019.2.508",
+      "toVersion": "2019.2.618",
+      "file": "2019.2.508-to-2019.2.618.json",
+      "commit": "",
+      "sha256": "2771941113ac77008bc8f0ef7ce7cfc3d50ed2bae95c36d83f0c6e4994ceada5",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2019.2.503",
+          "toVersion": "2019.2.612"
+        }
+      ]
     },
     {
       "fromVersion": "2019.1.219",
       "toVersion": "2019.2.508",
       "file": "2019.1.219-to-2019.2.508.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "534d87f17dff6f7781471ec8587a104169b8aef280407559628fe9072c68bf55"
+      "sha256": "534d87f17dff6f7781471ec8587a104169b8aef280407559628fe9072c68bf55",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2019.1.215",
+          "toVersion": "2019.2.503"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2019.1.117",
+      "toVersion": "2019.1.219",
+      "file": "2019.1.117-to-2019.1.219.json",
+      "commit": "",
+      "sha256": "b91e6b4cc584579616e1dd36523ad8edc631a4804ac492ff87568d5c57692dd4",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2018.2.620",
+          "toVersion": "2019.1.215"
+        }
+      ]
     },
     {
       "fromVersion": "2018.3.1016",
@@ -203,6 +581,13 @@
       "file": "2018.3.1016-to-2019.1.117.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
       "sha256": "7d65e0ec074f608e97e88cc9648871410616779b7cf176c634e6fd784db9443b"
+    },
+    {
+      "fromVersion": "2018.3.911",
+      "toVersion": "2018.3.1016",
+      "file": "2018.3.911-to-2018.3.1016.json",
+      "commit": "",
+      "sha256": "c209bb688c56d232beab03b5612c301113c49bab03b36ccaab8dded8c9350954"
     },
     {
       "fromVersion": "2018.2.621",
@@ -216,14 +601,35 @@
       "toVersion": "2018.2.621",
       "file": "2018.2.515-to-2018.2.621.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "b108ddaf59fcd2a22abb4fa20d7972dedca1f75beb1ce6ad2cc99715b7fe2237"
+      "sha256": "b108ddaf59fcd2a22abb4fa20d7972dedca1f75beb1ce6ad2cc99715b7fe2237",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2018.2.515",
+          "toVersion": "2018.2.620"
+        }
+      ]
     },
     {
       "fromVersion": "2018.1.220",
       "toVersion": "2018.2.515",
       "file": "2018.1.220-to-2018.2.515.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "668adc7184fb44ec446676083971d5f6ab024be8301778afab8b59a8c5cebcfd"
+      "sha256": "668adc7184fb44ec446676083971d5f6ab024be8301778afab8b59a8c5cebcfd",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2017.2.503",
+          "toVersion": "2018.2.515"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2018.1.116",
+      "toVersion": "2018.1.220",
+      "file": "2018.1.116-to-2018.1.220.json",
+      "commit": "",
+      "sha256": "b6e26b308d1bc1d40996831a8a84e3267b157f6fbda4629e276da7238a8b93d6"
     },
     {
       "fromVersion": "2017.3.1017",
@@ -240,18 +646,39 @@
       "sha256": "58f47a0872d899d36c8c0ec39893dd2bf31bba17ae5a23ade44b92214afcb14e"
     },
     {
+      "fromVersion": "2017.2.613",
+      "toVersion": "2017.3.912",
+      "file": "2017.2.613-to-2017.3.912.json",
+      "commit": "",
+      "sha256": "de1fbd73d7b248bf7cdccb0044440aed369be76b4d21cae1e7934025366cf4cb"
+    },
+    {
       "fromVersion": "2017.2.502",
       "toVersion": "2017.2.613",
       "file": "2017.2.502-to-2017.2.613.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "883802cd526a95b1d30b5a9bc7b454f165db5f678c84cfb1e1f7a31fb628e0fd"
+      "sha256": "883802cd526a95b1d30b5a9bc7b454f165db5f678c84cfb1e1f7a31fb628e0fd",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2017.1.222",
+          "toVersion": "2017.2.503"
+        }
+      ]
     },
     {
       "fromVersion": "2017.1.221",
       "toVersion": "2017.2.502",
       "file": "2017.1.221-to-2017.2.502.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "d742baef458dd8f3ebf170a88c6e94dfcc8732b48f5363890bd9f1237ff5708d"
+      "sha256": "d742baef458dd8f3ebf170a88c6e94dfcc8732b48f5363890bd9f1237ff5708d",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2016.2.503",
+          "toVersion": "2017.1.222"
+        }
+      ]
     },
     {
       "fromVersion": "2017.1.117",
@@ -282,18 +709,39 @@
       "sha256": "2914d5c043dcc80c623e19308c210deb9ebcea6651992b032f6ec0ed4a3f922e"
     },
     {
+      "fromVersion": "2016.2.503",
+      "toVersion": "2016.2.608",
+      "file": "2016.2.503-to-2016.2.608.json",
+      "commit": "",
+      "sha256": "f5a9f637f730ca67256cd40e51571cdc1bf5a9d5fcdba2e052fc308e89659200"
+    },
+    {
       "fromVersion": "2016.1.216",
       "toVersion": "2016.2.503",
       "file": "2016.1.216-to-2016.2.503.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "d8c000237e30c072bfa0146d86606085666823fce160b6e79b9eb5dad8889c4d"
+      "sha256": "d8c000237e30c072bfa0146d86606085666823fce160b6e79b9eb5dad8889c4d",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2016.1.216",
+          "toVersion": "2016.2.503"
+        }
+      ]
     },
     {
       "fromVersion": "2016.1.112",
       "toVersion": "2016.1.216",
       "file": "2016.1.112-to-2016.1.216.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "94acd4715db17401a9585a0a7120374d7c5eaec1602954e3aa6ddb4db725d0ab"
+      "sha256": "94acd4715db17401a9585a0a7120374d7c5eaec1602954e3aa6ddb4db725d0ab",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2015.2.623",
+          "toVersion": "2016.1.216"
+        }
+      ]
     },
     {
       "fromVersion": "2015.3.1104",
@@ -301,6 +749,13 @@
       "file": "2015.3.1104-to-2016.1.112.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
       "sha256": "871ca41eab35030305599f5f10e0272ba3c3b8916ae233aa104a80707493396e"
+    },
+    {
+      "fromVersion": "2015.3.930",
+      "toVersion": "2015.3.1104",
+      "file": "2015.3.930-to-2015.3.1104.json",
+      "commit": "",
+      "sha256": "be4dead9f9c6f15fa440c15d394381d76caf263aef5e569e4e4c9950330acc4f"
     },
     {
       "fromVersion": "2015.2.728",
@@ -321,7 +776,28 @@
       "toVersion": "2015.2.623",
       "file": "2015.1.331-to-2015.2.623.json",
       "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
-      "sha256": "32c0197eae590841bd44e44fefa596eef00614bad10c5add17986e14328fb121"
+      "sha256": "32c0197eae590841bd44e44fefa596eef00614bad10c5add17986e14328fb121",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2015.1.331",
+          "toVersion": "2015.2.623"
+        }
+      ]
+    },
+    {
+      "fromVersion": "2015.1.225",
+      "toVersion": "2015.1.331",
+      "file": "2015.1.225-to-2015.1.331.json",
+      "commit": "",
+      "sha256": "85f8b1d2c0f75d36fc7d2648b3f2f973c5f1030ae8da101b7856f56c495d1c48",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2015.1.225",
+          "toVersion": "2015.1.331"
+        }
+      ]
     }
   ]
 }
