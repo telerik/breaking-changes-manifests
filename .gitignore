@@ -1,0 +1,11 @@
+# Visual Studio workspace files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build and test output
+**/bin/
+**/obj/
+TestResults/
