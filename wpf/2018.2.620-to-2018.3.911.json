@@ -1,0 +1,66 @@
+{
+  "fromVersion": "2018.2.620",
+  "toVersion": "2018.3.911",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "DirectoryInfoWrapper",
+      "Member": "ChildDirectories",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is moved to the new parent class DirectoryBaseWrapper."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "DirectoryInfoWrapper",
+      "Member": "Children",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is moved to the new parent class DirectoryBaseWrapper."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "DirectoryInfoWrapper",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is moved to the new parent class DirectoryBaseWrapper."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SearchFilterDescriptorsManager",
+      "Member": "Columns",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The Columns property is moved to GridViewSearchFilterDescriptorsManager."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Field",
+      "Member": "BeginInit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method is used only by XamlFormatProvider. It doesn't affect the end result and shouldn't be used by customer code."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Field",
+      "Member": "EndInit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method is used only by XamlFormatProvider. It doesn't affect the end result and shouldn't be used by customer code."
+    }
+  ]
+}

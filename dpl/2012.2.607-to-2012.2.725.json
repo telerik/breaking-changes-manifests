@@ -1,0 +1,316 @@
+{
+  "fromVersion": "2012.2.607",
+  "toVersion": "2012.2.725",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FormatProviderSettingsTypeConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'FormatProviderSettingsTypeConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "CanConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "The method 'CanConvertFrom' removed from 'FormatProviderSettingsTypeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "CanConvertTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "The method 'CanConvertTo' removed from 'FormatProviderSettingsTypeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, CultureInfo, Object)",
+      "New": "",
+      "Message": "The method 'ConvertFrom' removed from 'FormatProviderSettingsTypeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Extensions",
+      "Member": "Center",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect)",
+      "New": "",
+      "Message": "The method 'Center' removed from 'Extensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Extensions",
+      "Member": "EnumerateChildrenOfType<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The method 'EnumerateChildrenOfType<T>' removed from 'Extensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Extensions",
+      "Member": "FindElement<T1, T2>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, T2, CompareDelegate`2)",
+      "New": "",
+      "Message": "The method 'FindElement<T1, T2>' removed from 'Extensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Extensions",
+      "Member": "Transform",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point, Matrix)",
+      "New": "",
+      "Message": "The method 'Transform' removed from 'Extensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Helper",
+      "Member": "EnumTryParse<TEnum>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, TEnum&, Boolean)",
+      "New": "",
+      "Message": "The method 'EnumTryParse<TEnum>' removed from 'Helper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Helper",
+      "Member": "UnboxDouble",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'UnboxDouble' removed from 'Helper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Helper",
+      "Member": "UnboxInt",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'UnboxInt' removed from 'Helper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "InstantLoadProperty<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PdfContentManager)",
+      "New": "",
+      "Message": "Constructor of 'InstantLoadProperty<T>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "InstantLoadProperty<T>",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'InstantLoadProperty<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "InstantLoadProperty<T>",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "The method 'SetValue' removed from 'InstantLoadProperty<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "LoadOnDemandProperty<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PdfContentManager)",
+      "New": "",
+      "Message": "Constructor of 'LoadOnDemandProperty<T>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "LoadOnDemandProperty<T>",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'LoadOnDemandProperty<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "LoadOnDemandProperty<T>",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "The method 'SetValue' removed from 'LoadOnDemandProperty<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfClassAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PdfClassAttribute' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfClassAttribute",
+      "Member": "Subtype",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Subtype' removed from 'PdfClassAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfClassAttribute",
+      "Member": "Type",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Type' removed from 'PdfClassAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PdfPropertyAttribute' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": "Converter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Converter' removed from 'PdfPropertyAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": "IsInheritable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsInheritable' removed from 'PdfPropertyAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": "IsMultipleProperties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsMultipleProperties' removed from 'PdfPropertyAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": "IsRequired",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsRequired' removed from 'PdfPropertyAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'PdfPropertyAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfPropertyAttribute",
+      "Member": "State",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'State' removed from 'PdfPropertyAttribute'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PdfSettings' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfSettings",
+      "Member": "PdfHeader",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PdfHeader' removed from 'PdfSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextSelection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(TextDocument)",
+      "New": "",
+      "Message": "Constructor of 'TextSelection' removed. Use the parameterless constructor or a static factory method instead."
+    }
+  ]
+}

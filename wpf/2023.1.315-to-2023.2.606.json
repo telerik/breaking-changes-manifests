@@ -1,0 +1,56 @@
+{
+  "fromVersion": "2023.1.315",
+  "toVersion": "2023.2.606",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentViewerBase",
+      "Member": "DefaultFormatProviderSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentStreamSource",
+      "Member": "OnException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use DocumentUnhandledException event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentStreamSourceConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, CultureInfo, Object, FormatProviderSettings)",
+      "New": "",
+      "Message": "Use ConvertFrom(ITypeDescriptorContext context, System.Globalization.CultureInfo culture, object value, PdfImportSettings settings) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PdfDocumentSource",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Uri, FormatProviderSettings)",
+      "New": "",
+      "Message": "Use PdfDocumentSource(Uri uri, PdfImportSettings settings) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PdfDocumentSource",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Stream, FormatProviderSettings)",
+      "New": "",
+      "Message": "Use PdfDocumentSource(Stream stream, PdfImportSettings settings) instead."
+    }
+  ]
+}

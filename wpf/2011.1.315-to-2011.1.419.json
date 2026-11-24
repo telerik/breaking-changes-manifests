@@ -1,0 +1,496 @@
+{
+  "fromVersion": "2011.1.315",
+  "toVersion": "2011.1.419",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataForm",
+      "Member": "IsEmpty",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsEmpty' removed from 'RadDataForm'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataForm",
+      "Member": "Mode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Mode' removed from 'RadDataForm'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "FirstLevelItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FirstLevelItems' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "FirstLevelItemsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FirstLevelItemsProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "SecondLevelItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SecondLevelItems' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "SecondLevelItemsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SecondLevelItemsProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapModeChangedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'MapModeChangedEventArgs' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapModeChangedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'MapModeChangedEventArgs' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapModeChangedEventArgs",
+      "Member": "NewIsLabelVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'NewIsLabelVisible' removed from 'MapModeChangedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapModeChangedEventArgs",
+      "Member": "NewMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'NewMode' removed from 'MapModeChangedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapModeChangedEventArgs",
+      "Member": "OldIsLabelVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OldIsLabelVisible' removed from 'MapModeChangedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapModeChangedEventArgs",
+      "Member": "OldMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OldMode' removed from 'MapModeChangedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "SelectionTimeBarPanel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SelectionTimeBarPanel' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "SelectionTimeBarPanel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SelectionTimeBarPanel' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "SelectionTimeBarPanel",
+      "Member": "ArrangeOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "The method 'ArrangeOverride' removed from 'SelectionTimeBarPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "SelectionTimeBarPanel",
+      "Member": "MeasureOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "The method 'MeasureOverride' removed from 'SelectionTimeBarPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarPanelBase",
+      "Member": "PeriodEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PeriodEnd' removed from 'TimeBarPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarPanelBase",
+      "Member": "PeriodStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PeriodStart' removed from 'TimeBarPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarPanelBase",
+      "Member": "PixelsPerTick",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PixelsPerTick' removed from 'TimeBarPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarPanelBase",
+      "Member": "VisiblePeriodEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VisiblePeriodEnd' removed from 'TimeBarPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarPanelBase",
+      "Member": "VisiblePeriodStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VisiblePeriodStart' removed from 'TimeBarPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSelectionChangedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadSelectionChangedEventArgs' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSelectionChangedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RoutedEvent, Object, IList, IList)",
+      "New": "",
+      "Message": "Constructor of 'RadSelectionChangedEventArgs' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSelectionChangedEventArgs",
+      "Member": "AddedItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AddedItems' removed from 'RadSelectionChangedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSelectionChangedEventArgs",
+      "Member": "RemovedItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RemovedItems' removed from 'RadSelectionChangedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "IsAutoGenerated",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsAutoGenerated' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedInputBase",
+      "Member": "DisplayErrorMessagePropertyKey",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DisplayErrorMessagePropertyKey' removed from 'RadMaskedInputBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RadRichTextBoxStatusBar",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'RadRichTextBoxStatusBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "LayoutModeSelector",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'LayoutModeSelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "NonLinearSlider",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'NonLinearSlider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "PercentComboBox",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'PercentComboBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ZoomController",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'ZoomController'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "ComputedHorizontalScrollBarVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ComputedHorizontalScrollBarVisibility' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "ComputedVerticalScrollBarVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ComputedVerticalScrollBarVisibility' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "CurrentOccurrence",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentOccurrence' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "GroupIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GroupIndex' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "ItemIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ItemIndex' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "ScheduleView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ScheduleView' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutUtils",
+      "Member": "ExpandRegionsToFillBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RectangleF, AnchorStyles, RectangleF&, RectangleF&)",
+      "New": "",
+      "Message": "The method 'ExpandRegionsToFillBounds' removed from 'LayoutUtils'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IWordDictionary",
+      "Member": "DataChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DataChanged' removed from 'IWordDictionary'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CommentPaneLayout",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'CommentPaneLayout' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CommentPaneLayout",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'CommentPaneLayout' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CommentPaneLayout",
+      "Member": "InvalidateMeasure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvalidateMeasure' removed from 'CommentPaneLayout'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CommentPaneLayout",
+      "Member": "Measure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, SizeF, PointF, Padding)",
+      "New": "",
+      "Message": "Method 'Measure' removed from 'CommentPaneLayout'. Use the updated layout/measurement API."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellWEBordersResizeDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableCellWEBordersResizeDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellWEBordersResizeDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument, Action`5, UIElementPool)",
+      "New": "",
+      "Message": "Constructor of 'TableCellWEBordersResizeDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellWEBordersResizeDecoration",
+      "Member": "ReleasePooledUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ReleasePooledUIElementOverride' removed from 'TableCellWEBordersResizeDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellWEBordersResizeDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'TableCellWEBordersResizeDecoration'. Check the updated API for a replacement."
+    }
+  ]
+}

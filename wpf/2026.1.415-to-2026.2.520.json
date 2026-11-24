@@ -1,0 +1,436 @@
+{
+  "fromVersion": "2026.1.415",
+  "toVersion": "2026.2.520",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "ToolBarCommandTemplateSelector",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToolBarCommandTemplateSelector' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "ToolBarCommandTemplate",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToolBarCommandTemplate' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "ToolBarCommands",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToolBarCommands' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "IsToolBarOpen",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsToolBarOpen' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "ToolBarCommandsProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToolBarCommandsProperty' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "ToolBarCommandTemplateSelectorProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToolBarCommandTemplateSelectorProperty' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "ToolBarCommandTemplateProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToolBarCommandTemplateProperty' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ConversationalUI.dll",
+      "Type": "RadChat",
+      "Member": "IsToolBarOpenProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsToolBarOpenProperty' removed from RadChat. The toolbar API has been redesigned. See the updated RadChat documentation for new toolbar customization."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TokenTypes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Json.Token.TokenTypes",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'TokenTypes' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseError",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseError",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseError' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseErrorNotFound",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseErrorNotFound",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseErrorNotFound' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseErrorNotSetup",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseErrorNotSetup",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseErrorNotSetup' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseExpiredSubscription",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseExpiredSubscription",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseExpiredSubscription' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseExpiredTrial",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseExpiredTrial",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseExpiredTrial' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseForTesting",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseForTesting",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseForTesting' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseGracePeriodSubscription",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseGracePeriodSubscription",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseGracePeriodSubscription' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseInvalidPerpetual",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseInvalidPerpetual",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseInvalidPerpetual' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseKeyFileErrorForProducts",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseKeyFileErrorForProducts",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseKeyFileErrorForProducts' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseOKPerpetual",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseOKPerpetual",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseOKPerpetual' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseOKSubscription",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseOKSubscription",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseOKSubscription' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseOKTrial",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.LicenseOKTrial",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseOKTrial' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "NoLicenseKeyFileForProducts",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.NoLicenseKeyFileForProducts",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'NoLicenseKeyFileForProducts' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "NoTelerikProducts",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.NoTelerikProducts",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'NoTelerikProducts' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ProductLicenseStatus",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.LicenseStatus.ProductLicenseStatus",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'ProductLicenseStatus' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "IStructuredLog",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.TextLogging.IStructuredLog",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'IStructuredLog' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Verbosity",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Status.TextLogging.Verbosity",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'Verbosity' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicenseUsedArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Licensing.Tasks.LicensingTelemetry.LicenseUsedArgs",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'LicenseUsedArgs' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSpeechToTextButton",
+      "Member": "ToolTipStates",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "System.Collections.Generic.IList<Telerik.SpeechRecognizer.SpeechRecognizerState> ToolTipStates { get; }",
+      "New": "System.Collections.Generic.IList<Telerik.SpeechRecognizer.SpeechRecognizerState> ToolTipStates { get; set; }",
+      "Message": "Property 'ToolTipStates' on 'RadSpeechToTextButton' now has a public setter. No action needed for read-only usage."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "GenerateExport",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Controls.Pivot.Export.PivotExportModel GenerateExport(bool ignoreCollapsedGroups)",
+      "New": "Telerik.Windows.Controls.Pivot.Export.PivotExportModel GenerateExport(bool ignoreCollapsedGroups, bool includeValueFormatting = true)",
+      "Message": "Signature of 'GenerateExport' on 'RadPivotGrid' changed from 'Telerik.Windows.Controls.Pivot.Export.PivotExportModel GenerateExport(bool ignoreCollapsedGroups)' to 'Telerik.Windows.Controls.Pivot.Export.PivotExportModel GenerateExport(bool ignoreCollapsedGroups, bool includeValueFormatting = true)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "NullToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.FieldList.Editing.NullToVisibilityConverter",
+      "New": "",
+      "Message": "Type 'NullToVisibilityConverter' removed from this assembly. Use a local implementation or the converter from Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "NullToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.NullToVisibilityConverter",
+      "New": "",
+      "Message": "Type 'NullToVisibilityConverter' removed from this assembly. Use a local implementation or the converter from Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateEntryFromFile",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateEntryFromFile' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateEntryFromFile",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateEntryFromFile' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateEntryFromFile",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateEntryFromFile' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateFromDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateFromDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateFromDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateFromDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateFromDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateFromDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "CreateFromDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'CreateFromDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "ExtractToDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'ExtractToDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "ExtractToDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'ExtractToDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "ExtractToDirectory",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'ExtractToDirectory' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "ExtractToFile",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'ExtractToFile' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.Extensions.dll",
+      "Type": "ZipFile",
+      "Member": "ExtractToFile",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Overload 'ExtractToFile' removed from ZipFile. Use remaining overloads with explicit parameters or System.IO.Compression equivalents."
+    }
+  ]
+}

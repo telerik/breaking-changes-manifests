@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2026.3.812",
+  "toVersion": "2026.3.1007",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "OpenStreetOsmarenderSource",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.Map.OpenStreetOsmarenderSource",
+      "New": "",
+      "Message": "Type 'OpenStreetOsmarenderSource' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ZipCompression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Media.Imaging.Zip.ZipCompression",
+      "New": "",
+      "Message": "Type 'ZipCompression' has been removed."
+    }
+  ]
+}

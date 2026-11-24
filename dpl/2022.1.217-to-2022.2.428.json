@@ -1,0 +1,196 @@
+{
+  "fromVersion": "2022.1.217",
+  "toVersion": "2022.2.428",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ConditionalFormatting' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DataBarAxisPosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DataBarAxisPosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataBarAxisPosition' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IconDefinition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IconDefinition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'IconDefinition' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PresetIconSet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PresetIconSet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PresetIconSet' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ConditionalFormattingRule)",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": "CellRanges",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": "Resolve",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": "Rule",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConditionalFormatting",
+      "Member": "Worksheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IconDefinition",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PresetIconSet, Int32)",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IconDefinition",
+      "Member": "IconSet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IconDefinition",
+      "Member": "Index",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type is moved to Telerik.Windows.Documents.Spreadsheet.Model.ConditionalFormattings namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DataBarRule",
+      "Member": "AxisPosiiton",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The correct property is AxisPosition. Use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FormulaRule",
+      "Member": "Resolve",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Method is removed, use ConditionalFormatting.Resolve (of the parent formatting) instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IconSetRule",
+      "Member": "IsReversed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now read-only. Value should be passed through the constructor."
+    }
+  ]
+}

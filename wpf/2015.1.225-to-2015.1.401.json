@@ -1,0 +1,366 @@
+{
+  "fromVersion": "2015.1.225",
+  "toVersion": "2015.1.401",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "Culture",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "ExportDefaultStyles",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "Items",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "ShowColumnFooters",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "ShowColumnHeaders",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentExportOptions",
+      "Member": "ShowGroupFooters",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentVisualExportParameters",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentVisualExportParameters is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentVisualExportParameters",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentVisualExportParameters is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDocumentVisualExportParameters",
+      "Member": "Style",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewDocumentVisualExportParameters is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewPdfExportOptions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewPdfExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewPdfExportOptions",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewPdfExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewPdfExportOptions",
+      "Member": "PageOrientation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, GridViewPdfExportOptions is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "CellBorders",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "Fill",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "FontFamily",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "ForeColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "Format",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "HorizontalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "Indent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "IsBold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "IsItalic",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "IsLocked",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "IsWrapped",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "StyleName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "Underline",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "CellSelectionStyle",
+      "Member": "VerticalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 SP1, CellSelectionStyle is moved to Telerik.Windows.Controls.GridView.Export.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "ExportToPdf",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream)",
+      "New": "",
+      "Message": "With Q1 2015 SP1, method is moved to GridViewDataControlExportExtensions.ExportToPdf"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "ExportToPdf",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream)",
+      "New": "",
+      "Message": "With Q1 2015 SP1, method is moved to GridViewDataControlExportExtensions.ExportToPdf"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "ExportToXlsx",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream)",
+      "New": "",
+      "Message": "With Q1 2015 SP1, method is moved to GridViewDataControlExportExtensions.ExportToXlsx"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "ExportToXlsx",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream)",
+      "New": "",
+      "Message": "With Q1 2015 SP1, method is moved to GridViewDataControlExportExtensions.ExportToXlsx"
+    }
+  ]
+}

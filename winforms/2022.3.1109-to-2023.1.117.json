@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2022.3.1109",
+  "toVersion": "2023.1.117",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "WordWrapMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Removed unused enum. Use IsWordWrapEnabled property of RadSyntaxEditor to activate or stop text wrapping."
+    }
+  ]
+}

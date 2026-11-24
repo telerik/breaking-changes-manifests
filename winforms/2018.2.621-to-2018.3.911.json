@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2018.2.621",
+  "toVersion": "2018.3.911",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "Field",
+      "Member": "BeginInit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'BeginInit' has been removed from 'Field'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "Field",
+      "Member": "EndInit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'EndInit' has been removed from 'Field'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatMediaMessage",
+      "Member": "UserData",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UserData' has been removed from 'ChatMediaMessage'."
+    }
+  ]
+}

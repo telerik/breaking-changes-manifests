@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2018.3.1016",
+  "toVersion": "2019.1.117",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RichTextEditorQuickAccessToolbarButtonElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadButtonElement instead."
+    }
+  ]
+}

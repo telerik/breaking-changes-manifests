@@ -1,0 +1,1286 @@
+{
+  "fromVersion": "2010.1.309",
+  "toVersion": "2010.1.421",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "Axis",
+      "Member": "DefaultFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the DefaultLabelFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "AxisY",
+      "Member": "AutoScale",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the AutoRange property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BaseChartItem",
+      "Member": "ChartItemClickEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Please use the ItemClickEvent event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BaseChartItem",
+      "Member": "PreviewChartItemClickEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Please use the PreviewItemClickEvent event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BaseFormattableData",
+      "Member": "GetStandardFormattedValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CultureInfo)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BaseSeriesAggregator",
+      "Member": "Range",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BrushMapping",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "BrushMapping class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BrushMapping",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "BrushMapping class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BrushMapping",
+      "Member": "Build",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IKeyIndexValueProvider, Int32)",
+      "New": "",
+      "Message": "BrushMapping class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "CameraExtension",
+      "Member": "AutoZoomEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted after being obsoleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ChartArea",
+      "Member": "ChartItemClick",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Please use the ItemClickEvent event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ColorHSB",
+      "Member": "FromHSB",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Double)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "DataPoint",
+      "Member": "GetStandardFormattedValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CultureInfo)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "DataSeries",
+      "Member": "Label",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the LegendLabel property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "IFormattableData",
+      "Member": "GetStandardFormattedValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CultureInfo)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ISeriesAggregator",
+      "Member": "Range",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ISeriesDefinition",
+      "Member": "DefaultFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the ItemLabelFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ISeriesDefinition",
+      "Member": "DefaultLabelFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the ItemLabelFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ISeriesDefinition",
+      "Member": "ToolTipFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the ItemToolTipFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ResourceHelper",
+      "Member": "SeriesBaseStyles",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constant is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ResourceHelper",
+      "Member": "SeriesStyleMappings",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constant is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ResourceHelper",
+      "Member": "SeriesStyleResources",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constant is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ResourceHelper",
+      "Member": "StyleBuilderData",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constant is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "SeriesDefinition",
+      "Member": "DefaultFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the ItemLabelFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "SeriesDefinition",
+      "Member": "DefaultLabelFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the ItemLabelFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "SeriesDefinition",
+      "Member": "ToolTipFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the ItemToolTipFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "SeriesMapping",
+      "Member": "Label",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please use the LegendLabel property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateAdjacent>d__9",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateAdjacent>d__9",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateAdjacent>d__9",
+      "Member": "<i>5__a",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateAdjacent>d__9",
+      "Member": "<j>5__b",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<c>5__2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<i>5__1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<j>5__3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<left>5__5",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<r>5__4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "<EvaluateIntersections>d__0",
+      "Member": "<right>5__6",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": "Add",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Rect)",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": "EvaluateAdjacent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": "EvaluateIntersections",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ConflictMap",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of ConflictMap.cs is changed to Telerik.Windows.Controls.Charting.LabelPositioning."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": "EvaluateNonOverlappingSet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": "EvaluateOverlappingSet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IList`1, IList`1)",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ReductionGraph",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "MinimalOverlapping",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "MinimalOverlapping",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ReductionGraph)",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "MinimalOverlapping",
+      "Member": "EvaluateOverlappingSet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "MinimalOverlapping",
+      "Member": "LabelIndexes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "MinimalOverlapping",
+      "Member": "PlacedLabels",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "Reduction",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "Reduction",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ReductionGraph)",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "Reduction",
+      "Member": "EvaluateNonOverlappingSet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "Reduction",
+      "Member": "IsEmpty",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.SmartLabels",
+      "Type": "Reduction",
+      "Member": "Reset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ReductionGraph class is deleted. Please use ConflictGraph instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.DependencyObjectExtensions, Telerik.Windows.Controls.ParentOfTypeExtensions or Telerik.Windows.Controls.ChildrenOfTypeExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<child>5__4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<i>5__3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<item>5__2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<itemsToProcess>5__1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<typedChild>5__5",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "FindChildByType<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "GetVisualParent<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ParentOfTypeExtensions.GetVisualParent method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BingMapProvider",
+      "Member": "GetCachedTileName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BingMapProvider",
+      "Member": "GetTile",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BingMapProvider",
+      "Member": "IsInitialized",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "OpenStreetMapProvider",
+      "Member": "GetTile",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "OpenStreetMapProvider",
+      "Member": "IsInitialized",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextSearch",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the TextSearch class is static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SlideAnimation",
+      "Member": "TargetName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "CloneInstance",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "Copy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "CopyPropertiesTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TransitionEffect)",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "CurrentSampler",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "CurrentSamplerProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "LoadShader",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "OldSampler",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "OldSamplerProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "OnProgressChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "PackUri<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "Progress",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffect",
+      "Member": "ProgressProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionEffect.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionProvider.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionProvider.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionProvider",
+      "Member": "CreateTransitionEffect",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionProvider.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionProvider",
+      "Member": "GetInstance",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionProvider.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionProvider",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 SP1 2010, the namespace of TransitionProvider.cs is changed to Telerik.Windows.Controls.TransitionControl."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewFooterRow",
+      "Member": "HasHierarchy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewFooterRow",
+      "Member": "HasHierarchyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This field is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupFooterCell",
+      "Member": "ParentGroupRow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupFooterRow",
+      "Member": "HasHierarchy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupFooterRow",
+      "Member": "HasHierarchyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This field is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewHeaderRow",
+      "Member": "HasHierarchy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewHeaderRow",
+      "Member": "HasHierarchyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This field is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewRow",
+      "Member": "HasHierarchy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewRow",
+      "Member": "HasHierarchyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This field is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TreeViewExpandCollapseAnimation",
+      "Member": "TargetName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use AnimationTargetName instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": "AddEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventInfo, Object, Delegate)",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": "CreateDelegate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, Object, String)",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": "CreateInstance",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, CultureInfo)",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": "GetPropertyValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PropertyInfo, Object, CultureInfo)",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "GeneratedInternalTypeHelper",
+      "Member": "SetPropertyValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PropertyInfo, Object, Object, CultureInfo)",
+      "New": "",
+      "Message": "GeneratedInternalTypeHelper class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.DependencyObjectExtensions, Telerik.Windows.Controls.ParentOfTypeExtensions or Telerik.Windows.Controls.ChildrenOfTypeExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<child>5__4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<i>5__3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<item>5__2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<itemsToProcess>5__1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "<typedChild>5__5",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<FindChildrenByType>d__0<T>",
+      "Member": "source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildrenByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "FindChildByType<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ChildrenOfTypeExtensions.FindChildByType method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "GetVisualParent<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "This method is deleted. Please use Telerik.Windows.Controls.ParentOfTypeExtensions.GetVisualParent method instead."
+    }
+  ]
+}

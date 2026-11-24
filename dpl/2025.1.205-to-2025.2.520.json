@@ -1,0 +1,66 @@
+{
+  "fromVersion": "2025.1.205",
+  "toVersion": "2025.2.520",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfExportSettings",
+      "Member": "ShouldEmbedFonts",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use FontEmbeddingType instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "DefaultCryptoProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use PkzipCryptoProvider instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "DefaultCryptoProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PkzipCryptoProvider instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "DefaultEncryptionSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use PkzipCryptoProvider instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "DefaultEncryptionSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PkzipCryptoProvider instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "EncryptionSettingsBase",
+      "Member": "Algorithm",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PkzipCryptoProvider instead."
+    }
+  ]
+}

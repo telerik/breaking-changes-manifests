@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2012.1.326",
+  "toVersion": "2012.2.607",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "Height",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Height' removed from 'RadFixedPage'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "Width",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Width' removed from 'RadFixedPage'. Check the updated API for a replacement."
+    }
+  ]
+}

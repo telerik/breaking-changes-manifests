@@ -1,0 +1,796 @@
+{
+  "fromVersion": "2023.1.117",
+  "toVersion": "2023.1.314",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action<T>",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action<T>",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Action<T>",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the .NET3.5 System type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "EmptyEnumerable<TElement>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Enumerable.Empty instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "EmptyEnumerable<TElement>",
+      "Member": "Instance",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Enumerable.Empty instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Cast>d__6<TResult>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Cast>d__6<TResult>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Concat>d__26<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Concat>d__26<TSource>",
+      "Member": "<>3__enumerable1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Concat>d__26<TSource>",
+      "Member": "<>3__enumerable2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<OfTypeIterator>d__5<TResult>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<OfTypeIterator>d__5<TResult>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Select>d__20<TSource, TResult>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Select>d__20<TSource, TResult>",
+      "Member": "<>3__selector",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Select>d__20<TSource, TResult>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Skip>d__19<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Skip>d__19<TSource>",
+      "Member": "<>3__count",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Skip>d__19<TSource>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<TakeIterator>d__23<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<TakeIterator>d__23<TSource>",
+      "Member": "<>3__count",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<TakeIterator>d__23<TSource>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<TakeWhileIterator>d__25<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<TakeWhileIterator>d__25<TSource>",
+      "Member": "<>3__predicate",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<TakeWhileIterator>d__25<TSource>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Where>d__21<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Where>d__21<TSource>",
+      "Member": "<>3__predicate",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Extensions",
+      "Type": "<Where>d__21<TSource>",
+      "Member": "<>3__source",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "All<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Any<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Any<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Cast<TResult>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Contains<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Contains<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Count<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Empty<TResult>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "First<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "FirstOrDefault<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "FirstOrDefault<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Last<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "LastOrDefault<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "LastOrDefault<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "OfType<TResult>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "OrderBy<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Select<TSource, TResult>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Skip<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Sum",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Take<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "TakeWhile<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "ToArray<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "ToList<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Where<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T, TResult>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T, TResult>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T, TResult>",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T, TResult>",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T, TResult>",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T1, T2, TResult>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T1, T2, TResult>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T1, T2, TResult>",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T1, T2, TResult>",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Func<T1, T2, TResult>",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "Add",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "AddRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "Contains",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "ExceptWith",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "HashSet<T>",
+      "Member": "Remove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use .NET3.5 types or System.Linq instead."
+    }
+  ]
+}

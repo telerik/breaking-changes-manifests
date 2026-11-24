@@ -1,0 +1,246 @@
+{
+  "fromVersion": "2016.1.216",
+  "toVersion": "2016.2.503",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GroupPanelElement",
+      "Member": "Panel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The element tree has been changed and the panel is no longer used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadVirtualGridElement",
+      "Member": "SetColumnWidths",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32[])",
+      "New": "",
+      "Message": "Use SetColumnWidth(int width, params int[] columnIndices) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventArgs"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(VirtualGridCellElement, VirtualGridViewInfo, Graphics)",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventArgs"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventArgs",
+      "Member": "Graphics",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventArgs"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, VirtualGirdCellPaintEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdCellPaintEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, VirtualGirdCellPaintEventArgs)",
+      "New": "",
+      "Message": "Use VirtualGridCellPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventArgs"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(VirtualGridRowElement, VirtualGridViewInfo, Graphics)",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventArgs"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventArgs",
+      "Member": "Graphics",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventArgs"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, VirtualGirdRowPaintEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGirdRowPaintEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, VirtualGirdRowPaintEventArgs)",
+      "New": "",
+      "Message": "Use VirtualGridRowPaintEventHandler"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGridTableElement",
+      "Member": "SetColumnWidths",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32[])",
+      "New": "",
+      "Message": "Use SetColumnWidth(int width, params int[] columnIndices) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGridTableElement",
+      "Member": "SetRowHeights",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32[])",
+      "New": "",
+      "Message": "Use SetRowHeight(int height, params int[] rowIndices) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "Break",
+      "Member": "CopyFromPositionToEndOfInline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition)",
+      "New": "",
+      "Message": "The method 'CopyFromPositionToEndOfInline' has been removed from 'Break'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadWaitingBar",
+      "Member": "EndWaiting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StopWaiting() method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadWaitingBar",
+      "Member": "WaitingIndicatorWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use WaitingIndicatorSize instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadWaitingBarElement",
+      "Member": "WaitingIndicatorWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use WaitingIndicatorSize instead"
+    }
+  ]
+}

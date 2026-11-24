@@ -1,0 +1,106 @@
+{
+  "fromVersion": "2019.3.917",
+  "toVersion": "2019.3.1023",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerWindow",
+      "Member": "CloseWithoutAnimation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for a bug fix. If you need it, please contact Telerik support."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.dll",
+      "Type": "FoldingTagger",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.dll",
+      "Type": "FoldingTagger",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ITextDocumentEditor)",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.Tagging.Taggers",
+      "Type": "<GetTags>d__2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.Tagging.Taggers",
+      "Type": "<GetTags>d__2",
+      "Member": "<>3__spans",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.Tagging.Taggers",
+      "Type": "<GetTags>d__2",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.Tagging.Taggers",
+      "Type": "<GetTags>d__2",
+      "Member": "<>7__wrap4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.Tagging.Taggers",
+      "Type": "<GetTags>d__2",
+      "Member": "<tagSpan>5__3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.Tagging.Taggers",
+      "Type": "<GetTags>d__2",
+      "Member": "spans",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.SyntaxEditor.dll",
+      "Type": "FoldingTagger",
+      "Member": "GetTags",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(NormalizedSnapshotSpanCollection)",
+      "New": "",
+      "Message": "Class FoldingTagger previously used for CSharp folding is now deleted. CSharpFoldingTagger class can now be used for CSharp files, VisualBasicFoldingTagger for visual basic files and BracketFoldingTagger for java script files."
+    }
+  ]
+}

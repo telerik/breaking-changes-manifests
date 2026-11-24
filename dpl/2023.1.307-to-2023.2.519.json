@@ -1,0 +1,256 @@
+{
+  "fromVersion": "2023.1.307",
+  "toVersion": "2023.2.519",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ReadingMode)",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettings",
+      "Member": "ReadAllAtOnce",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettings",
+      "Member": "ReadingMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettings",
+      "Member": "ReadOnDemand",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettings",
+      "Member": "UsePdfProcessingModel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettings instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfFormatProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Stream)",
+      "New": "",
+      "Message": "Use PdfFormatProvider() constructor instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfFormatProvider",
+      "Member": "Import",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Import(Stream) method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfImportSettings",
+      "Member": "UseOldRendering",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This option is no longer available. The old rendering mechanism was removed from the model."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "CanConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "CanConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "CanConvertTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "CanConvertTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, CultureInfo, Object)",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FormatProviderSettingsTypeConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PdfImportSettingsTypeConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedDocument",
+      "Member": "OnException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use DocumentUnhandledException event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "ActualHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use method Telerik.Windows.Documents.Fixed.Utilities.PageLayoutHelper.GetActualHeight instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "ActualWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.Windows.Documents.Fixed.Utilities.PageLayoutHelper.GetActualWidth method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Parent property to access the document(RadFixedDocument)."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "HasContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Content property to check if there are any contents in the page."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextSelection",
+      "Member": "GetSelectedTextAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Action`1)",
+      "New": "",
+      "Message": "Use GetSelectedTextAsync() method instead."
+    }
+  ]
+}

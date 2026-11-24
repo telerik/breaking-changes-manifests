@@ -1,0 +1,1246 @@
+{
+  "fromVersion": "2013.1.403",
+  "toVersion": "2013.2.611",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a LayoutHelper class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "SnippetPerformanceCounterRelease",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SnippetPerformanceCounterRelease class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "MD5Core",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MD5Core class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PagesCollection",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a PropertyChanged property of the PagesCollection class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandErrorEventArgs",
+      "Member": "IsInUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandErrorEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IWorkbookCommand, WorkbookCommandContextBase, Boolean)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutedEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutedEventArgs",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutedEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutedEventArgs",
+      "Member": "CommandContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutedEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutedEventArgs",
+      "Member": "IsInUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutedEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IWorkbookCommand, WorkbookCommandContextBase, Boolean)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutingEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutingEventArgs",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutingEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutingEventArgs",
+      "Member": "CommandContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutingEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CommandExecutingEventArgs",
+      "Member": "IsInUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of CommandExecutingEventArgs class is changed. This class now inherits CommandExecuteEventArgsBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SheetCommandContextBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SheetCommandContextBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UndoableWorkbookCommandBase<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UndoableWorkbookCommandBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorkbookCommandContextBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a WorkbookCommandContextBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AddStyleCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a AddStyleCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AddStyleCommandContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Workbook, CellStyle)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a AddStyleCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AddStyleCommandContext",
+      "Member": "NewCellStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a AddStyleCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveStyleCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveStyleCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveStyleCommandContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Workbook, CellStyle)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveStyleCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveStyleCommandContext",
+      "Member": "CellStyleToRemove",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveStyleCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetStylePropertyCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetStylePropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetStylePropertyCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetStylePropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetWorkbookPropertyCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetWorkbookPropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetWorkbookPropertyCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetWorkbookPropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetWorkbookThemeCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetWorkbookThemeCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ClearCellPropertyCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ClearCellPropertyCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ClearRowColumnPropertyCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ClearRowColumnPropertyCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InsertCellCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InsertCellCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InsertCellCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InsertCellCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InsertColumnCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InsertColumnCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InsertColumnCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InsertColumnCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InsertRowCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InsertRowCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InsertRowCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InsertRowCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MergeCellsCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MergeCellsCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MergeCellsCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MergeCellsCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveCellCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveCellCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveCellCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveCellCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveColumnCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveColumnCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveColumnCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveColumnCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveRowCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveRowCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RemoveRowCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RemoveRowCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetCellBordersCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetCellBordersCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetCellBordersCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetCellBordersCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetCellPropertyCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetCellPropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetCellPropertyCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetCellPropertyCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetColumnPropertyCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetColumnPropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetDefaultPropertyValueCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetDefaultPropertyValueCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetDefaultPropertyValueCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetDefaultPropertyValueCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetPropertyCommandContextBase<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetPropertyCommandContextBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetPropertyInRangeCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetPropertyInRangeCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetRowColumnPropertyCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetRowColumnPropertyCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SetRowPropertyCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetRowPropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UndoableWorksheetCommandBase<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UndoableWorksheetCommandBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnmergeCellsCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UnmergeCellsCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnmergeCellsCommandContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UnmergeCellsCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UpdateCellPropertyCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SetWorkbookPropertyCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UpdateCellPropertyCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UpdateCellPropertyCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UpdatePropertyInRangeCommandContext<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UpdatePropertyInRangeCommandContext class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorksheetCommandContextBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a WorksheetCommandContextBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BeginEndCounter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a BeginEndCounter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MinMax",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MinMax class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MinMax",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MinMax class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MinMax",
+      "Member": "Max",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MinMax class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MinMax",
+      "Member": "Min",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MinMax class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ObjectPool",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ObjectPool class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ValueBox<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ValueBox class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ValueChangedEventArgs<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ValueChangedEventArgs class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ValueChangedEventArgs<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(T, T)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ValueChangedEventArgs class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ValueChangedEventArgs<T>",
+      "Member": "NewValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ValueChangedEventArgs class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ValueChangedEventArgs<T>",
+      "Member": "OldValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ValueChangedEventArgs class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "QueueDictionary<TKey, TValue>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a QueueDictionary class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Range<TIndex, TValue>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Range class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRangeExpression",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a GetEnumerator method of the CellReferenceRangeExpression class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionExpression",
+      "Member": "Function",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Function property of the FunctionExpression class is removed. Contact Telerik support if this property is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionExpression",
+      "Member": "TryCreateFunction",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, RadExpression[], FunctionExpression&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TryCreateFunction method of the FunctionExpression class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NameErrorExpression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a NameErrorExpression class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SubstractionExpression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SubstractionExpression class is renamed to SubtractionExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SubstractionExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, RadExpression)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SubstractionExpression class is renamed to SubtractionExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SubstractionExpression",
+      "Member": "GetValueOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SubstractionExpression class is renamed to SubtractionExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SubstractionExpression",
+      "Member": "OperatorInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SubstractionExpression class is renamed to SubtractionExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Char",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Char class is renamed to CharFunction."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Char",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Char class is renamed to CharFunction."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Char",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Char class is renamed to CharFunction."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Char",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Char class is renamed to CharFunction."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Char",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Char class is renamed to CharFunction."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Char",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Char class is renamed to CharFunction."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionHelper",
+      "Member": "TryConvertArgumentToBool",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, Boolean, ArgumentConvertionRules, ConstantExpression`1&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TryConvertArgumentToBool method of the FunctionHelper class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionHelper",
+      "Member": "TryConvertArgumentToNumber",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, Boolean, ArgumentConvertionRules, ConstantExpression`1&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TryConvertArgumentToNumber method of the FunctionHelper class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionHelper",
+      "Member": "TryConvertArgumentToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, Boolean, ArgumentConvertionRules, ConstantExpression`1&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TryConvertArgumentToString method of the FunctionHelper class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionWithArguments",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ArgumentConvertionRules property of the FunctionWithArguments class is moved to the base FunctionBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IWorkbookFormatProviderWithConfigurableExport<TSettings>",
+      "Member": "ExportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a IWorkbookFormatProviderWithConfigurableExport class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IWorkbookFormatProviderWithConfigurableImport<TSettings>",
+      "Member": "ImportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a IWorkbookFormatProviderWithConfigurableExport class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FormatProvidersUtility",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a FormatProvidersUtility class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FormatStringInfo",
+      "Member": "Category",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Category property of the FormatStringInfo class is changed to read only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FormatStringInfo",
+      "Member": "FormatType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a FormatType property of the FormatStringInfo class is changed to read only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorkbookChange",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IUndoableWorkbookCommand, WorkbookCommandContextBase)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a constructor of the WorkbookChange class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorkbookChange",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Command property of the WorkbookChange class is removed. Contact Telerik support if this property is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorkbookChange",
+      "Member": "CommandContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CommandContext property of the WorkbookChange class is removed. Contact Telerik support if this property is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorkbookHistory",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Workbook)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a constructor of the WorkbookHistory class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorkbookHistoryAction",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, String)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a constructor of the WorkbookHistoryAction class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RadTextMeasurer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RadTextMeasurer class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TextMeasurementInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TextMeasurementInfo class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellRangeFontProperties",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CellRangeFontProperties class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRange",
+      "Member": "CellValueChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CellValueChanged method of the CellReferenceRange class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRange",
+      "Member": "CellValues",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CellValues property of the CellReferenceRange class is removed. Contact Telerik support if this property is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRange",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellReferenceRange, CellReferenceRange)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Create method of the CellReferenceRange class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRange",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Item property of the CellReferenceRange class is removed. Contact Telerik support if this property is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Columns",
+      "Member": "GetRowSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a GetRowSelection method in Columns class is renamed to GetColumnSelection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ExtensionMethods",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ExtensionMethods class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Workbook",
+      "Member": "ExecuteCommand<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorkbookCommandBase`1, T)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ExecuteCommand method of the Workbook class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PropertyBagBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a PropertyBagBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "StylePropertyBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a StylePropertyBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColorsHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ColorsHelper class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a InputBindingCollectionExtensions class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TextUtility",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TextUtility class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TextUtility",
+      "Member": "IsLineBreak",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TextUtility class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TextUtility",
+      "Member": "NewLine",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TextUtility class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TextUtility",
+      "Member": "NewLineString",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TextUtility class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TextUtility",
+      "Member": "ReadLine",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TextReader)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TextUtility class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SnippetMemoryCounter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SnippetMemoryCounter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "ColumnInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ColumnInfo class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "RowInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a RowInfo class is removed. Contact Telerik support if this class is critical for your developement."
+    }
+  ]
+}

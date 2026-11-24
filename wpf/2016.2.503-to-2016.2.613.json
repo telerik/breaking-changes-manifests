@@ -1,0 +1,96 @@
+{
+  "fromVersion": "2016.2.503",
+  "toVersion": "2016.2.613",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "DisplayMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "DisplayModeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "Header",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "HeaderProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "IsExpandable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "IsExpandableProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroup",
+      "Member": "IsExpandedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "LayoutControlGroupDisplayMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted due to introduction of two new controls - LayoutControlTabGroup and LayoutControlExpanderGroup."
+    }
+  ]
+}

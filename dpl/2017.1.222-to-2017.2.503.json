@@ -1,0 +1,46 @@
+{
+  "fromVersion": "2017.1.222",
+  "toVersion": "2017.2.503",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "AnnotationTypes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'AnnotationTypes' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Signature",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'Signature' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Form",
+      "Member": "Content",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Content' removed from 'Form'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionBase",
+      "Member": "Evaluate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression[])",
+      "New": "",
+      "Message": "The method 'Evaluate' removed from 'FunctionBase'. Check the updated API for a replacement."
+    }
+  ]
+}

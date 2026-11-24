@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2021.2.511",
+  "toVersion": "2021.2.615",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RulerThumb",
+      "Member": "TabStopTypeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Backing dependency property is renamed as RulerThumbTypeProperty."
+    }
+  ]
+}

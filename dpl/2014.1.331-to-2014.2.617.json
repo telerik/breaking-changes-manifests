@@ -1,0 +1,396 @@
+{
+  "fromVersion": "2014.1.331",
+  "toVersion": "2014.2.617",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "DocxImportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a DocxImportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RtfExportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the namespace of RtfExportSettings.cs is changed to Telerik.Windows.Documents.Flow.FormatProviders.Rtf."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "DecodeParameters",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, a Clear method of ShapesUILayer class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FiltersManager",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, a Clear method of ShapesUILayer class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FlateDecode",
+      "Member": "Decode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, a Clear method of ShapesUILayer class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Action",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Action constructor is deleted. Contact Telerik support if this  is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Annotation",
+      "Member": "BoundingRect",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a BoundingRect property of Annotation class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Link",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a constructor of Link class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PagesCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a PagesCollection class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PagesCollection",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a PagesCollection class/property/method is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PagesCollection",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a PagesCollection class/property/method is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PagesCollection",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a PagesCollection class/property/method is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Destination",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, a constructor of the Destination class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "DocxFormatProvider",
+      "Member": "ImportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a ImportSettings property of the DocxFormatProvider class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "DocxImportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a constructor of the DocxImportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RtfFormatProvider",
+      "Member": "ImportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a ImportSettings property of the RtfFormatProvider class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RtfExportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the namespace of RtfExportSettings.cs is changed to Telerik.Windows.Documents.Flow.FormatProviders.Rtf."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RtfExportSettings",
+      "Member": "ExportImagesInCompatibilityMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the namespace of RtfExportSettings.cs is changed to Telerik.Windows.Documents.Flow.FormatProviders.Rtf."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RtfImportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a RtfImportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RtfImportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a constructor of the RtfImportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TxtExportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a TxtExportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TxtExportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a constructor of the TxtExportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TxtFormatProvider",
+      "Member": "ExportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a ExportSettings property of the TxtFormatProvider class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TxtFormatProvider",
+      "Member": "ImportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a ImportSettings property of the TxtFormatProvider class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TxtImportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a TxtImportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TxtImportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a constructor of the TxtImportSettings class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Run",
+      "Member": "UnderlinePattern",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the name of the UnderlinePattern property of the Run class is changed to UnderlinePatternPropertyDefinition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "CustomCodeField",
+      "Member": "Code",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a Code proeprty of the CustomCodeField class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Field",
+      "Member": "End",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a End proeprty of the Field class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Field",
+      "Member": "Separator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a Separator proeprty of the Field class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Field",
+      "Member": "Start",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a Start property of the Field class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "FieldCharacter",
+      "Member": "Field",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the name of the Field property of the FieldCharacter class is changed to FieldInfo."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Hyperlink",
+      "Member": "IsAnchor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the IsAnchor property is re-added in the Hyperlink class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Hyperlink",
+      "Member": "ToolTip",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ToolTip property is re-added in the Hyperlink class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Hyperlink",
+      "Member": "Uri",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Uri property is re-added in the Hyperlink class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionInfo",
+      "Member": "Syntax",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a Syntax property of the FunctionInfo class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "InvalidFormatStringException",
+      "Member": "Message",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a Message property of the InvalidFormatStringException class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PasteResult",
+      "Member": "ErrorMessage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a ErrorMessage property of the PasteResult class is deleted. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PasteResult",
+      "Member": "Success",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, a Success property of the PasteResult class is deleted. Contact Telerik support if this class is critical for your developement"
+    }
+  ]
+}

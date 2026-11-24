@@ -1,0 +1,2236 @@
+{
+  "fromVersion": "2011.2.920",
+  "toVersion": "2011.3.1116",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "ErrorInfo",
+      "Member": "Error",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Error' removed from 'ErrorInfo'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'HotSpot' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'HotSpot' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "ElementName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ElementName' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "ElementNameProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ElementNameProperty' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "Parse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'Parse' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "X",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'X' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "XProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'XProperty' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "XUnits",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'XUnits' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "XUnitsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'XUnitsProperty' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "Y",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Y' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "YProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'YProperty' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "YUnits",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'YUnits' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpot",
+      "Member": "YUnitsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'YUnitsProperty' removed from 'HotSpot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpotConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'HotSpotConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpotConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'HotSpotConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpotConverter",
+      "Member": "CanConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "The method 'CanConvertFrom' removed from 'HotSpotConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpotConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, CultureInfo, Object)",
+      "New": "",
+      "Message": "The method 'ConvertFrom' removed from 'HotSpotConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HotSpotUnit",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'HotSpotUnit' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadControl",
+      "Member": "GetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetTheme' removed from 'RadControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadControl",
+      "Member": "SetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Theme)",
+      "New": "",
+      "Message": "The method 'SetTheme' removed from 'RadControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadControl",
+      "Member": "ThemeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ThemeProperty' removed from 'RadControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadTransitionControl",
+      "Member": "IsTransitioning",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsTransitioning' removed from 'RadTransitionControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadTransitionControl",
+      "Member": "IsTransitioningProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsTransitioningProperty' removed from 'RadTransitionControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffectAnimation",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TransitionEffectAnimation' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffectAnimation",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'TransitionEffectAnimation' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Animation",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass2' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Animation",
+      "Type": "<>c__DisplayClass2",
+      "Member": "target",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'target' removed from '<>c__DisplayClass2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Animation",
+      "Type": "<>c__DisplayClass4",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass4' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Animation",
+      "Type": "<>c__DisplayClass4",
+      "Member": "<UpdateAnimationOverride>b__1",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<UpdateAnimationOverride>b__1' removed from '<>c__DisplayClass4'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Animation",
+      "Type": "<>c__DisplayClass4",
+      "Member": "CS$<>8__locals3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CS$<>8__locals3' removed from '<>c__DisplayClass4'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Animation",
+      "Type": "<>c__DisplayClass4",
+      "Member": "op",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'op' removed from '<>c__DisplayClass4'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffectAnimation",
+      "Member": "CreateAnimationOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, FrameworkElement)",
+      "New": "",
+      "Message": "The method 'CreateAnimationOverride' removed from 'TransitionEffectAnimation'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffectAnimation",
+      "Member": "Transition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Transition' removed from 'TransitionEffectAnimation'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionEffectAnimation",
+      "Member": "UpdateAnimationOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, Storyboard, FrameworkElement, Object[])",
+      "New": "",
+      "Message": "The method 'UpdateAnimationOverride' removed from 'TransitionEffectAnimation'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Transition",
+      "Member": "Progress",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Progress' removed from 'Transition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Transition",
+      "Member": "ProgressProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ProgressProperty' removed from 'Transition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "AnimationDurationProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AnimationDurationProperty' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "AnimationEasingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AnimationEasingProperty' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "GetAnimationDuration",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetAnimationDuration' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "GetAnimationEasing",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetAnimationEasing' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "GetTransitionEffect",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetTransitionEffect' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "SetAnimationDuration",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TimeSpan)",
+      "New": "",
+      "Message": "The method 'SetAnimationDuration' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "SetAnimationEasing",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, IEasingFunction)",
+      "New": "",
+      "Message": "The method 'SetAnimationEasing' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "SetTransitionEffect",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TransitionProvider)",
+      "New": "",
+      "Message": "The method 'SetTransitionEffect' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "TransitionEffectProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TransitionEffectProperty' removed from 'TransitionPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DragDropHelper<TState, TBehavior>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DragDropHelper<TState, TBehavior>' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DragDropHelper<TState, TBehavior>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DragDropHelper<TState, TBehavior>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.DragDrop.Behaviors",
+      "Type": "<>c__DisplayClass2<TState, TBehavior>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass2<TState, TBehavior>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.DragDrop.Behaviors",
+      "Type": "<>c__DisplayClass2<TState, TBehavior>",
+      "Member": "<DragInitialize>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method '<DragInitialize>b__0' removed from '<>c__DisplayClass2<TState, TBehavior>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.DragDrop.Behaviors",
+      "Type": "<>c__DisplayClass2<TState, TBehavior>",
+      "Member": "sourceItemsControl",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'sourceItemsControl' removed from '<>c__DisplayClass2<TState, TBehavior>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DragDropHelper<TState, TBehavior>",
+      "Member": "DataConverter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataConverter' removed from 'DragDropHelper<TState, TBehavior>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DragDropHelper<TState, TBehavior>",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragDropBehavior' removed from 'DragDropHelper<TState, TBehavior>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DragDropHelper<TState, TBehavior>",
+      "Member": "DragVisualProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragVisualProvider' removed from 'DragDropHelper<TState, TBehavior>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ListBoxDragDropBehavior",
+      "Member": "AllowReorder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AllowReorder' removed from 'ListBoxDragDropBehavior'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ListBoxDragDropBehavior",
+      "Member": "Drop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ListBoxDragDropState)",
+      "New": "",
+      "Message": "The method 'Drop' removed from 'ListBoxDragDropBehavior'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ListBoxDragDropState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ListBoxDragDropState' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ListBoxDragDropState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ListBoxDragDropState' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ListBoxDragDropState",
+      "Member": "InsertIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'InsertIndex' removed from 'ListBoxDragDropState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewSortingEventArgs",
+      "Member": "SortPropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SortPropertyName' removed from 'GridViewSortingEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "InvertGroupSortDirectionRequestedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InvertGroupSortDirectionRequestedEventArgs' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "InvertGroupSortDirectionRequestedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'InvertGroupSortDirectionRequestedEventArgs' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "InvertGroupSortDirectionRequestedEventArgs",
+      "Member": "GroupCell",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GroupCell' removed from 'InvertGroupSortDirectionRequestedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "DistinctValueAcceleratorEscapeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DistinctValueAcceleratorEscapeConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "DistinctValueAcceleratorEscapeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DistinctValueAcceleratorEscapeConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "DistinctValueAcceleratorEscapeConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'Convert' removed from 'DistinctValueAcceleratorEscapeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "DistinctValueAcceleratorEscapeConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'ConvertBack' removed from 'DistinctValueAcceleratorEscapeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FilterEditorFactory",
+      "Member": "CreateNumericEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "The method 'CreateNumericEditor' removed from 'FilterEditorFactory'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCell",
+      "Member": "IsContentValid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsContentValid' removed from 'GridViewCell'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCell",
+      "Member": "IsContentValidProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsContentValidProperty' removed from 'GridViewCell'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "Exporting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Exporting' removed from 'GridViewDataControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "GridViewGroupPanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GridViewGroupPanel' removed from 'GridViewDataControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "InvertGroupSortDirectionRequested",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvertGroupSortDirectionRequested' removed from 'GridViewDataControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "InvertGroupSortDirectionRequestedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'InvertGroupSortDirectionRequestedEvent' removed from 'GridViewDataControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewFilteringDropDown",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GridViewFilteringDropDown' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewFilteringDropDown",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'GridViewFilteringDropDown' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewFilteringDropDown",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "The method 'OnInitialized' removed from 'GridViewFilteringDropDown'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupPanel",
+      "Member": "GroupingRequested",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GroupingRequested' removed from 'GridViewGroupPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupPanel",
+      "Member": "GroupingRequestedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'GroupingRequestedEvent' removed from 'GridViewGroupPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupPanelCell",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyName' removed from 'GridViewGroupPanelCell'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupPanelCell",
+      "Member": "PropertyType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyType' removed from 'GridViewGroupPanelCell'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewHeaderCell",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyName' removed from 'GridViewHeaderCell'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewHeaderCell",
+      "Member": "PropertyType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyType' removed from 'GridViewHeaderCell'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewRow",
+      "Member": "IsContentValid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsContentValid' removed from 'GridViewRow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewRow",
+      "Member": "IsContentValidProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsContentValidProperty' removed from 'GridViewRow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupingRequestedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GroupingRequestedEventArgs' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupingRequestedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IGroupDescriptor)",
+      "New": "",
+      "Message": "Constructor of 'GroupingRequestedEventArgs' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupingRequestedEventArgs",
+      "Member": "Action",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Action' removed from 'GroupingRequestedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupingRequestedEventArgs",
+      "Member": "DragIsFromGridViewHeader",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragIsFromGridViewHeader' removed from 'GroupingRequestedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupingRequestedEventArgs",
+      "Member": "GroupDescriptor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GroupDescriptor' removed from 'GroupingRequestedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupingRequestedEventArgs",
+      "Member": "InsertionIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'InsertionIndex' removed from 'GroupingRequestedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "IColumnInfo",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyName' removed from 'IColumnInfo'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "IColumnInfo",
+      "Member": "PropertyType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyType' removed from 'IColumnInfo'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "ExecuteToolCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'CanExecute' removed from 'ExecuteToolCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "ExecuteToolCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'ExecuteToolCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "FlipHorizontalCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'FlipHorizontalCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "FlipVerticalCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'FlipVerticalCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "InvertColorsCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'InvertColorsCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "OpenImageCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'CanExecute' removed from 'OpenImageCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "OpenImageCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'OpenImageCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "RedoCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'CanExecute' removed from 'RedoCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "RedoCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'RedoCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "Rotate180Command",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'Rotate180Command'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "Rotate90ClockwiseCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'Rotate90ClockwiseCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "Rotate90CounterclockwiseCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'Rotate90CounterclockwiseCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "SaveImageCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'SaveImageCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "UndoCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'CanExecute' removed from 'UndoCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "UndoCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'UndoCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindow",
+      "Member": "IsHeaderHitTestVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsHeaderHitTestVisible' removed from 'RadWindow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindow",
+      "Member": "IsHeaderHitTestVisibleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsHeaderHitTestVisibleProperty' removed from 'RadWindow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadWindowAutomationPeer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadWindow)",
+      "New": "",
+      "Message": "Constructor of 'RadWindowAutomationPeer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "CanMove",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanMove' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "CanResize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanResize' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "CanRotate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanRotate' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "Close",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Close' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetAutomationControlTypeCore' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetClassNameCore' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetNameCore' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "The method 'GetPattern' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "InteractionState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'InteractionState' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "IsModal",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsModal' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "IsTopmost",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsTopmost' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "Maximizable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Maximizable' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "Minimizable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Minimizable' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "Move",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "The method 'Move' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "Resize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "The method 'Resize' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "Rotate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "The method 'Rotate' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "SetVisualState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WindowVisualState)",
+      "New": "",
+      "Message": "The method 'SetVisualState' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "VisualState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VisualState' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowAutomationPeer",
+      "Member": "WaitForInputIdle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The method 'WaitForInputIdle' removed from 'RadWindowAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "TitleBarStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TitleBarStyle' removed from 'RadRibbonView'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "TitleBarStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TitleBarStyleProperty' removed from 'RadRibbonView'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RibbonBarAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RibbonBarAutomationPeer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RibbonBarAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadRibbonView)",
+      "New": "",
+      "Message": "Constructor of 'RibbonBarAutomationPeer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RibbonBarAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetAutomationControlTypeCore' removed from 'RibbonBarAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RibbonBarAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetClassNameCore' removed from 'RibbonBarAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RibbonBarAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetNameCore' removed from 'RibbonBarAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RibbonBarAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "The method 'GetPattern' removed from 'RibbonBarAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'MultipleUndoControl' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'MultipleUndoControl' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "actionButtonsPanel",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'actionButtonsPanel' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "ActionButtonsPanelName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ActionButtonsPanelName' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "ActionButtonStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ActionButtonStyle' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "ActionButtonStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ActionButtonStyleProperty' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "IsTemplateApplied",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsTemplateApplied' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "ItemsCollection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ItemsCollection' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "MULTIPLE_UNDO_COMMANDS_SHOW_LIMIT",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MULTIPLE_UNDO_COMMANDS_SHOW_LIMIT' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "MultipleUndoTriggered",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MultipleUndoTriggered' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "The method 'OnInitialized' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "OnUndoTriggered",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, RoutedEventArgs)",
+      "New": "",
+      "Message": "The method 'OnUndoTriggered' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "SetItemsControlSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(List`1)",
+      "New": "",
+      "Message": "The method 'SetItemsControlSource' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "TextBlockMultipleUndoActionsContentName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TextBlockMultipleUndoActionsContentName' removed from 'MultipleUndoControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadTimeline' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'RadTimeline' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "ClearAppointmentItemOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ClearAppointmentItemOverride' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "InvalidatePanelsOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvalidatePanelsOverride' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "OnAppointmentEdited",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(AppointmentEditedEventArgs)",
+      "New": "",
+      "Message": "The method 'OnAppointmentEdited' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "PrepareAppointmentItemOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, IAppointment)",
+      "New": "",
+      "Message": "The method 'PrepareAppointmentItemOverride' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "TimelineItemStyleSelector",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TimelineItemStyleSelector' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadTimeline",
+      "Member": "TimelineItemStyleSelectorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TimelineItemStyleSelectorProperty' removed from 'RadTimeline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewWithRelativeScrolling",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ScheduleViewWithRelativeScrolling' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewWithRelativeScrolling",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ScheduleViewWithRelativeScrolling' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewWithRelativeScrolling",
+      "Member": "ViewOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffset' removed from 'ScheduleViewWithRelativeScrolling'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewWithRelativeScrolling",
+      "Member": "ViewOffsetProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ViewOffsetProperty' removed from 'ScheduleViewWithRelativeScrolling'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewWithRelativeScrolling",
+      "Member": "ViewSpan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewSpan' removed from 'ScheduleViewWithRelativeScrolling'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewWithRelativeScrolling",
+      "Member": "ViewSpanProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ViewSpanProperty' removed from 'ScheduleViewWithRelativeScrolling'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TimelineItem' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'TimelineItem' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItem",
+      "Member": "ContentTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ContentTemplate' removed from 'TimelineItem'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItem",
+      "Member": "ContentTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ContentTemplateProperty' removed from 'TimelineItem'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItemsPanel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TimelineItemsPanel' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItemsPanel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'TimelineItemsPanel' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItemsPanel",
+      "Member": "ArrangeOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "The method 'ArrangeOverride' removed from 'TimelineItemsPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItemsPanel",
+      "Member": "MeasureOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "The method 'MeasureOverride' removed from 'TimelineItemsPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItemsPanel",
+      "Member": "Orientation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Orientation' removed from 'TimelineItemsPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "TimelineItemsPanel",
+      "Member": "OrientationProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OrientationProperty' removed from 'TimelineItemsPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "NavigationData",
+      "Member": "AppointmentsSource",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AppointmentsSource' removed from 'NavigationData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "ISelector",
+      "Member": "CurrentItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentItem' removed from 'ISelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "ISelector",
+      "Member": "IsSynchronizedWithCurrentItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsSynchronizedWithCurrentItem' removed from 'ISelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "ISelector",
+      "Member": "SelectedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectedItem' removed from 'ISelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "ISelector",
+      "Member": "SelectedItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectedItems' removed from 'ISelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "ISelector",
+      "Member": "SelectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SelectionChanged' removed from 'ISelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "Invalidate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Invalidate' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentElement",
+      "Member": "ClearValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IStylePropertyDefinition)",
+      "New": "",
+      "Message": "The method 'ClearValue' removed from 'DocumentElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentElement",
+      "Member": "GetPropertyDefinition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'GetPropertyDefinition' removed from 'DocumentElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Paragraph",
+      "Member": "FontSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FontSizeProperty' removed from 'Paragraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "LineSpacingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LineSpacingProperty' removed from 'RadDocument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "LineSpacingTypeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LineSpacingTypeProperty' removed from 'RadDocument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "ParagraphDefaultSpacingAfterProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ParagraphDefaultSpacingAfterProperty' removed from 'RadDocument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "ParagraphDefaultSpacingBeforeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ParagraphDefaultSpacingBeforeProperty' removed from 'RadDocument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'StyleProperty<TValue, TElement, TParent>' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(TElement, StylePropertyDefinition`3)",
+      "New": "",
+      "Message": "Constructor of 'StyleProperty<TValue, TElement, TParent>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "ClearValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearValue' removed from 'StyleProperty<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'StyleProperty<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "OnPropertyValueChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TValue, TValue)",
+      "New": "",
+      "Message": "The method 'OnPropertyValueChanged' removed from 'StyleProperty<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "PropertyDefinition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyDefinition' removed from 'StyleProperty<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TValue)",
+      "New": "",
+      "Message": "The method 'SetValue' removed from 'StyleProperty<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleProperty<TValue, TElement, TParent>",
+      "Member": "ValueSource",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ValueSource' removed from 'StyleProperty<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'StylePropertyDefinition<TValue, TElement, TParent>' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, StylePropertyOptions, Selector`2, Selector`2, IStylePropertyDefinition, TValue)",
+      "New": "",
+      "Message": "Constructor of 'StylePropertyDefinition<TValue, TElement, TParent>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, StylePropertyOptions, Selector`2, Selector`2, IStylePropertyDefinition, TValue)",
+      "New": "",
+      "Message": "Constructor of 'StylePropertyDefinition<TValue, TElement, TParent>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "ClearValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentElement)",
+      "New": "",
+      "Message": "The method 'ClearValue' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "DefaultValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DefaultValue' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Override 'Equals' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'GetHashCode' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "ParentPropertyDefinition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ParentPropertyDefinition' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "ParentValueSelector",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ParentValueSelector' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyName' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "PropertyOptions",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyOptions' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "PropertySelector",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertySelector' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TElement, TParent>",
+      "Member": "PropertyValueType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropertyValueType' removed from 'StylePropertyDefinition<TValue, TElement, TParent>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleValueDelegate",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'StyleValueDelegate' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleValueDelegate",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Func`1)",
+      "New": "",
+      "Message": "Constructor of 'StyleValueDelegate' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleValueDelegate",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'StyleValueDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StreamReadyEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'StreamReadyEventArgs' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StreamReadyEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Stream)",
+      "New": "",
+      "Message": "Constructor of 'StreamReadyEventArgs' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StreamReadyEventArgs",
+      "Member": "Stream",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Stream' removed from 'StreamReadyEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.OpenXml.dll",
+      "Type": "BookmarkRangeEndInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'BookmarkRangeEndInfo' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.OpenXml.dll",
+      "Type": "BookmarkRangeEndInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'BookmarkRangeEndInfo' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.OpenXml.dll",
+      "Type": "BookmarkRangeEndInfo",
+      "Member": "AnnotationID",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AnnotationID' removed from 'BookmarkRangeEndInfo'. Check the updated API for a replacement."
+    }
+  ]
+}

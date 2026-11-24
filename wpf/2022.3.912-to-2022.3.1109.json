@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2022.3.912",
+  "toVersion": "2022.3.1109",
+  "changes": [
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "StringFormatSelector",
+      "Member": "SelectStringFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, PropertyAggregateDescriptionBase)",
+      "New": "",
+      "Message": "This method is obsolete. You can the other SelectStringFormat method instead."
+    }
+  ]
+}

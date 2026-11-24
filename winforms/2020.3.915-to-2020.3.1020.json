@@ -1,0 +1,66 @@
+{
+  "fromVersion": "2020.3.915",
+  "toVersion": "2020.3.1020",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "AlertDialogContent",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved method to a base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ConfirmDialogContent",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved method to a base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ConfirmDialogContentBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is now abstract."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "InformationDialogContent",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved method to a base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StopDialogContent",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved method to a base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WarningDialogContent",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved method to a base class."
+    }
+  ]
+}

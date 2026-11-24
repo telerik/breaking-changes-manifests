@@ -1,0 +1,286 @@
+{
+  "fromVersion": "2017.3.912",
+  "toVersion": "2017.3.1017",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "DesignerConsts",
+      "Member": "RadSpreadsheetFormulaBarDesignerString",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RadSpreadsheetFormulaBarDesignerString' has been removed from 'DesignerConsts'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GradientFillControl' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'GradientFillControl' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'GradientFillControl' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'GradientFillControl' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "Color1",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Color1' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "Color1Property",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Color1Property' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "Color2",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Color2' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "Color2Property",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Color2Property' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "ColorScheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColorScheme' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "ColorSchemeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ColorSchemeProperty' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "CreateChildElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateChildElements' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "GradientType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GradientType' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "GradientTypeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'GradientTypeProperty' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GradientFillControl",
+      "Member": "MeasureOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MeasureOverride' has been removed from 'GradientFillControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadSpreadsheetElement",
+      "Member": "Print",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Print' has been removed from 'RadSpreadsheetElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleGalleryItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'StyleGalleryItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleGalleryItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'StyleGalleryItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleGalleryItem",
+      "Member": "ContentItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ContentItem' has been removed from 'StyleGalleryItem'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleGalleryItem",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ThemeEffectiveType' has been removed from 'StyleGalleryItem'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetStylesGalleryElement",
+      "Member": "RadSpreadsheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RadSpreadsheet' has been removed from 'SpreadsheetStylesGalleryElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetStylesGalleryElement",
+      "Member": "RadSpreadsheetProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RadSpreadsheetProperty' has been removed from 'SpreadsheetStylesGalleryElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FillEffectsDialogContent",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' has been removed from 'FillEffectsDialogContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PrintWhatSettings' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'PrintWhatSettings' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSpreadsheetFormulaBarDesigner",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadSpreadsheetFormulaBarDesigner' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSpreadsheetFormulaBarDesigner",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'RadSpreadsheetFormulaBarDesigner' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSpreadsheetFormulaBarDesigner",
+      "Member": "CreateActionList",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateActionList' has been removed from 'RadSpreadsheetFormulaBarDesigner'."
+    }
+  ]
+}

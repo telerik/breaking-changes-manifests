@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "fromVersion": "2026.3.1006",
+      "toVersion": "2026.4.1109",
+      "file": "2026.3.1006-to-2026.4.1109.json",
+      "commit": "",
+      "sha256": "90517c4ea7c5a8490a57199bec1c9429fc5d70cfd8dc5cf4f66f71466a485c60"
+    },
+    {
+      "fromVersion": "2026.3.810",
+      "toVersion": "2026.3.1006",
+      "file": "2026.3.810-to-2026.3.1006.json",
+      "commit": "",
+      "sha256": "1c43e624b39226355326dfbfc33ba350c72ae99b450995bc31be7f53feadbcd3"
+    },
+    {
+      "fromVersion": "2026.3.805",
+      "toVersion": "2026.3.810",
+      "file": "2026.3.805-to-2026.3.810.json",
+      "commit": "",
+      "sha256": "c4d60d8ab67124d3350069c31f10398058fe157aafa8086380bc410282fa642b"
+    },
+    {
+      "fromVersion": "2026.2.624",
+      "toVersion": "2026.3.805",
+      "file": "2026.2.624-to-2026.3.805.json",
+      "commit": "",
+      "sha256": "b38662637753b7f2eab5c5585accb33f97406de2af63cbd2b6465752b28ab8f0"
+    },
+    {
+      "fromVersion": "2026.2.519",
+      "toVersion": "2026.2.624",
+      "file": "2026.2.519-to-2026.2.624.json",
+      "commit": "",
+      "sha256": "61ce43701db15d77171275bbcf610ab909ac4409a3289e5054807710c7dad8b8"
+    },
+    {
+      "fromVersion": "2026.1.402",
+      "toVersion": "2026.2.519",
+      "file": "2026.1.402-to-2026.2.519.json",
+      "commit": "",
+      "sha256": "422e3abfde5469fcfcf651d45e2b262fc3023c3d18800aa856a7657e4f20ba91"
+    },
+    {
+      "fromVersion": "2026.1.210",
+      "toVersion": "2026.2.519",
+      "file": "2026.1.210-to-2026.2.519.json",
+      "commit": "",
+      "sha256": "9d93bbb3055f0a2a439b782342dd102453dceb2ad938b3e9c1d8a88bda1e0c76"
+    },
+    {
+      "fromVersion": "2026.1.210",
+      "toVersion": "2026.1.402",
+      "file": "2026.1.210-to-2026.1.402.json",
+      "commit": "",
+      "sha256": "1afd2dabee67a178dfc5c4cd7d6ce33c3fa2b802252e77cbd05bf3481249410a"
+    },
+    {
+      "fromVersion": "2025.4.1319",
+      "toVersion": "2026.1.210",
+      "file": "2025.4.1319-to-2026.1.210.json",
+      "commit": "",
+      "sha256": "0544edb1f66f00645007bd79755abcfda3c6014f1162ded5105d0b5a6ca0eece"
+    },
+    {
+      "fromVersion": "2025.4.1104",
+      "toVersion": "2025.4.1319",
+      "file": "2025.4.1104-to-2025.4.1319.json",
+      "commit": "",
+      "sha256": "718a0447b8bd86df0fdccbb1c026601b0be88ef7d95f6c3797435183541bac27"
+    },
+    {
+      "fromVersion": "2025.3.806",
+      "toVersion": "2025.4.1104",
+      "file": "2025.3.806-to-2025.4.1104.json",
+      "commit": "",
+      "sha256": "bb04c88c720437bb5d47fd7c42585cc6535a53991b83a1233f4064be5b9b3912"
+    },
+    {
+      "fromVersion": "2025.2.520",
+      "toVersion": "2025.3.806",
+      "file": "2025.2.520-to-2025.3.806.json",
+      "commit": "",
+      "sha256": "134ecdb10e7183816734759fe7ceea0d8cdf8fb3390cf80b45d07700df1c4c3a"
+    },
+    {
+      "fromVersion": "2025.1.205",
+      "toVersion": "2025.2.520",
+      "file": "2025.1.205-to-2025.2.520.json",
+      "commit": "",
+      "sha256": "644b1fa8d1e16adce34cf5915725eacf210208aeca9af2b77b1df9a7c78ad6c2"
+    },
+    {
+      "fromVersion": "2024.3.806",
+      "toVersion": "2024.4.1106",
+      "file": "2024.3.806-to-2024.4.1106.json",
+      "commit": "",
+      "sha256": "4a8add0f428101c944d440c9bb7f7ba0c0d61ae2b749a8ff7336d0d2a41fe159"
+    },
+    {
+      "fromVersion": "2023.3.1106",
+      "toVersion": "2024.1.124",
+      "file": "2023.3.1106-to-2024.1.124.json",
+      "commit": "",
+      "sha256": "cb16f8480df23de4444e05fa09195802525cf7cb4e59fdc8037f6d320777ce03"
+    },
+    {
+      "fromVersion": "2023.2.519",
+      "toVersion": "2023.2.713",
+      "file": "2023.2.519-to-2023.2.713.json",
+      "commit": "",
+      "sha256": "905840c9f6987222adfdf4dcd535b6634898d671104df18df81f0c2866701fa9"
+    },
+    {
+      "fromVersion": "2023.1.307",
+      "toVersion": "2023.2.519",
+      "file": "2023.1.307-to-2023.2.519.json",
+      "commit": "",
+      "sha256": "7e94274a4a7f5c8895008a268d619b9b5c2758be4771b6d18d4a18fb872bd53b"
+    },
+    {
+      "fromVersion": "2023.1.104",
+      "toVersion": "2023.1.307",
+      "file": "2023.1.104-to-2023.1.307.json",
+      "commit": "",
+      "sha256": "b963476eaeab6b9b793ba577d3a03154b1022410a0a028088dccf581db5fad1a"
+    },
+    {
+      "fromVersion": "2022.3.906",
+      "toVersion": "2022.3.1108",
+      "file": "2022.3.906-to-2022.3.1108.json",
+      "commit": "",
+      "sha256": "bc73a5c6dbd28bb7554a81c45d525841a8d707b9256e867a78a2dbd46b3679b1"
+    },
+    {
+      "fromVersion": "2022.1.217",
+      "toVersion": "2022.2.428",
+      "file": "2022.1.217-to-2022.2.428.json",
+      "commit": "",
+      "sha256": "fedf262d72b3e998fcc8e169211af86118924da971d7796395108615973bbc4e"
+    },
+    {
+      "fromVersion": "2021.1.322",
+      "toVersion": "2021.2.507",
+      "file": "2021.1.322-to-2021.2.507.json",
+      "commit": "",
+      "sha256": "db1b5d4be9204e31bc6ebad40b5cfe9e4360274af641216e692d40120126851f"
+    },
+    {
+      "fromVersion": "2021.1.118",
+      "toVersion": "2021.1.222",
+      "file": "2021.1.118-to-2021.1.222.json",
+      "commit": "",
+      "sha256": "4fb83e534858c95064cdaaeebed5d96cfa312b1407c0dcce29d0d7612eea2791"
+    },
+    {
+      "fromVersion": "2020.3.1019",
+      "toVersion": "2021.1.118",
+      "file": "2020.3.1019-to-2021.1.118.json",
+      "commit": "",
+      "sha256": "70c73faa84fea370a4586e21f09b5a4404ea508e0484926dc6e4d626a100a3f9"
+    },
+    {
+      "fromVersion": "2019.3.1021",
+      "toVersion": "2020.1.109",
+      "file": "2019.3.1021-to-2020.1.109.json",
+      "commit": "",
+      "sha256": "b24c03734b30d4ecd89300925a60d958180c0d46cb2efdd6ed5d285fb0dba2b7"
+    },
+    {
+      "fromVersion": "2019.2.612",
+      "toVersion": "2019.3.903",
+      "file": "2019.2.612-to-2019.3.903.json",
+      "commit": "",
+      "sha256": "b8ddeece2ac8957d304860a1b5a96067a8aec9d450ddf1d2c2a074ebc681ccd0"
+    },
+    {
+      "fromVersion": "2019.1.215",
+      "toVersion": "2019.2.503",
+      "file": "2019.1.215-to-2019.2.503.json",
+      "commit": "",
+      "sha256": "296372d35f1e5b99733c114133de673fe3a03ae6fa0f70fa33edf53867760327"
+    },
+    {
+      "fromVersion": "2018.2.515",
+      "toVersion": "2018.2.620",
+      "file": "2018.2.515-to-2018.2.620.json",
+      "commit": "",
+      "sha256": "e01de31309323ab6d4bf63ad3cafb2955587ec8101be4cf77f61f88e4e60c058"
+    },
+    {
+      "fromVersion": "2017.1.222",
+      "toVersion": "2017.2.503",
+      "file": "2017.1.222-to-2017.2.503.json",
+      "commit": "",
+      "sha256": "eb566c8602339090269f328f7495ec22fa5c0dde95c1a638ed2a4b207814712d"
+    },
+    {
+      "fromVersion": "2016.1.216",
+      "toVersion": "2016.2.503",
+      "file": "2016.1.216-to-2016.2.503.json",
+      "commit": "",
+      "sha256": "2916b1691184922429497923ed99d5d6f44ac53dc2438ad90a3a367d11952e75"
+    },
+    {
+      "fromVersion": "2015.1.401",
+      "toVersion": "2015.2.623",
+      "file": "2015.1.401-to-2015.2.623.json",
+      "commit": "",
+      "sha256": "053914d13ccc13d73f8426092070f77f8ce17fd6f2eb4d89a5606edabef5da1a"
+    },
+    {
+      "fromVersion": "2015.1.331",
+      "toVersion": "2015.2.623",
+      "file": "2015.1.331-to-2015.2.623.json",
+      "commit": "",
+      "sha256": "326f47bef5d3e1dee54aa95f4e4342f86e93921a2399eea773538c97555e3f3a"
+    },
+    {
+      "fromVersion": "2014.3.1202",
+      "toVersion": "2015.1.225",
+      "file": "2014.3.1202-to-2015.1.225.json",
+      "commit": "",
+      "sha256": "5a7bfbf0cbb2a4d4bd007beb94c8e87eceed665081e5f02edafafa4b9495ab71"
+    },
+    {
+      "fromVersion": "2014.2.729",
+      "toVersion": "2014.3.1021",
+      "file": "2014.2.729-to-2014.3.1021.json",
+      "commit": "",
+      "sha256": "4a959da50e928364f2f371363e503da99409c6f8a3ec87953f6a155386acabd3"
+    },
+    {
+      "fromVersion": "2014.1.331",
+      "toVersion": "2014.2.617",
+      "file": "2014.1.331-to-2014.2.617.json",
+      "commit": "",
+      "sha256": "e049e5c4bbfade934cbfd05b2794bc8410ce1a4de34f6f15fedf897d5be8db5f"
+    },
+    {
+      "fromVersion": "2014.1.224",
+      "toVersion": "2014.1.331",
+      "file": "2014.1.224-to-2014.1.331.json",
+      "commit": "",
+      "sha256": "57faeab6fba0f3f9a75bfef5f4a90b123603213f8f7d27c247feec56dcbebf0e"
+    },
+    {
+      "fromVersion": "2013.3.1316",
+      "toVersion": "2014.1.224",
+      "file": "2013.3.1316-to-2014.1.224.json",
+      "commit": "",
+      "sha256": "843a8b6524182c8746b932be8843c89453d3628fd9c421f60bf10eff09b52625"
+    },
+    {
+      "fromVersion": "2013.3.1016",
+      "toVersion": "2013.3.1204",
+      "file": "2013.3.1016-to-2013.3.1204.json",
+      "commit": "",
+      "sha256": "992085298c634c4fcd874b7e683158751a305abb69d2b0f5a9d5e41f42438a59"
+    },
+    {
+      "fromVersion": "2013.2.724",
+      "toVersion": "2013.3.1016",
+      "file": "2013.2.724-to-2013.3.1016.json",
+      "commit": "",
+      "sha256": "4071803a00b76d1757816496dfadd8e2626c76e3af1c69092a6759ace690234d"
+    },
+    {
+      "fromVersion": "2013.2.611",
+      "toVersion": "2013.2.724",
+      "file": "2013.2.611-to-2013.2.724.json",
+      "commit": "",
+      "sha256": "1984c21dae4a87399c54acfb72547c46a5a367e11f26cf40cbf39c12a1a57c24"
+    },
+    {
+      "fromVersion": "2013.1.403",
+      "toVersion": "2013.2.611",
+      "file": "2013.1.403-to-2013.2.611.json",
+      "commit": "",
+      "sha256": "dcefca8b5c8f7626a4afed67fa6dbf578ea7d205d25d293aaf8e4897bf7131d4"
+    },
+    {
+      "fromVersion": "2013.1.220",
+      "toVersion": "2013.1.403",
+      "file": "2013.1.220-to-2013.1.403.json",
+      "commit": "",
+      "sha256": "33a27f738f725db0b50db3fa90f1cf4b7769c71285cabd75bce7ab299d8fc003"
+    },
+    {
+      "fromVersion": "2012.3.1129",
+      "toVersion": "2013.1.220",
+      "file": "2012.3.1129-to-2013.1.220.json",
+      "commit": "",
+      "sha256": "9a4986097221b98691d4140b70f920b1b939e7355938b0d0d044ce20d789c34d"
+    },
+    {
+      "fromVersion": "2012.2.725",
+      "toVersion": "2012.2.912",
+      "file": "2012.2.725-to-2012.2.912.json",
+      "commit": "",
+      "sha256": "af62020d91be40b3435e3c7b19dff840d80e58fd47f3396d0c1b14c6d4c86be6"
+    },
+    {
+      "fromVersion": "2012.2.607",
+      "toVersion": "2012.2.725",
+      "file": "2012.2.607-to-2012.2.725.json",
+      "commit": "",
+      "sha256": "100754d69853d4750d7e68a35de9c8679f9a914d318cf7e00ce63946a5bc3bd9"
+    },
+    {
+      "fromVersion": "2012.1.326",
+      "toVersion": "2012.2.607",
+      "file": "2012.1.326-to-2012.2.607.json",
+      "commit": "",
+      "sha256": "a8d946e0c0421275384a71eaa1db60ee5cb3570d9d4a4b6e5b38c01496d7d892"
+    },
+    {
+      "fromVersion": "2012.1.215",
+      "toVersion": "2012.1.326",
+      "file": "2012.1.215-to-2012.1.326.json",
+      "commit": "",
+      "sha256": "737aaa4766702cb1fdee05cd61fecd207b75cbbcea78abee5ec807582b588297"
+    }
+  ]
+}

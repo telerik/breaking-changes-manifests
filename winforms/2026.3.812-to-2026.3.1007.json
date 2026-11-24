@@ -1,0 +1,186 @@
+{
+  "fromVersion": "2026.3.812",
+  "toVersion": "2026.3.1007",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Folder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.Folder",
+      "New": "",
+      "Message": "Type 'Folder' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Folder2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.Folder2",
+      "New": "",
+      "Message": "Type 'Folder2' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "FolderItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.FolderItem",
+      "New": "",
+      "Message": "Type 'FolderItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "FolderItems",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.FolderItems",
+      "New": "",
+      "Message": "Type 'FolderItems' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellDispatch",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch",
+      "New": "",
+      "Message": "Type 'IShellDispatch' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellDispatch2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch2",
+      "New": "",
+      "Message": "Type 'IShellDispatch2' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellDispatch3",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch3",
+      "New": "",
+      "Message": "Type 'IShellDispatch3' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellDispatch4",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch4",
+      "New": "",
+      "Message": "Type 'IShellDispatch4' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellDispatch5",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch5",
+      "New": "",
+      "Message": "Type 'IShellDispatch5' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellDispatch6",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch6",
+      "New": "",
+      "Message": "Type 'IShellDispatch6' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellLinkDual",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellLinkDual",
+      "New": "",
+      "Message": "Type 'IShellLinkDual' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IShellLinkDual2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellLinkDual2",
+      "New": "",
+      "Message": "Type 'IShellLinkDual2' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "Shell",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.Shell",
+      "New": "",
+      "Message": "Type 'Shell' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ShellLinkObject",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.ShellLinkObject",
+      "New": "",
+      "Message": "Type 'ShellLinkObject' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatSendButtonElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.LightVisualElement",
+      "New": "Telerik.WinControls.UI.LightVisualButtonElement",
+      "Message": "Base type of 'ChatSendButtonElement' changed from 'Telerik.WinControls.UI.LightVisualElement' to 'Telerik.WinControls.UI.LightVisualButtonElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatShowToolbarElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.LightVisualElement",
+      "New": "Telerik.WinControls.UI.LightVisualButtonElement",
+      "Message": "Base type of 'ChatShowToolbarElement' changed from 'Telerik.WinControls.UI.LightVisualElement' to 'Telerik.WinControls.UI.LightVisualButtonElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "LightVisualSvgButtonElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.LightVisualSvgButtonElement",
+      "New": "",
+      "Message": "Type 'LightVisualSvgButtonElement' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "PromptInputSuggestionsButton",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.LightVisualSvgButtonElement",
+      "New": "Telerik.WinControls.UI.LightVisualButtonElement",
+      "Message": "Base type of 'PromptInputSuggestionsButton' changed from 'Telerik.WinControls.UI.LightVisualSvgButtonElement' to 'Telerik.WinControls.UI.LightVisualButtonElement'."
+    }
+  ]
+}

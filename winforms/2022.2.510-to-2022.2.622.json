@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2022.2.510",
+  "toVersion": "2022.2.622",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ImageContextCommandBase",
+      "Member": "GetCurrentSelectedInline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Please use RichTextBoxCommandBase.GetSelectedInlineOrSelectCurrent instead."
+    }
+  ]
+}

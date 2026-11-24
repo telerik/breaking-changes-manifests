@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2021.2.511",
+  "toVersion": "2021.2.615",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "FoldingRegionMatch",
+      "Member": "Index",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property can still be accessed, but is now read-only"
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "FoldingRegionMatch",
+      "Member": "IsStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property can still be accessed, but is now read-only"
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "FoldingRegionMatch",
+      "Member": "Tag",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property can still be accessed, but is now read-only"
+    }
+  ]
+}

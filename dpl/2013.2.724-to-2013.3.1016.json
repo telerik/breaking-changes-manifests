@@ -1,0 +1,266 @@
+{
+  "fromVersion": "2013.2.724",
+  "toVersion": "2013.3.1016",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Annotation",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the Annotation class modifier is changed to abstract."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BinaryOperatorExpression<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, RadExpression)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the BinaryOperatorExpression class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColonExpression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013, the ColonExpression class is renamed to RangeExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColonExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, RadExpression)",
+      "New": "",
+      "Message": "With Q3 2013, the ColonExpression class is renamed to RangeExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColonExpression",
+      "Member": "GetValueOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellReferenceRangeExpression[])",
+      "New": "",
+      "Message": "With Q3 2013, the ColonExpression class is renamed to RangeExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColonExpression",
+      "Member": "OperandsType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013, the ColonExpression class is renamed to RangeExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColonExpression",
+      "Member": "OperatorInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013, the ColonExpression class is renamed to RangeExpression."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ComparisonOperatorExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, RadExpression)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the ComparisonOperatorExpression class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ConstantExpression<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the ConstantExpression class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NumberBinaryOperatorExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, RadExpression)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the NumberBinaryOperatorExpression class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "OperatorInfos",
+      "Member": "Colon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013, the Colon field of the OperatorInfos class is renamed to Range."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RadExpression",
+      "Member": "TryParse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Worksheet, CellIndex, RadExpression&)",
+      "New": "",
+      "Message": "With Q3 2013, a TryParse method of RadExpression is deleted. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "StringBinaryOperatorExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression, RadExpression)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the StringBinaryOperatorExpression class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnaryOperatorExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the UnaryOperatorExpression class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentInfo",
+      "Member": "IsValid",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013, a IsValid method of ArgumentInfo is deleted. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionInfo",
+      "Member": "GetArguments",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q3 2013, a IsValid method of ArgumentInfo is deleted. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DelimitedValuesFormatProviderBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the DelimitedValuesFormatProviderBase class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CurrencyInfo",
+      "Member": "Symbol",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013, the class member Symbol field of the CurrencyInfo class is changed to property member."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellValueBase<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the CellValueBase class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellValueFactory",
+      "Member": "ToCellValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadExpression)",
+      "New": "",
+      "Message": "With Q3 2013, the ToCellValue method of the CellValueFactory class is deleted. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HyperlinkCollection",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits CellRangeInsertedOrRemovedAwareCollection class. Proprty/method/field is moved to  the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HyperlinkInfo",
+      "Member": "CreateMailtoHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String)",
+      "New": "",
+      "Message": "With Q2 2013, a CreateMailtoHyperlink method of the HyperlinkInfo class is deleted. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SheetViewStateBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the SheetViewStateBase class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WidthHeightBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Boolean)",
+      "New": "",
+      "Message": "With Q2 2013 SP1, the consturctor access modifier of the WidthHeightBase class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorksheetPartBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP1, the WorksheetPartBase class is deleted. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "WorksheetPartBase",
+      "Member": "Worksheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP1, the Worksheet property of the WorksheetPartBase class is deleted. Contact Telerik support if this class is critical for your developement."
+    }
+  ]
+}

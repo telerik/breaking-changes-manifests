@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2019.2.510",
+  "toVersion": "2019.2.618",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTabbedWindow",
+      "Member": "ItemsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The Items property is now IList and returns the Items of the underlying RadTabControl."
+    }
+  ]
+}

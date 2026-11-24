@@ -1,0 +1,836 @@
+{
+  "fromVersion": "2015.2.623",
+  "toVersion": "2015.2.728",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "CanExecute",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "ContinueRouting",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "Parameter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, CanExecuteRoutedEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, CanExecuteRoutedEventArgs)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "Executed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "PreviewCanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "PreviewExecuted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventArgs",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventArgs",
+      "Member": "Parameter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventArgs type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, ExecutedRoutedEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, ExecutedRoutedEventArgs)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ICommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The ICommand interface is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ICommand",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ICommand interface is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ICommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The ICommand interface is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedCommand",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedUICommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedUICommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedUICommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedUICommand",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RoutedUICommand",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinControls.Diagram.Input namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "IContainerShape",
+      "Member": "Children",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ChildrenItems instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "CanExecute",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "ContinueRouting",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventArgs",
+      "Member": "Parameter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, CanExecuteRoutedEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CanExecuteRoutedEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, CanExecuteRoutedEventArgs)",
+      "New": "",
+      "Message": "The CanExecuteRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": "Executed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": "PreviewCanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "CommandBinding",
+      "Member": "PreviewExecuted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CommandBinding type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventArgs",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventArgs",
+      "Member": "Parameter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventArgs type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, ExecutedRoutedEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ExecutedRoutedEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, ExecutedRoutedEventArgs)",
+      "New": "",
+      "Message": "The ExecutedRoutedEventHandler delegate is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ICommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The ICommand interface is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ICommand",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ICommand interface is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ICommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The ICommand interface is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedCommand",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The RoutedCommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedUICommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedUICommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedUICommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedUICommand",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RoutedUICommand",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RoutedUICommand type is moved to the Telerik.WinForms.Documents.RichTextBoxCommands namespace"
+    }
+  ]
+}

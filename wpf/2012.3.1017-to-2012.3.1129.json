@@ -1,0 +1,4336 @@
+{
+  "fromVersion": "2012.3.1017",
+  "toVersion": "2012.3.1129",
+  "changes": [
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderCompletedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the DataProviderCompletedEventArgs class to DataProviderStatusChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderCompletedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Exception)",
+      "New": "",
+      "Message": "Renamed the DataProviderCompletedEventArgs class to DataProviderStatusChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderCompletedEventArgs",
+      "Member": "Error",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the DataProviderCompletedEventArgs class to DataProviderStatusChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IDataProvider",
+      "Member": "Completed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the Completed event to StatusChanged."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IDataProvider",
+      "Member": "FieldDescriptionsProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed the FieldDescriptionsProvider from the interface."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "AggregateDescriptionCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the AggregateDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "ClearAggregateDescriptions",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the AggregateDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "ClearColumnGroupDescriptions",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ColumnGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "ClearFilterDescriptions",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the FilterDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "ClearRowGroupDescriptions",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RowGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "ColumnGroupDescriptionCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the GroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "FilterDescriptionCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the FilterDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Use the AggregateDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetColumnGroupDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Use the ColumnGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetFilterDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Use the FilterDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetRowGroupDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Use the RowGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "InsertAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, IAggregateDescription)",
+      "New": "",
+      "Message": "Use the AggregateDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "InsertColumnGroupDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, IGroupDescription)",
+      "New": "",
+      "Message": "Use the ColumnGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "InsertFilterDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, FilterDescription)",
+      "New": "",
+      "Message": "Use the FilterDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "InsertRowGroupDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, IGroupDescription)",
+      "New": "",
+      "Message": "Use the RowGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "RowGroupDescriptionCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RowGroupDescriptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ObservableCloneable",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use SettingsNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ObservableCloneable",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use SettingsNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ObservableCloneable",
+      "Member": "OnPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use SettingsNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ObservableCloneable",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use SettingsNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionProviderBase",
+      "Member": "GetAggregateDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Moved the method into DataProviderBase class."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionProviderBase",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription)",
+      "New": "",
+      "Message": "Moved the method into DataProviderBase class."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionProviderBase",
+      "Member": "GetFilterDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Moved the method into DataProviderBase class."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionProviderBase",
+      "Member": "GetGroupDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Moved the method into DataProviderBase class."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionProviderBase",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription, Object)",
+      "New": "",
+      "Message": "Moved the method into DataProviderBase class."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionProvider",
+      "Member": "GetAggregateDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Moved the method into IDataProvider interface."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription)",
+      "New": "",
+      "Message": "Moved the method into IDataProvider interface."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionProvider",
+      "Member": "GetFilterDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Moved the method into IDataProvider interface."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionProvider",
+      "Member": "GetGroupDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Moved the method into IDataProvider interface."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription, Object)",
+      "New": "",
+      "Message": "Moved the method into IDataProvider interface."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "KeyedContainerNode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ContainerNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "KeyedContainerNode",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, String, ContainerNodeRole)",
+      "New": "",
+      "Message": "Use ContainerNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "KeyedContainerNode",
+      "Member": "Key",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ContainerNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceFieldDescriptionsProvider",
+      "Member": "GetAggregateDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceFieldDescriptionsProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceFieldDescriptionsProvider",
+      "Member": "GetFilterDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceFieldDescriptionsProvider",
+      "Member": "GetGroupDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceFieldDescriptionsProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription, Object)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldDescriptionsProviderBase",
+      "Member": "GetAggregateDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldDescriptionsProviderBase",
+      "Member": "GetFilterDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldDescriptionsProviderBase",
+      "Member": "GetGroupDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldInfoNode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use FieldInfoNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldInfoNode",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "Use FieldInfoNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldInfoNode",
+      "Member": "Key",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use FieldInfoNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldInfoNode",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use FieldInfoNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "OlapFieldInfoNode",
+      "Member": "ParentKey",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use FieldInfoNode class instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "CellAggregateValue",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed CellAggregateValue class identifier from internal to public sealed."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "CellAggregateValue",
+      "Member": "Description",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed CellAggregateValue class identifier from internal to public sealed and made property readonly."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "CellAggregateValue",
+      "Member": "FormattedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed CellAggregateValue class identifier from internal to public sealed and made property readonly."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "CellAggregateValue",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed CellAggregateValue class identifier from internal to public sealed and made property readonly."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderBase",
+      "Member": "Completed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the Completed event to StatusChanged."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Adomd.dll",
+      "Type": "AdomdFieldDescriptionProvider",
+      "Member": "GetAggregateDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Adomd.dll",
+      "Type": "AdomdFieldDescriptionProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Adomd.dll",
+      "Type": "AdomdFieldDescriptionProvider",
+      "Member": "GetGroupDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Adomd.dll",
+      "Type": "AdomdFieldDescriptionProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription, Object)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Xmla.dll",
+      "Type": "XmlaFieldDescriptionProvider",
+      "Member": "GetAggregateDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Xmla.dll",
+      "Type": "XmlaFieldDescriptionProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Xmla.dll",
+      "Type": "XmlaFieldDescriptionProvider",
+      "Member": "GetGroupDescriptionForFieldDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPivotFieldInfo)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Xmla.dll",
+      "Type": "XmlaFieldDescriptionProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAggregateDescription, Object)",
+      "New": "",
+      "Message": "The method has been moved to the IDataProvider implementations."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "CollectionEditorCommands",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is now static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasurePresenterAutomationPeerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FeaturedMeasurePresenter)",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "HeatMapLabelsControlAutomationPeerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FastItemsControlBase)",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTreeMapBaseAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadTreeMapBase)",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "StackedDataBarAutomationPeerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataItemBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataBarBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BulletGraphClippingPanelBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBulletGraphBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GaugeBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GraphicScale",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IndicatorData",
+      "Member": "OffPostion",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed property to OffPosition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IndicatorData",
+      "Member": "OffPostionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed property to OffPositionProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "LinearGauge",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "LogarithmicDistributionBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "ScaleBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MemberDefinitionBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapShape",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FastItemsControlBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadLinearSparklineBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadSparklineBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "ItemHeaderStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "ItemHeaderStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "Selection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionChangedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionEndProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "SelectionStartProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalControlBase",
+      "Member": "HeaderStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalControlBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalControlBase",
+      "Member": "HeaderStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalControlBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalControlBase",
+      "Member": "IsDragSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalControlBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalControlBase",
+      "Member": "IsDragSelectedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeBarIntervalControlBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimeBarPanelBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelineItemControlBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodContainerBase",
+      "Member": "ItemHeaderStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodContainerBase",
+      "Member": "ItemHeaderStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodContainerBase",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodControlBase",
+      "Member": "HeaderStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodControlBase",
+      "Member": "HeaderStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is obsolete and will be removed. Use TimeIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramAnimations",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the class static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramSerializationRoutedEventArgs",
+      "Member": "Diagram",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramAdornerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor identifier from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramAdornerBase",
+      "Member": "GetRotationElementBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramAdornerBase",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed overriden method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "AnchorPoint1",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "AnchorPoint2",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "ControlPoint1",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "ControlPoint2",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "GetBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "GetPathSegment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "GetSegmentsRect",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "IsComplete",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Primitives",
+      "Type": "DrawingToolSegment",
+      "Member": "IsLine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved DrawingToolSegment class out of DrawingAdorner class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Utilities",
+      "Type": "BinaryStructConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Made BinaryStructConverter class private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "DiagramExtensionCommands",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made DiagramExtensionCommands class static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "DiagramExtensionProperties",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made DiagramExtensionCommands class static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadDiagramPrintPreviewItem",
+      "Member": "PagePreviewImageHieght",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the property to PagePreviewImageHeight."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadDiagramPrintPreviewItem",
+      "Member": "PagePreviewImageHieghtProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the property to PagePreviewImageHeightProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadDiagramToolbox",
+      "Member": "RegularButtonStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadDiagramToolbox",
+      "Member": "RegularButtonStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadDiagramToolbox",
+      "Member": "SketchyButtonStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadDiagramToolbox",
+      "Member": "SketchyButtonStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DoubleRangeBase",
+      "Member": "SelectionRangeChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use SelectionChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadFluidContentControl",
+      "Member": "LargeToNormalThreshold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use NormalToLargeThreshold instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadFluidContentControl",
+      "Member": "LargeToNormalThresholdProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use NormalToLargeThreshold instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadFluidContentControl",
+      "Member": "SmallToNormalThreshold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use NormalToSmallThreshold instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadFluidContentControl",
+      "Member": "SmallToNormalThresholdProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use NormalToSmallThreshold instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "AttachedPropertyProviderAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "AttachedPropertyProviderAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "AttachedPropertyProviderAttribute",
+      "Member": "AttachedPropertyProviderType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "CustomPropertyProviderAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "CustomPropertyProviderAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "CustomPropertyProviderAttribute",
+      "Member": "CustomPropertyProviderType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PropertyProviderAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PropertyProviderAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PropertyProviderAttribute",
+      "Member": "PropertyProviderType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.EntityFramework.dll",
+      "Type": "RadEntityFrameworkDataSource",
+      "Member": "IsValidObjectQueryProperty",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PropertyInfo)",
+      "New": "",
+      "Message": "Renamed to IsValidQueryProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentViewerBase",
+      "Member": "IsInPanMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Mode property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentViewerBase",
+      "Member": "IsInPanModeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Mode property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlersController",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IFixedDocumentPresenter)",
+      "New": "",
+      "Message": "Changed the method accessor from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlersController",
+      "Member": "GetCursor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Changed the method accessor from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlersController",
+      "Member": "RegisterMouseLostCapture",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the method accessor from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlersController",
+      "Member": "RegisterMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Changed the method accessor from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlersController",
+      "Member": "Release",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the method accessor from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttScrollingService",
+      "Member": "ScrollHozirontalTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, GanttScrollArea)",
+      "New": "",
+      "Message": "Renamed to ScrollHorizontalTo."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "IListMultyCurrentData",
+      "Member": "CurrentItemIndexes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the interface internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ResourcesExtension",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ResourcesExtension",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ResourcesExtension",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ResourcesExtension",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ResourcesExtension",
+      "Member": "ProvideValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IServiceProvider)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ResourcesExtension",
+      "Member": "ResourceManager",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ColumnFilterDescriptor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(GridViewColumn)",
+      "New": "",
+      "Message": "Changed the accessor of constructor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCell",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(GridViewDataControl)",
+      "New": "",
+      "Message": "Removed one of constructors."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCellBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewFooterCellBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewRowItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "IndicatorPresenter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "IndicatorPresenter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "IndicatorPresenter",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "PercentComboBox",
+      "Member": "RadComboboxName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to RadComboBoxName."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "InlineToolSettingsPane",
+      "Member": "ButtonOKName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to ButtonOkName."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "ToolSettingsPanel",
+      "Member": "ButtonOKName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to ButtonOkName."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "AdditionalItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "AdditionalItemPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "AdditionalItemPositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "AdditionalItemProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "CollectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "Source",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "AddItemAdapter",
+      "Member": "SourceProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class will be removed. Please use AddItemAdapterCollection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadColorSelector",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedInputBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of constructor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadRatingItem",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed overriden method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ChessboardEffect",
+      "Member": "SqaureSizeX",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SquareSizeX."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ChessboardEffect",
+      "Member": "SqaureSizeXProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SquareSizeXProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ChessboardEffect",
+      "Member": "SqaureSizeY",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SquareSizeY."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ChessboardEffect",
+      "Member": "SqaureSizeYProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SquareSizeYProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "ShouldCloseOnKeyboardFocusWithinChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "ShouldCloseOnMouseButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "ShouldCloseOnMouseButtonUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "ShouldRecaptureMouse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTabControl",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTileView",
+      "Member": "IsLayoutChanging",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTileView",
+      "Member": "PosibleDockingPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to PossibleDockingPosition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTileView",
+      "Member": "PosibleDockingPositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to PossibleDockingPositionProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTileViewItem",
+      "Member": "OnSelected",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadRoutedEventArgs)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTileViewItem",
+      "Member": "OnUnselected",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadRoutedEventArgs)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TileViewPanel",
+      "Member": "MakeVisible",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Rect)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TileViewPanel",
+      "Member": "MakeVisible",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Rect)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of constructor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "BreadcrubmItemCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to BreadcrumbItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "BreadcrubmItemCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to BreadcrumbItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindowInteropHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of constructor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "MinimizedOutlookBarArea",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "MinimizedOutlookBarItem",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadTabControlBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of constructor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "DataProviderToFieldListViewModelLink",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "DataProviderToFieldListViewModelLink",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClass8",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClass8",
+      "Member": "<SetupViewModelFromProvider>b__4",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Field)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClass8",
+      "Member": "name",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClassa",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClassa",
+      "Member": "<SetupViewModelFromProvider>b__5",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Field)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClassa",
+      "Member": "name",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClassc",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClassc",
+      "Member": "<SetupViewModelFromProvider>b__6",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Field)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClassc",
+      "Member": "name",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClasse",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClasse",
+      "Member": "<SetupViewModelFromProvider>b__7",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Field)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FieldList",
+      "Type": "<>c__DisplayClasse",
+      "Member": "name",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "DataProviderToFieldListViewModelLink",
+      "Member": "DataProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "DataProviderToFieldListViewModelLink",
+      "Member": "ViewModel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Field",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, ContainerNodeRole)",
+      "New": "",
+      "Message": "This method identifier is now internal. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Field",
+      "Member": "FieldInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is now read-only. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "Changed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "RootField",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "TryAdd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldCollection, IField)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "TryMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldCollection, Int32, IField)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "TryRemove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IField)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "TryRemoveAt",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldCollection, Int32)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "ValuesPositionField",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldPayload",
+      "Member": "Destination",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldPayload",
+      "Member": "DestinationIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldPayload",
+      "Member": "FieldSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldPayload",
+      "Member": "RemoveOnComplete",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to RemoveFromSource."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldPayload",
+      "Member": "Source",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Filter",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted - use Description.DisplayName property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Filter",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Filter",
+      "Member": "FilterDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to Description."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "IField",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted - use Description.DisplayName property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Label",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted - use Description.DisplayName property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Label",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class doesn't implement INotifyPropertyChanged interface anymore."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Value",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted - use Description.DisplayName property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Value",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class doesn't implement INotifyPropertyChanged interface anymore."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ValuesPositionField",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted - use Description.DisplayName property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ValuesPositionField",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "QuickAccessToolBar",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made method private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "Command",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the base class from WPF ListBox to Telerik RadListBox. RadListBox provides that property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "CommandParameter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the base class from WPF ListBox to Telerik RadListBox. RadListBox provides that property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "CommandParameterProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the base class from WPF ListBox to Telerik RadListBox. RadListBox provides that property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "CommandProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the base class from WPF ListBox to Telerik RadListBox. RadListBox provides that property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "CommandTarget",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the base class from WPF ListBox to Telerik RadListBox. RadListBox provides that property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "CommandTargetProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the base class from WPF ListBox to Telerik RadListBox. RadListBox provides that property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed override method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "MultipleUndoControl",
+      "Member": "MULTIPLE_UNDO_COMMANDS_SHOW_LIMIT",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to MultipleUndoCommandsShowLimit."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RulerThumb",
+      "Member": "IsFocused",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RulerThumb",
+      "Member": "IsFocusedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "StylesGallery",
+      "Member": "SNAPSHOT_RTB_HEIGHT",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the field private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "StylesGallery",
+      "Member": "SNAPSHOT_RTB_WIDTH",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the field private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ManageStylesDialog",
+      "Member": "SNAPSHOT_RTB_HEIGHT",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the field private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ManageStylesDialog",
+      "Member": "SNAPSHOT_RTB_WIDTH",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the field private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ReferenceTypeVewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to ReferenceTypeViewModel."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ReferenceTypeVewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ReferenceType, String)",
+      "New": "",
+      "Message": "Class renamed to ReferenceTypeViewModel."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ReferenceTypeVewModel",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to ReferenceTypeViewModel."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ReferenceTypeVewModel",
+      "Member": "Type",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to ReferenceTypeViewModel."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "TabStopsPropertiesDialog",
+      "Member": "tabStopsList",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TabStopsList property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "CharacterProperties",
+      "Member": "context",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Context property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "CharacterProperties",
+      "Member": "SetCurrenStyleDefinition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(StyleDefinition)",
+      "New": "",
+      "Message": "Renamed to SetCurrentStyleDefinition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "NumberingProperties",
+      "Member": "SetCurrenListStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ListStyle, Action`3, RadRichTextBox)",
+      "New": "",
+      "Message": "Renamed to SetCurrentListStyle"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ParagraphProperties",
+      "Member": "context",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Context property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ParagraphProperties",
+      "Member": "SetCurrenStyleDefinition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(StyleDefinition)",
+      "New": "",
+      "Message": "Renamed to SetCurrentStyleDefinition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "SpanProperties",
+      "Member": "SetCurrenStyleDefinition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(StyleDefinition)",
+      "New": "",
+      "Message": "Renamed to SetCurrentStyleDefinition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "TableProperties",
+      "Member": "SetCurrenStyleDefinition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(StyleDefinition)",
+      "New": "",
+      "Message": "Renamed to SetCurrentStyleDefinition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "StyleData",
+      "Member": "AtachEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to AttachEvents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ListStyleData",
+      "Member": "AtachEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to AttachEvents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ListStyleData",
+      "Member": "contextMenuVisibility",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ContextMenuVisibility property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ObservableListStyleCollection",
+      "Member": "AtachEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to AttachEvents."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "PercentComboBox",
+      "Member": "RadComboboxName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to RadComboBoxName."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DefaultDragDropBehavior",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DefaultDragDropBehavior",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "CanDrop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "CanResize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "CanStartDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "CanStartResize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "Drop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "GetDragDropState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IDataObject, IEnumerable, IServiceProvider)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "InitializeDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "Resize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "ValidateDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IDragDropBehavior",
+      "Member": "ValidateExternalDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, DragDropState)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetColumnHeaders",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadScheduleViewAutomationPeer that is under the Telerik.Windows.Automation.Peers namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Use the RadScheduleViewAutomationPeer that is under the Telerik.Windows.Automation.Peers namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetRowHeaders",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadScheduleViewAutomationPeer that is under the Telerik.Windows.Automation.Peers namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DecorationBlock",
+      "Member": "End",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ActualEnd instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DecorationBlock",
+      "Member": "Start",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ActualStart instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior for custom drag drop implementations instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable, IEnumerable`1)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior for custom drag drop implementations instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable, IEnumerable`1)",
+      "New": "",
+      "Message": "Use ScheduleViewDragDropBehavior for custom drag drop implementations instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "AlignmentService",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the class static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "CustomConnectorPosition",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the class static."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramItemsEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DrawingState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the DrawCommand class to a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DrawingState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the DrawCommand class to a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DrawingState",
+      "Member": "AnchorPoints",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the DrawCommand class to a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DrawingState",
+      "Member": "ControlPoints",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the DrawCommand class to a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "GraphController",
+      "Member": "CreateUndoableGeometryShape",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ICommand&)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IContainerService",
+      "Member": "CreateUndoableGeometryShape",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ICommand&)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraphInternal",
+      "Member": "GetRotationPartBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "PrintPreview",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "InlineBoxPositionHandler",
+      "Member": "MoveToLocation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF)",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PositionHandlerWalker",
+      "Member": "MoveUpUntill",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Func`2)",
+      "New": "",
+      "Message": "Renamed to MoveUpUntil."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "CanMoveToNext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "CanMoveToPrevious",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "MoveToFirst",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "MoveToLast",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "MoveToNext",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "MoveToPrevious",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowPositonHandler",
+      "Member": "SetChildPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "Class renamed to TableRowPositionHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutUtils",
+      "Member": "RTLTranslate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect, Rect)",
+      "New": "",
+      "Message": "Renamed to RtlTranslate."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadTextMeasurer",
+      "Member": "BASE_FONT_SIZE",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to BaseFontSize."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentList",
+      "Member": "DecreaseRightIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentList",
+      "Member": "IncreaseRightIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BookmarkRangeStart",
+      "Member": "HIDDEN_PREFIX",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to HiddenPrefix."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "SetCurrenEditingSpanStyleName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Renamed to SetCurrentEditingSpanStyleName."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableOfContentsField",
+      "Member": "DEFAULT_ALIGNMENT_STRING",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to DefaultAlignmentString."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BibliographicReferenceStyleBase",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Removed overriden method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentSpellChecker",
+      "Member": "EditDistanceCoeficient",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to EditDistanceCoefficient."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IgnoredWordDictionary",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPrintPresenter",
+      "Member": "IsFocused",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use IDocumentEditorPresenter.IsFocused."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CommentsUILayer",
+      "Member": "currentUpdateContext",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the field private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableAdorner",
+      "Member": "isActiveAdorner",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Made the field private."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.Html.dll",
+      "Type": "HtmlParserOptions",
+      "Member": "WrapAttVals",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to WrapAttributeValues."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.OpenXml.dll",
+      "Type": "DocxDocumentDefaults",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.OpenXml.dll",
+      "Type": "DocxDocumentDefaults",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.OpenXml.dll",
+      "Type": "DocxDocumentDefaults",
+      "Member": "DEFAULT_LINE_SPACING",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "CellInfoBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragResizeSlotHightlightInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragResizeSlotHightlightInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Range`1, Int32, Int32)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragResizeSlotHightlightInfo",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragResizeSlotHightlightInfo",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "GroupEngine",
+      "Member": "SupressGrouping",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SuppressGrouping."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "GroupHeaderContainerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "HeaderedTickContainer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ITimeLineVisualizationBehavior",
+      "Member": "DataChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. The PropertyChanged event with String.Empty will be fired instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ITimeRulerVisualizationBehavior",
+      "Member": "DataChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. The PropertyChanged event with String.Empty will be fired instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LogicalCanvasDataSourceBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Made the class internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "DestinationServiceProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "DestinationSlot",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "DraggedItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "DragPointOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "IsResizing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "IsResizingFromEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "SourceServiceProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragResizePayload",
+      "Member": "TargetItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to SchedulingDragOperationPayload."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SlotInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Range`1, Int32, Int32)",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "TimeRulerLine",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "PlatformIndependantFreezable",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the class to PlatformIndependentFreezable."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "PlatformIndependantFreezable",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the class to PlatformIndependentFreezable."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "PlatformIndependantFreezable",
+      "Member": "CreateInstanceCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the class to PlatformIndependentFreezable."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "PlatformIndependantFreezable",
+      "Member": "CreateInstanceOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed the class to PlatformIndependentFreezable."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "Range<T>",
+      "Member": "End",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the End property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "Range<T>",
+      "Member": "Start",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Start property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "CompressedRenderingStatistics",
+      "Member": "GetLelvelsLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to GetLevelsLength."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IRenderingStatistics",
+      "Member": "GetLelvelsLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to GetLevelsLength."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "ArrangeCount",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "ArrangeLocalIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "MeasureCount",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "MeasureLocalIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "TraceArrange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "TraceArrangeStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "TraceMeasure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LayoutOrderTest",
+      "Member": "TraceMeasureStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LogicalCanvasPanel",
+      "Member": "DataSource",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed property accessor from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "VirtualizedPanel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the constructor accessor from public to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": "currentHourContainerType",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to CurrentHourContainerType."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": "GetContainerType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Made the method public virtual."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": "groupTickContainerType",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to GroupTickContainerType."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": "majorTickContainerType",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to MajorTickContainerType."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerContainerSelector",
+      "Member": "minorTickContainerType",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed to MinorTickContainerType."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "HashCodeHelper",
+      "Member": "GenerateCompositeHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "HashCodeHelper",
+      "Member": "GenerateCompositeHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IMouseOverHighlightHelper",
+      "Member": "ClearHighlight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IMouseOverHighlightHelper",
+      "Member": "HighlightedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IMouseOverHighlightHelper",
+      "Member": "UpdateHighlightOnUserInteraction",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, SelectionMouseState)",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IMouseOverHighlightItem",
+      "Member": "ChangeHighlight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IMouseOverHighlightItem",
+      "Member": "IsMouseOverHighlighted",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IMouseOverHighlightItem",
+      "Member": "MouseOverHighlightHelper",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ISelectionHelper",
+      "Member": "ClearSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ISelectionHelper",
+      "Member": "GetSelectedItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ISelectionHelper",
+      "Member": "SelectedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ISelectionHelper",
+      "Member": "UpdateSelectionOnUserInteraction",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, SelectionMouseState)",
+      "New": "",
+      "Message": "Moved the interface into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "MouseOverHighlightHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of the class from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "MouseOverHighlightHelper",
+      "Member": "ClearHighlight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of the class from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "MouseOverHighlightHelper",
+      "Member": "HighlightedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the accessor of the class from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "MouseOverHighlightHelper",
+      "Member": "OnItemHighlighted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Changed the accessor of the class from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "MouseOverHighlightHelper",
+      "Member": "OnItemUnhighlighted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Changed the accessor of the class from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "MouseOverHighlightHelper",
+      "Member": "UpdateHighlightOnUserInteraction",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, SelectionMouseState)",
+      "New": "",
+      "Message": "Changed the accessor of the class from public to internal."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "ChangeHighlight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "ChangeSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "ChangeVisualState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "DataItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "GetDataItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "GoToState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, String[])",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "IsMouseOverHighlighted",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "IsMouseOverHighlightedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "MouseOverHighlightHelper",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnGotFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RoutedEventArgs)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnLostFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RoutedEventArgs)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnMouseEnter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseEventArgs)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnMouseLeave",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseEventArgs)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnMouseLeftButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseButtonEventArgs)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "OnMouseRightButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseButtonEventArgs)",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SelectorItemBase",
+      "Member": "SelectionHelper",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved the class into Telerik.Windows.Controls.Scheduling.Internal namespace."
+    }
+  ]
+}

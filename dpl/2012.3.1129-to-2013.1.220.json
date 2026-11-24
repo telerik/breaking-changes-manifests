@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2012.3.1129",
+  "toVersion": "2013.1.220",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedDocumentElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FixedDocumentElement' has been removed. Remove all usages and check release notes for a replacement."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2025.2.520",
+  "toVersion": "2025.3.812",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "MapSearchBarElement",
+      "Member": "SearchProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "",
+      "New": "",
+      "Message": "Cast the property value to IAzureMapSearchProvider if using Azure Maps, or to IMapSearchProvider if using Bing Maps."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2016.2.613",
+  "toVersion": "2016.3.914",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RadRichTextBoxViewModelBase",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' removed from 'RadRichTextBoxViewModelBase'. Check the updated API for a replacement."
+    }
+  ]
+}

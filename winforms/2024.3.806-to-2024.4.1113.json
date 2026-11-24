@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2024.3.806",
+  "toVersion": "2024.4.1113",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "HandleDocumentCaretPositionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Subscribe to the document's CaretPosition.PositionChanged event to track for cursor position changes."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "HandleDocumentCaretPositionChanging",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Subscribe to the document's CaretPosition.PositionChanging event to track for cursor position changes."
+    }
+  ]
+}

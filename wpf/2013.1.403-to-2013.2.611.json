@@ -1,0 +1,2776 @@
+{
+  "fromVersion": "2013.1.403",
+  "toVersion": "2013.2.611",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IClusterGenerator",
+      "Member": "GetBindingForLocation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2013 SP1, a GetBindingForLocation method of the IClusterGenerator interface is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IClusterGenerator",
+      "Member": "GetLocationFromItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2013 SP1, a GetBindingForLocation method of the IClusterGenerator interface is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "LogicalToScreenParameters",
+      "Member": "ActualWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2013 SP1, a ActualWidth property of the LogicalToScreenParameters class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapMathHelper",
+      "Member": "GetBestView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, IMapPropertyAccessor)",
+      "New": "",
+      "Message": "With Q1 2013 SP1, a GetBestView method of the MapMathHelper is moved to Telerik.Windows.Controls.Map.VisualizationLayer class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapShapeBindableWrapper",
+      "Member": "Data",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Data property of the MapShapeBindableWrapper class is renamed to ShapeData."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramContainerShape",
+      "Member": "ContainerLayout",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted ContainerLayout property of RadDiagramContainerShape class is removed. The container will be always Auto."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramContainerShape",
+      "Member": "ContainerLayoutProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted ContainerLayoutProperty field of RadDiagramContainerShape class is removed. The container will be always Auto."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TemplateVisualStateAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TemplateVisualStateAttribute class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TemplateVisualStateAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a constructor of the TemplateVisualStateAttribute class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TemplateVisualStateAttribute",
+      "Member": "GroupName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a GroupName property of the TemplateVisualStateAttribute class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TemplateVisualStateAttribute",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Name property of the TemplateVisualStateAttribute class is removed. Contact Telerik support if this method is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadBusyIndicator)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "IsReadOnly",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "LargeChange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "Maximum",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "Minimum",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "SmallChange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "Toggle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "ToggleState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadBusyIndicatorAutomationPeer",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadBusyIndicatorAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PaneGroupBase)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "CreateItemAutomationPeer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBaseAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.PaneGroupBaseAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocking)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<>c__DisplayClass1",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<>c__DisplayClass1",
+      "Member": "<GetSelection>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadPaneAutomationPeer)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "<>c__DisplayClass1",
+      "Member": "activePane",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "CanSelectMultiple",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "GetSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadDockingAutomationPeer",
+      "Member": "IsSelectionRequired",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadDockingAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, PaneGroupBaseAutomationPeer)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadPaneAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadSplitContainer)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "DockPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadSplitContainerAutomationPeer",
+      "Member": "SetDockPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DockPosition)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadSplitContainerAutomationPeer members instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneGroupBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the constructor access modifier of PaneGroupBase class is changed to protected."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneHeader",
+      "Member": "IsDragging",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the obsoleted IsDragging property is removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "PaneHeader",
+      "Member": "IsDraggingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the obsoleted IsDraggingProperty field is removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Expressions.dll",
+      "Type": "EditorCategoryModel",
+      "Member": "DefaultImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DefaultImage property of the EditorCategoryModel class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Expressions.dll",
+      "Type": "EditorCategoryModel",
+      "Member": "ExpandedImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ExpandedImage property of the EditorCategoryModel class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InvertColorsEffect",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the InvertColorsEffect class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InvertColorsEffect",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the InvertColorsEffect class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InvertColorsEffect",
+      "Member": "Input",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the InvertColorsEffect class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InvertColorsEffect",
+      "Member": "InputProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the InvertColorsEffect class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCellBase",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a OnApplyTemplate method of the GridViewCellBase class is deleted. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockAutomationPeer",
+      "Member": "CanSelectMultiple",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockAutomationPeer class is changed.This class now inherits RadListBoxAutomationPeer class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockAutomationPeer class is changed.This class now inherits RadListBoxAutomationPeer class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockAutomationPeer",
+      "Member": "GetSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockAutomationPeer class is changed.This class now inherits RadListBoxAutomationPeer class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockAutomationPeer",
+      "Member": "IsSelectionRequired",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockAutomationPeer class is changed.This class now inherits RadListBoxAutomationPeer class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockItem",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockItem class is changed.This class now inherits RadListBoxItem class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockItem",
+      "Member": "IsSelectedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockItem class is changed.This class now inherits RadListBoxItem class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockItem",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, the base class of RadClockItem class is changed.This class now inherits RadListBoxItem class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadComboBox)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "CreateItemAutomationPeer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxAutomationPeer",
+      "Member": "IsControlElementCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, RadComboBoxAutomationPeer)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "AddToSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "RemoveFromSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadComboBoxItemAutomationPeer",
+      "Member": "SelectionContainer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadComboBoxItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDownAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadNumericUpDownAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDownAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadNumericUpDown)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadNumericUpDownAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDownAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadNumericUpDownAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDownAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadNumericUpDownAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDownAutomationPeer",
+      "Member": "GetClickablePointCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadNumericUpDownAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDownAutomationPeer",
+      "Member": "IsControlElementCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadNumericUpDownAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindow",
+      "Member": "Opened",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Opened method of the RadWindow class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBase",
+      "Member": "RenderActive",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted property is deleted. Use IsActiveWindow instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBase",
+      "Member": "RenderActiveProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted field is deleted. Use IsActiveWindow instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(WindowBase)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "CanMove",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "CanResize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "CanRotate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "Close",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "InteractionState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "IsModal",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "IsTopmost",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "Maximizable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "Minimizable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "Move",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "Resize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "Rotate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "SetVisualState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WindowVisualState)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "VisualState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "WindowBaseAutomationPeer",
+      "Member": "WaitForInputIdle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.WindowBaseAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ConditionOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ConditionOption class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ConditionOption",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ConditionOption class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ConditionOption",
+      "Member": "Condition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ConditionOption class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ConditionOption",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ConditionOption class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "NotesDialog",
+      "Member": "customSymbolFontFamily",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this field is removed. Contact Telerik support if this field is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(AppointmentItem)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "AddToSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "RemoveFromSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "ScrollIntoView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemAutomationPeer",
+      "Member": "SelectionContainer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentItemAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentsPanelAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentsPanelAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentsPanelAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(AppointmentsPanel)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentsPanelAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentsPanelAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentsPanelAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentsPanelAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentsPanelAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentsPanelAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentsPanelAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentsPanelAutomationPeer",
+      "Member": "Panel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AppointmentsPanelAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomaticTickLengthProvider",
+      "Member": "GetTickLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TimeSpan)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a GetTickLength method of the AutomaticTickLengthProvider class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "CurrentOwner",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "GenerateIRawElementProviderSimple<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "GetItemTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "IsEnabledCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "IsKeyboardFocusableCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "ProviderFromElement<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TSource)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AutomationPeerBase<T>",
+      "Member": "SetFocusCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.AutomationPeerBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DateGroupDescription",
+      "Member": "TimeZone",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted property is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DragDropState",
+      "Member": "AppointmentsSource",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted property is removed. Please use SourceAppointmentsSource or DestinationAppointmentsSource class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToBooleanConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToBooleanValueConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToBooleanConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToBooleanValueConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToBooleanConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToBooleanValueConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToBooleanConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToBooleanValueConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToVisibilityConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToVisibilityConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToVisibilityConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToVisibilityConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToVisibilityConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "EnumToVisibilityConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Controls.EnumToVisibilityConverter class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "GetFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IFormatProvider, String, DateTime)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "GetNextStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TimeSpan, DateTime)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "GetTickLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TimeSpan)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "Interval",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "FixedTickLengthProvider",
+      "Member": "TickLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use FixedTickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(GroupHeader)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "Collapse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "Expand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "ExpandCollapseState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "GroupHeader",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.GroupHeaderAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ITickLengthProvider",
+      "Member": "GetTickLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TimeSpan)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted interface is removed. Please use ITickProvider class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "HorizontalDayViewDateTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "HorizontalMonthViewDateTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "HorizontalResourceTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "HorizontalWeekViewDateTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "SelectTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, DependencyObject, ViewDefinitionBase)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "VerticalDayViewDateTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "VerticalMonthViewDateTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "VerticalResourceTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OrientedGroupHeaderContentTemplateSelector",
+      "Member": "VerticalWeekViewDateTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please, use the StringFormat properties, the Telerik.Windows.Controls.GroupHeaderTemplateSelector or inherit from Telerik.Windows.Controls.ScheduleViewDataTemplateSelector instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadScheduleView, FrameworkElement, AppointmentsPanel, TimeRulerPanel)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "CanSelectMultiple",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "CurrentView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetLocalizedControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetOrientationCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetSupportedViews",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "GetViewName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "HorizontallyScrollable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "HorizontalScrollPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "HorizontalViewSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "IsSelectionRequired",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "Scroll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ScrollAmount, ScrollAmount)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "SetCurrentView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "SetScrollPercent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "VerticallyScrollable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "VerticalScrollPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "VerticalViewSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted class is removed. Please use Telerik.Windows.Automation.Peers.RadScheduleViewAutomationPeer class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDialogViewModel",
+      "Member": "DayOfMonth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this property is renamed to DaysOfMonth and the type of it is changed to int[]."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ResourceGroupDescription",
+      "Member": "TimeZone",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a TimeZone property of the ResourceGroupDescription class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SchedulerDragVisualCue class is removed. Please, use a System.Windows.Controls.ContentControl instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SchedulerDragVisualCue class is removed. Please, use a System.Windows.Controls.ContentControl instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "DragVisualCueItemTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DragVisualCueItemTemplate property of the ScheduleView class is removed. Please, use a DragVisualTemplate property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "DragVisualCueTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DragVisualCueTemplate property of the ScheduleView class is removed. Please, use a DragVisualTemplate property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "ResizeArrowCueItemTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ResizeArrowCueItemTemplate property of the ScheduleView class is removed. Please, use a DragDropHighlightStyle instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewDragDropBehavior",
+      "Member": "ValidateExternalDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, DragDropState)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ValidateExternalDrag method of the ScheduleViewDragDropBehavior class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrencePattern",
+      "Member": "DayOfMonth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this obsoleted property of the  RecurrencePattern class is removed. Please use DaysOfMonth property instead, which allows mulitple values."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrencePattern",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, this unnecessary PropertyChangedEventHandler of the RecurrencePattern class is removed, because of the inheritance of ViewModelBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SlotGenerationBehavior",
+      "Member": "CreateSlotToLocalTimeZone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IDateSpan, TimeZoneInfo)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateSlotToLocalTimeZone method of the SlotGenerationBehavior class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SlotGenerationBehavior",
+      "Member": "CreateSlotToTimeZone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IDateSpan, SlotGenerationData, IEnumerable`1, TimeZoneInfo)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateSlotToTimeZone method of the SlotGenerationBehavior class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Command",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a Command class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ContextMenuCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ContextMenuCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ContextMenuCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ContextMenuCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ContextMenuCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a ContextMenuCommand class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "BorderUIHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a BorderUIHelper class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "GradientsHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a GradientsHelper class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PatternsHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a PatternsHelper class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NormalWorksheetEditorPresenter",
+      "Member": "MaxSize",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a MaxSize property of the NormalWorksheetEditorPresenter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramToGraphAdapter<TNodeData, TLinkData>",
+      "Member": "CreateAdjacencyStructure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateAdjacencyStructure method of the DiagramToGraphAdapter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramToGraphAdapter<TNodeData, TLinkData>",
+      "Member": "CreateNode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IShape)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateNode method of the DiagramToGraphAdapter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramToGraphAdapter<TNodeData, TLinkData>",
+      "Member": "IgnoredEdges",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a IgnoredEdges property of the DiagramToGraphAdapter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramToGraphAdapter<TNodeData, TLinkData>",
+      "Member": "IgnoredEdgesMap",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a IgnoredEdgesMap property of the DiagramToGraphAdapter class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Graph<TNodeData, TLinkData>",
+      "Member": "IgnoredLinks",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a IgnoredLinks property of the Graph class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Graph<TNodeData, TLinkData>",
+      "Member": "IgnoredLinksMap",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a IgnoredLinksMap property of the Graph class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "GraphController",
+      "Member": "CreateGeometryShape",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateGeometryShape method of the GraphController class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "GraphController",
+      "Member": "CreateUndoableConnection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IShape, IShape, ICommand&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateUndoableConnection method of the GraphController class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "GraphController",
+      "Member": "CreateUndoableConnection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IShape, IShape, ICommand&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateUndoableConnection method of the GraphController class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IControllerService",
+      "Member": "CreateUndoableConnection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IShape, IShape, ICommand&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateUndoableConnection method of the IControllerService interface is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IControllerService",
+      "Member": "CreateUndoableConnection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IShape, IShape, ICommand&)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a CreateUndoableConnection method of the IControllerService interface is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IManipulationPointService",
+      "Member": "UndoManipulation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UndoManipulation method of the IManipulationPointService interface is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationPointService",
+      "Member": "UndoManipulation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a UndoManipulation method of the IManipulationPointService interface is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BookmarkRangeEnd",
+      "Member": "DeleteSelectedBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DeleteSelectedBehavior property of the BookmarkRangeEnd class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BookmarkRangeStart",
+      "Member": "DeleteSelectedBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DeleteSelectedBehavior property of the BookmarkRangeStart class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CommentRangeStart",
+      "Member": "DeleteSelectedBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DeleteSelectedBehavior property of the CommentRangeStart class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FieldRangeEndBase",
+      "Member": "DeleteBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DeleteBehavior property of the FieldRangeEndBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ReadOnlyRangeStart",
+      "Member": "SkipPositionsInRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a SkipPositionsInRange property of the ReadOnlyRangeStart class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "MarkRangeEndBase",
+      "Member": "DeleteSelectedBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a DeleteSelectedBehavior property of the MarkRangeEndBase class is removed. Contact Telerik support if this class is critical for your developement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Maths.dll",
+      "Type": "Sequence",
+      "Member": "PrettyFormat<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, Int32)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a PrettyFormat method of the Sequence class is renamed to ToPrettyFormat."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DefaultTimeRulerVisualizationBehavior",
+      "Member": "DataChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted DataChanged method of the DefaultTimeRulerVisualizationBehavior class is removed. The PropertyChanged event with String.Empty will be fired instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragResizeVisualProviderState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Point, IEnumerable, IEnumerable`1, FrameworkElement, Object, Boolean)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted constructor of the DragResizeVisualProviderState class is removed. This class shouldn't be instantiated outside of the GanttView control so its constructor shouldn't be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragOperationPayload",
+      "Member": "IsResizing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted IsResizing property of the SchedulingDragOperationPayload class is removed. This property should not be used anymore. Please use the OperationType property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "SchedulingDragOperationPayload",
+      "Member": "IsResizingFromEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted IsResizingFromEnd property of the SchedulingDragOperationPayload class is removed. This property should not be used anymore. Please use the IsFromEnd and OperationType properties instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "TimeLineVisualizationBehaviorBase",
+      "Member": "DataChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a obsoleted DataChanged method of the TimeLineVisualizationBehaviorBase class is removed. This event will be deleted in future versions. The PropertyChanged event with String.Empty will be fired instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Rendering",
+      "Type": "TreeItemProxy",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(TreeContainer)",
+      "New": "",
+      "Message": "With Q2 2013 BETA, a constructor of the TreeItemProxy class is removed. Contact Telerik support if this class is critical for your developement."
+    }
+  ]
+}

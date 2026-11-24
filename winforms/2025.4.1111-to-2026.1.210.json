@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2025.4.1111",
+  "toVersion": "2026.1.210",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridHeaderCellElement",
+      "Member": "Sort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the GridViewColumn.Sort method instead."
+    }
+  ]
+}

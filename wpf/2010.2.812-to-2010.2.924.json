@@ -1,0 +1,636 @@
+{
+  "fromVersion": "2010.2.812",
+  "toVersion": "2010.2.924",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ChartArea",
+      "Member": "PreviewChartItemClick",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "PreviewChartItemClick event is renamed to PreviewItemClick."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ChartTitleVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "ChartTitleVisibilityConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ChartTitleVisibilityConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ChartTitleVisibilityConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ChartTitleVisibilityConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "ChartTitleVisibilityConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "ChartTitleVisibilityConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "ChartTitleVisibilityConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "GetSelectAllOnGotFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TextBox)",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "GetUpdateTextOnEnter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TextBox)",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "SelectAllOnGotFocusProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "SetSelectAllOnGotFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TextBox, Boolean)",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "SetUpdateTextOnEnter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TextBox, Boolean)",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TextBoxBehavior",
+      "Member": "UpdateTextOnEnterProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "TextBoxBehavior class is moved to namespace Telerik.Windows.Controls."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TransitionPresenter",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method implementation is deleted, however the method can be used from TransitionPresenter base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FilteringViewModel",
+      "Member": "MatchCaseVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted because it is no longer used. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RequestBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "RequestBase class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RequestBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RequestBase class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RequestBase",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RequestBase class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "Collapsed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "Expanded",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "PreviewCollapsed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "PreviewExpanded",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "ScrollViewer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "Selected",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "SelectedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This Property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "SelectedItemProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This Property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "SelectedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This Property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "SelectedValuePath",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This Property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "SelectedValuePathProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This Property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBar",
+      "Member": "SelectedValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This Property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "Collapsed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "CollapsedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "Expanded",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "ExpandedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "IsExpandedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "IsSelectedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "PreviewCollapsed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "PreviewCollapsedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "PreviewExpanded",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "PreviewExpandedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "Selected",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "SelectedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This event is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method implementation is deleted, however the method can be used from RadPanelBarItem base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TraversalDirection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "TraversalDirection class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "VisibilityHelper",
+      "Member": "Visibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please, use ContainerVisibility property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "VisibilityHelper",
+      "Member": "VisibilityChangeCallback",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Please, use ContainerVisibilityChangeCallback property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "MainViewModel",
+      "Member": "SelectAllCommand",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SearchComboHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SearchComboHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<OnCommandOnFirstOpenPropertyChanged>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, RoutedEventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2",
+      "Member": "combo",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SearchComboHelper",
+      "Member": "CommandOnFirstOpenProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SearchComboHelper",
+      "Member": "GetCommandOnFirstOpen",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SearchComboHelper",
+      "Member": "SetCommandOnFirstOpen",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Boolean)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SelectAllCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SelectAllCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SelectAllCommand",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SelectAllCommand",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SelectAllCommand",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    }
+  ]
+}

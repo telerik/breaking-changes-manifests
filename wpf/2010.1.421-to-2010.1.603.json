@@ -1,0 +1,5026 @@
+{
+  "fromVersion": "2010.1.421",
+  "toVersion": "2010.1.603",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "AxisY",
+      "Member": "MinorGridLinesVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the Axis base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "AxisY",
+      "Member": "MinorTickPointMultiplier",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the Axis base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "AxisY",
+      "Member": "MinorTickPoints",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the Axis base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "AxisY",
+      "Member": "MinorTicksVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the Axis base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "OnFalse",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "OnInvalidValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "OnTrue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is deleted. Please use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityMultiValueConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "BooleanToVisibilityMultiValueConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityMultiValueConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "BooleanToVisibilityMultiValueConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityMultiValueConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object[], Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "BooleanToVisibilityMultiValueConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "BooleanToVisibilityMultiValueConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type[], Object, CultureInfo)",
+      "New": "",
+      "Message": "BooleanToVisibilityMultiValueConverter class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "ArrangeOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "MeasureOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "Properties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "TooltipContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "Type",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "TypeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Gauge.dll",
+      "Type": "Tick",
+      "Member": "ValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Tick class is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewColumn",
+      "Member": "ColumnWidthChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ColumnWidthChanged event is deleted after being obsoleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Background",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Cancel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Context",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Element",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "FontFamily",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "FontWeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Foreground",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Format",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Height",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "TextAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "VerticalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "Width",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GridViewExportEventArgs class is obsolete. Please, use GridViewElementExportingEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "CloseMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "CloseMode is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "PinMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "PinMode is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ClassFactory",
+      "Member": "GetDynamicClass",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ClassFactory",
+      "Member": "Instance",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicClass",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicClass",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicClass",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "CreateClass",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DynamicProperty[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "CreateClass",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DynamicProperty[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "Parse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "ParseLambda",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, Type, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "ParseLambda",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, Type, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicExpression",
+      "Member": "ParseLambda<T, S>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicOrdering",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicOrdering",
+      "Member": "Ascending",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicOrdering",
+      "Member": "Selector",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicProperty",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicProperty",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, Type)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicProperty",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicProperty",
+      "Member": "Type",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Any",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Count",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "GroupBy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable, String, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "OrderBy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "OrderBy<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable`1, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Skip",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable, Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Take",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable, Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Where",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "DynamicQueryable",
+      "Member": "Where<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IQueryable`1, String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExpressionParser",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ParameterExpression[], String, Object[])",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<>c__DisplayClassf",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<>c__DisplayClassf",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "ExpressionParser",
+      "Type": "<>c__DisplayClass11",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "ExpressionParser",
+      "Type": "<>c__DisplayClass11",
+      "Member": "<FindBestMethod>b__c",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MethodData)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "ExpressionParser",
+      "Type": "<>c__DisplayClass11",
+      "Member": "CS$<>8__locals10",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "ExpressionParser",
+      "Type": "<>c__DisplayClass11",
+      "Member": "m",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<>c__DisplayClassf",
+      "Member": "<FindBestMethod>b__a",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MethodData)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<>c__DisplayClassf",
+      "Member": "<FindBestMethod>b__b",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MethodData)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<>c__DisplayClassf",
+      "Member": "applicable",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<>c__DisplayClassf",
+      "Member": "args",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<SelfAndBaseClasses>d__5",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<SelfAndBaseClasses>d__5",
+      "Member": "<>3__type",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "<SelfAndBaseClasses>d__5",
+      "Member": "type",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "MethodData",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "MethodData",
+      "Member": "Args",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "MethodData",
+      "Member": "MethodBase",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "System.Linq.Dynamic",
+      "Type": "MethodData",
+      "Member": "Parameters",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExpressionParser",
+      "Member": "Parse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExpressionParser",
+      "Member": "ParseOrdering",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ParseException",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ParseException",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ParseException",
+      "Member": "Position",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ParseException",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "AmbiguousConstructorInvocation",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "AmbiguousIndexerInvocation",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "AmbiguousMethodInvocation",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "ArgsIncompatibleWithLambda",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "BothTypesConvertToOther",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "CannotConvertValue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "CannotIndexMultiDimArray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "CloseBracketOrCommaExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "CloseParenOrCommaExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "CloseParenOrOperatorExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "ColonExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "DigitExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "DotOrOpenParenExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "DuplicateIdentifier",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "ExpressionExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "ExpressionTypeMismatch",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "FirstExprMustBeBool",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "IdentifierExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "IifRequiresThreeArgs",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "IncompatibleOperand",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "IncompatibleOperands",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "InvalidCharacter",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "InvalidCharacterLiteral",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "InvalidIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "InvalidIntegerLiteral",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "InvalidRealLiteral",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "MethodIsVoid",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "MethodsAreInaccessible",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "MissingAsClause",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "NeitherTypeConvertsToOther",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "NoApplicableAggregate",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "NoApplicableIndexer",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "NoApplicableMethod",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "NoItInScope",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "NoMatchingConstructor",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "OpenBracketExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "OpenParenExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "ParseExceptionFormat",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "SyntaxError",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "TokenExpected",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "TypeHasNoNullableForm",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "UnknownIdentifier",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "UnknownPropertyOrField",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Res",
+      "Member": "UnterminatedStringLiteral",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Signature",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Signature",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Signature",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Signature",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Signature",
+      "Member": "hashCode",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Signature",
+      "Member": "properties",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ApplicationCache",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ApplicationCache",
+      "Member": "IsLoadedAssembly",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ApplicationCache",
+      "Member": "SaveAssemblyInCache",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Assembly)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ApplicationCache",
+      "Member": "TryLoadingType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Example&)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "<OnExampleDescriptionPropertyChanged>b__3",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "e",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "sender",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "Description",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "DescriptionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "RefreshTextArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "ResetCodeViewerContent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "SelectionVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BaseCodeViewer",
+      "Member": "SelectionVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "ExampleItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "ExampleItemProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "NavigationIdentifier",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "OnCurrentExampleChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "OnExampleItemChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "ParentContainer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "Path",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "SelectedExampleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "Title",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BasePage",
+      "Member": "TitleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "BooleanToVisibilityConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "Current",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "GetDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "GetDescriptionPath",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "GetResource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "GetResourceStream",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "GetSourceFileAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "GetSourceFilesListAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerService",
+      "Member": "RemoveFolderSeparator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass8",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass8",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClassc",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClassc",
+      "Member": "<OnSourceFilesReceived>b__4",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClassc",
+      "Member": "<OnSourceFilesReceived>b__5",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClassc",
+      "Member": "CS$<>8__locals9",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClassc",
+      "Member": "descrFile",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClassc",
+      "Member": "files",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClasse",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClasse",
+      "Member": "<OnSourceFilesReceived>b__7",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClasse",
+      "Member": "CS$<>8__locals9",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "CodeViewerViewModel",
+      "Type": "<>c__DisplayClasse",
+      "Member": "file",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass8",
+      "Member": "<OnSourceFilesReceived>b__1",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass8",
+      "Member": "list",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "CodeView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "Description",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "ExampleImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "ExampleItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "ExampleTitle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "OnSourceFilesReceived",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "SelectedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "SourceCode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "CodeViewerViewModel",
+      "Member": "SourceRelatedFiles",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClassc",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClassc",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClassc",
+      "Member": "<OnSwitchCodeArea>b__b",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, EventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClassc",
+      "Member": "handler",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClassc",
+      "Member": "popupOpenDelayer",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "BottomRightPanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "BottomRightPanelProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "DropDown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "DropDownProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "GetXAML",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, String, String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "HideExampleArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "IsDescriptionAreaExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "IsDescriptionAreaExpandedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "MainWindow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "OnHideExampleArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "OnShowExampleArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "OnTransitionAnimationCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "OnTransitionAnimationStarted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "OnUnloaded",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "Output",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "OutputProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "ShowExampleArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "ShowXAMLInWindow",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, String, String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "ThemeComboBoxVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "ThemeComboBoxVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "TopRightPanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "TopRightPanelProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "TransitionAnimationCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Example",
+      "Member": "TransitionAnimationStarted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "CategoryFirstLookExample",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Children",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "CommonFolder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "ExampleImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Filter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "HasElements",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Icon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IconUrl",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsCtp",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsDefault",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsExample",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsFeatured",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsHomepage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsNew",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Keywords",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Parent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Path",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Platform",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "RelatedExamplesFilePath",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "SelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "ShortTypeName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleItem",
+      "Member": "Visible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "BottomRightPanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "BottomRightPanelProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "DropDown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "DropDownProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "ExampleImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "ExampleImageProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "ExampleTitle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "ExampleTitleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "IsDescriptionView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "IsDescriptionViewProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "OnCurrentExampleChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "OnExampleItemChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "Output",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "OutputProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "PreviewControl",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "PreviewControlProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "RightPanelVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "RightPanelVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "TopRightPanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplePage",
+      "Member": "TopRightPanelProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass3",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass3",
+      "Member": "<ApplyFilter>b__2",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IExampleItem)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass3",
+      "Member": "value",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass6",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass6",
+      "Member": "<ExpandedAll>b__5",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IExampleItem)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass6",
+      "Member": "value",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleStyleSelector",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleStyleSelector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleStyleSelector",
+      "Member": "CategoryStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleStyleSelector",
+      "Member": "ExampleStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleStyleSelector",
+      "Member": "InnerCategoryStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleStyleSelector",
+      "Member": "SelectStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, DependencyObject)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesViewModel",
+      "Member": "BrowserTitle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesViewModel",
+      "Member": "Examples",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesViewModel",
+      "Member": "SearchText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesViewModel",
+      "Member": "SelectedExampleChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesViewModel",
+      "Member": "SelectExampleBypath",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExamplesViewModel",
+      "Member": "SelectFirstVisibleExample",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTemplateSelector",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTemplateSelector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTemplateSelector",
+      "Member": "CategoryTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTemplateSelector",
+      "Member": "ExampleTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTemplateSelector",
+      "Member": "SelectTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, DependencyObject)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExtensionMethods",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExtensionMethods",
+      "Member": "Contains",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Dictionary`2, String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExtensionMethods",
+      "Member": "NavigateToExample",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Frame, Boolean, BasePage)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Homepage",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Homepage",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Homepage",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IconImageVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IconImageVisibilityConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IconImageVisibilityConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IconImageVisibilityConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IEnumerableExtension",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2<TSource>",
+      "Member": "<FormatCodeFile>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Token)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2<TSource>",
+      "Member": "coll",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass6<TSource>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass6<TSource>",
+      "Member": "<AddRange>b__4",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TSource)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass6<TSource>",
+      "Member": "collection",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IEnumerableExtension",
+      "Member": "AddRange<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Collection`1, IEnumerable`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IEnumerableExtension",
+      "Member": "ConvertTabsToSpaces<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, String, Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IEnumerableExtension",
+      "Member": "ForEach<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IEnumerableExtension",
+      "Member": "FormatCodeFile<TSource>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, String, String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "CategoryFirstLookExample",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Children",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "CommonFolder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "ExampleImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Filter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "HasElements",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Icon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IconUrl",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsCtp",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsDefault",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsExample",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsFeatured",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsHomepage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsNew",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Keywords",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Parent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Path",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Platform",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "RelatedExamplesFilePath",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "ShortTypeName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "IExampleItem",
+      "Member": "Visible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": "IsPopup",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": "IsPopupProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": "NavigateUri",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": "NavigateUriProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "LinkControl",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "MainPage",
+      "Member": "AsyncDownloadExamples",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "MainPage",
+      "Member": "IsLoading",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "MainPage",
+      "Member": "IsLoadingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "MainPage",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "MainPage",
+      "Member": "SwitchOffAnimation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NavigationAnimator",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NavigationAnimator",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "<NavigationAnimator_Navigating>b__3",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, RoutedEventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "mockItem1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass4",
+      "Member": "sender",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NavigationAnimator",
+      "Member": "Navigate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Frame, FrameworkElement)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NavigationAnimator",
+      "Member": "TransitionAnimationCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NotifyPropertyChangedBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NotifyPropertyChangedBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NotifyPropertyChangedBase",
+      "Member": "OnPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NotifyPropertyChangedBase",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NullToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NullToVisibilityConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NullToVisibilityConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "NullToVisibilityConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "QuickStartTheme",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "QuickStartTheme",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SilverlightCodeViewerService",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SilverlightCodeViewerService",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "SilverlightCodeViewerService",
+      "Type": "<>c__DisplayClass4",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "SilverlightCodeViewerService",
+      "Type": "<>c__DisplayClass4",
+      "Member": "<BeginRequest>b__1",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "SilverlightCodeViewerService",
+      "Type": "<>c__DisplayClass4",
+      "Member": "CS$<>8__locals3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "SilverlightCodeViewerService",
+      "Type": "<>c__DisplayClass4",
+      "Member": "responseText",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<BeginRequest>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart",
+      "Type": "<>c__DisplayClass2",
+      "Member": "callback",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SilverlightCodeViewerService",
+      "Member": "GetDescriptionPath",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SilverlightCodeViewerService",
+      "Member": "GetResourceStream",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SilverlightCodeViewerService",
+      "Member": "GetSourceFileAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SilverlightCodeViewerService",
+      "Member": "GetSourceFilesListAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringExtension",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringExtension",
+      "Member": "GetSourceFileExtension",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringExtension",
+      "Member": "RemoveSpecificChar",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Char)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringExtension",
+      "Member": "RemoveWhiteSpace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringToBooleanConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringToBooleanConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringToBooleanConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "StringToBooleanConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ThemesViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ThemesViewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ThemesViewModel",
+      "Member": "SelectedThemeIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ThemesViewModel",
+      "Member": "Themes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ToUppercaseConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ToUppercaseConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ToUppercaseConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ToUppercaseConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "VersionPresenter",
+      "Member": "LoadedExample",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "VersionPresenter",
+      "Member": "LoadedExampleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "VersionPresenter",
+      "Member": "VersionText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "VersionPresenter",
+      "Member": "VersionTextProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "DefaultText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "DefaultTextProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "OnGotFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RoutedEventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "OnLostFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RoutedEventArgs)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WatermarkedTextBox",
+      "Member": "WatermarkedTextChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": "DomainBaseDirectory",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": "GetDescriptionPath",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": "GetResourceStream",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": "GetSourceFileAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "WpfCodeViewerService",
+      "Member": "GetSourceFilesListAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "XamlHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "XamlHelper",
+      "Member": "Parser",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "XbapCodeViewerService",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "XbapCodeViewerService",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "XbapCodeViewerService",
+      "Member": "GetResourceStream",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "XbapCodeViewerService",
+      "Member": "GetSourceFilesListAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.Animation",
+      "Type": "AnimationContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.Animation",
+      "Type": "AnimationContext",
+      "Member": "EndIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.Animation",
+      "Type": "AnimationContext",
+      "Member": "StartIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, FrameworkElement)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "Begin",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, Grid, FrameworkElement)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "Container",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "IsRunning",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "PageWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "StopTransition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "ExampleTransition",
+      "Member": "TransitionAnimationCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Spline",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Double, Double)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "TransitionEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "TransitionEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "TransitionEventArgs",
+      "Member": "TargetExamplePage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "CanChangePage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "CollectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "IsPageChanging",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "ItemCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "MoveToFirstPage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "MoveToLastPage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "MoveToNextPage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "MoveToPage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "MoveToPreviousPage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "PageChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "PageChanging",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "PageIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "PageSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EndlessPagedCollectionView",
+      "Member": "TotalItemCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EnumHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EnumHelper",
+      "Member": "GetValues",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "EnumHelper",
+      "Member": "GetValuesAsString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "Amount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "Code",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "Confirmed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "Country",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "Date",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "Order",
+      "Member": "ID",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": "DefaultExt",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": "Filter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": "FilterIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": "OpenFile",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.QuickStart.dll",
+      "Type": "SaveFileDialog",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Telerik.Windows.QuickStart namespace and all classes in it are deleted. Contact Telerik support if this is critical for your development."
+    }
+  ]
+}

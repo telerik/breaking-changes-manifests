@@ -1,0 +1,346 @@
+{
+  "fromVersion": "2020.2.512",
+  "toVersion": "2020.2.616",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RadDocument",
+      "Member": "FlowModePadding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FlowModePadding' has been removed from 'RadDocument'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RadDocumentEditor",
+      "Member": "InsertSdt",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InsertSdt' has been removed from 'RadDocumentEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RadDocumentEditor",
+      "Member": "InsertSdt",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InsertSdt' has been removed from 'RadDocumentEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "DropDownListProperties",
+      "Member": "Items",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Items' has been removed from 'DropDownListProperties'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "DropDownListProperties",
+      "Member": "LastValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LastValue' has been removed from 'DropDownListProperties'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "DropDownListProperties",
+      "Member": "SelectedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectedItem' has been removed from 'DropDownListProperties'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "Placeholder",
+      "Member": "ShowPlaceHolder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShowPlaceHolder' has been removed from 'Placeholder'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtCheckBoxContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtCheckBoxContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtComboBoxContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtComboBoxContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtContentGenerator<T>",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtContentGenerator<T>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtContentGenerator<T>",
+      "Member": "EnsurePlaceholderStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "The method 'EnsurePlaceholderStyle' has been removed from 'SdtContentGenerator<T>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtDateContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtDateContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtDropDownListContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtDropDownListContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtRepeatingSectionContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtRepeatingSectionContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtRepeatingSectionItemContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtRepeatingSectionItemContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtRichTextContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtRichTextContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "SdtTextContentGenerator",
+      "Member": "CanUpdateContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanUpdateContent' has been removed from 'SdtTextContentGenerator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ContentControlState' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinForms.Documents.UI.Extensibility",
+      "Type": "<>c__DisplayClass1",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of '<>c__DisplayClass1' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinForms.Documents.UI.Extensibility",
+      "Type": "<>c__DisplayClass1",
+      "Member": "<TransformAbsolutePointsToRelative>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<TransformAbsolutePointsToRelative>b__0' has been removed from '<>c__DisplayClass1'."
+    },
+    {
+      "Assembly": "Telerik.WinForms.Documents.UI.Extensibility",
+      "Type": "<>c__DisplayClass1",
+      "Member": "context",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'context' has been removed from '<>c__DisplayClass1'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "Alias",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Alias' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "ButtonHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ButtonHeight' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "Focused",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Focused' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "Hovered",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Hovered' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "OnPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnPropertyChanged' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "OutlineAppearance",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OutlineAppearance' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "OutlineColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OutlineColor' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "PolygonPoints",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PolygonPoints' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "Selected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Selected' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "ShowButton",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShowButton' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "ShowThumb",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShowThumb' has been removed from 'ContentControlState'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ContentControlState",
+      "Member": "Type",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Type' has been removed from 'ContentControlState'."
+    }
+  ]
+}

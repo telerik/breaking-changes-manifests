@@ -1,0 +1,746 @@
+{
+  "fromVersion": "2025.3.812",
+  "toVersion": "2025.4.1111",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "EditorRootRadElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RootRadElement class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadControl",
+      "Member": "GetDpiScaledSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use NativeMethods.GetSystemDpi()"
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadControl",
+      "Member": "GetDpiScaledSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use NativeMethods.GetSystemDpi()"
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "StackLayoutPanel",
+      "Member": "AllElementsEqualSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use EqualChildrenWidth and EqualChildrenHeight instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "StackLayoutPanel",
+      "Member": "ChildrenForcedSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is not relevant for this class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "StackLayoutPanel",
+      "Member": "CollapseElementsOnResize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is not relevant for this class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "StackLayoutPanel",
+      "Member": "FlipMaxSizeDimensions",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is not relevant for this class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "StackLayoutPanel",
+      "Member": "IsInStripMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is not relevant for this class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "StackLayoutPanel",
+      "Member": "UseParentSizeAsAvailableSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is not relevant for this class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "IGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "se the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "IGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "se the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "se the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "se the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewPdfExport",
+      "Member": "DatePrintedString",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use DateExportedString instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewPdfExport",
+      "Member": "TimePrintedString",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TimeExportedString instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewPdfExport",
+      "Member": "UserNamePrintedString",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use UserNameExportedString instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "DefaultValuesNeededEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use DefaultValuesNeededEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "ShowThubnails",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ShowThumbnails instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "UsePdfProcessingModel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Since R2 2023 setting this property did not have any effect."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "UsePdfProcessingModelDefaultValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Since R2 2023 setting this property did not have any effect."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "UsePdfProcessingModel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Since R2 2023 setting this property did not have any effect."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "UsePdfProcessingModelDefaultValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Since R2 2023 setting this property did not have any effect."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "QueryableQuarterGroup",
+      "Member": "Quarter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used. Obsolete since 2017 Q3."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramToolboxControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadDiagramToolboxControl' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagram",
+      "Member": "ExportToImage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ExportToImage() method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "FitTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use BringIntoView instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramShape",
+      "Member": "InternalElementColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the BackColor property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramShape",
+      "Member": "ShapeText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Text property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "DiagramCommands",
+      "Member": "Print",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Print command in the Telerik.Windows.Controls.Diagrams.Extensions.DiagramExtensionCommands class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "DiagramConstants",
+      "Member": "InflatedRouterMinimumMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RouterInflationValue instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "DiagramConstants",
+      "Member": "RotationHitTestRadius",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ManipulationAdorner.RotationHitTestRadius instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "DiagramConstants",
+      "Member": "ZoomFactor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ZoomScaleFactor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "GraphExtensions",
+      "Member": "UnionRects",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Do not use this method. Use Utils.Union instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ILayer",
+      "Member": "Id",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ILayer",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "SerializationInfo",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use CreateitemsInfo, CreateDiagramInfo or CreateMetadataInfo methods."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "Utils",
+      "Member": "FromLtrd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use new Rect(new Point(left, top), new Point(right, bottom))."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "Utils",
+      "Member": "IsPointInRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use rect.Contains(point) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "DocumentContentChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TextChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastActivatedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadToastOnActivatedEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastActivatedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "RadToastOnActivated event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationActivatorBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "RadToastOnActivated event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationDefaultActivator",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadToastOnActivated event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "OnRadToastActivated",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadToastOnActivated event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "RadToastActivated",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadToastOnActivated event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Register",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Register",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Register<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Register<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Unregister",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Unregister<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadToastNotification.dll",
+      "Type": "RadToastNotificationManager",
+      "Member": "Unregister<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Registration is no needed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "CalHelper",
+      "Member": "RecurrenceRuleToStringEx",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RecurrenceRuleToString method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "CalHelper",
+      "Member": "RecurrenceRuleToStringEx",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RecurrenceRuleToString method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "NaturalStringComparer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Method is slow because of the native call. Use local comparer / sorting method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "BaseChatItemOverlay",
+      "Member": "OkCancel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the CancelButton property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatMediaMessage",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadBarcode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcodeView instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadBarcodeElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcodeView instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadBrowseEditor",
+      "Member": "Dialog",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the BrowseDialog property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadBrowseEditorElement",
+      "Member": "Dialog",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the BrowseDialog property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorButton",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorCommandButtonElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorContentElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorContentElement",
+      "Member": "MemoryValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the MemoryValue property of the StandardCalculatorCalculationBehavior instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorContentElement",
+      "Member": "Reset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ClearEverything and ClearStacksAndHistory methods of the StandardCalculatorCalculationBehavior instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorDeleteButtonElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorDigitButtonElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorEqualsButtonElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorMemoryButtonElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorOperationButtonElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the other constructor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "TextElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TextElement' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ValidateException",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ValidateException' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "FitlerViewTextCategoryItemCreatedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use FilterViewTextCategoryItemCreatedEventArgs instead."
+    }
+  ]
+}

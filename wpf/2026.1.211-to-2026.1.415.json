@@ -1,0 +1,76 @@
+{
+  "fromVersion": "2026.1.211",
+  "toVersion": "2026.1.415",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "LicensingDialog",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.Licensing.LicensingDialog",
+      "New": "",
+      "Message": "Internal licensing UI type 'LicensingDialog' removed. Remove references; this was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MessageIconToXmlSourceConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.Licensing.MessageIconToXmlSourceConverter",
+      "New": "",
+      "Message": "Internal licensing UI type 'MessageIconToXmlSourceConverter' removed. Remove references; this was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "MessageIcon",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Licensing.Status.MessageIcon MessageIcon { get; set; }",
+      "New": "Telerik.Licensing.Status.SemanticIcon MessageIcon { get; set; }",
+      "Message": "Signature of 'MessageIcon' on 'TrialMessageBanner' changed from 'Telerik.Licensing.Status.MessageIcon MessageIcon { get; set; }' to 'Telerik.Licensing.Status.SemanticIcon MessageIcon { get; set; }'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ActionMessage",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ActionMessage' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; remove references."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ActionKeyword",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ActionKeyword' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; remove references."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ActionMessageProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ActionMessageProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; remove references."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ActionKeywordProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ActionKeywordProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; remove references."
+    }
+  ]
+}

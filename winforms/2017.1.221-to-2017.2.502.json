@@ -1,0 +1,176 @@
+{
+  "fromVersion": "2017.1.221",
+  "toVersion": "2017.2.502",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "BorderPrimitive",
+      "Member": "SmoothingMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class does not override the property anymore."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "ColumnDisplayStyle",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The enum is now in the Telerik.WinControls.UI namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "AnnotationTypes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'AnnotationTypes' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "Clipping",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'Clipping' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "Clipping",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'Clipping' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "Clipping",
+      "Member": "Clip",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Clip' has been removed from 'Clipping'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadFixedDocument",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Clone' has been removed from 'RadFixedDocument'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadFixedDocument",
+      "Member": "Merge",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Merge' has been removed from 'RadFixedDocument'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "ContentElementBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ContentElementBase' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "ContentElementBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ContentElementBase' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "ContentElementBase",
+      "Member": "Clipping",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Clipping' has been removed from 'ContentElementBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "GeometryBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GeometryBase' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "GeometryBase",
+      "Member": "Bounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Bounds' has been removed from 'GeometryBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "GeometryBase",
+      "Member": "GetBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetBounds' has been removed from 'GeometryBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadFormControlBase",
+      "Member": "AutoScaleMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class does not override the property anymore."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadFormControlBase",
+      "Member": "ResumeLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class does not override the method anymore."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadFormControlBase",
+      "Member": "SuspendLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class does not override the method anymore."
+    }
+  ]
+}

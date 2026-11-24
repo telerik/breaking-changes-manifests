@@ -1,0 +1,196 @@
+{
+  "fromVersion": "2016.3.913",
+  "toVersion": "2016.3.1024",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "ControlSpellCheckerBase",
+      "Member": "GetContentAsDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "IControlSpellChecker",
+      "Member": "GetContentAsDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "ChangeCurrentWord",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "CurrentControl",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "GetContentAsDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "MoveToNextError",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "ResetFields",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxSpellChecker",
+      "Member": "SetContentFromDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxWordInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxWordInfo",
+      "Member": "Word",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "RadRichTextBoxWordInfo",
+      "Member": "WordPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SpellChecker.dll",
+      "Type": "TextBoxSpellChecker",
+      "Member": "GetContentAsDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API concerns usage of RadSpellChecker with RadRichTextBox. Since the latter is now removed from codebase, this API was removed as well and you can safely remove any code using it. RadRichTextEditor replaced RadRichTextBox and has integrated spelling in it."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "VsbRichTextBoxMetadata",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This API is not intended for external use. Removed when RadRichTextBox is deleted from the codebase."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "VsbRichTextBoxMetadata",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API is not intended for external use. Removed when RadRichTextBox is deleted from the codebase."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "VsbRichTextBoxMetadata",
+      "Member": "CreateDefaultRegistrations",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API is not intended for external use. Removed when RadRichTextBox is deleted from the codebase."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "VsbRichTextBoxMetadata",
+      "Member": "CreatePreviewControl",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This API is not intended for external use. Removed when RadRichTextBox is deleted from the codebase."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "VsbRichTextBoxMetadata",
+      "Member": "RegisterChildInfos",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadRichTextBox)",
+      "New": "",
+      "Message": "This API is not intended for external use. Removed when RadRichTextBox is deleted from the codebase."
+    }
+  ]
+}

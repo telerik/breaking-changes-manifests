@@ -1,0 +1,2126 @@
+{
+  "fromVersion": "2013.3.1316",
+  "toVersion": "2014.1.224",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "AreaSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "AreaSeriesStrokeMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013, Telerik.Windows.Controls.ChartView.AreaSeriesStrokeMode namespace is changed to Telerik.Charting.AreaSeriesStrokeMode."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "CategoricalStrokedSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "LineSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "PointSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "PolarLineSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RadarLineSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RangeSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RangeSeriesStrokeMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013, Telerik.Windows.Controls.ChartView.RangeSeriesStrokeMode namespace is changed to Telerik.Charting.RangeSeriesStrokeMode."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterAreaSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterLineSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "StepSeriesRisersPosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013, Telerik.Windows.Controls.ChartView.StepSeriesRisersPosition namespace is changed to Telerik.Charting.StepSeriesRisersPosition."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerToggleButton",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class PickerToggleButton is deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerToggleButton",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class PickerToggleButton is deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerToggleButton",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "The class PickerToggleButton is deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerToggleButton",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class PickerToggleButton is deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "CommandDescriptorParameters",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "CommandDescriptorParameters",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedPageLayoutInfo",
+      "Member": "UpdateViewportRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect, Double)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedPageLayoutInfo",
+      "Member": "VisibleRect",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlersController, IFixedDocumentPresenter, SelectionHandler)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": "GetCursor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": "RegisterMouseLeftButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseLeftButtonDownArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": "RegisterMouseLeftButtonUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlerArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": "RegisterMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseMoveArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "AnnotationsHandler",
+      "Member": "ShouldHandleMouse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "DefaultMouseHandlers",
+      "Member": "AnnotationsHandler",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, Telerik.Windows.Documents.Fixed.UI.MouseHandlers namespace is changed to Telerik.Windows.Documents.Fixed.UI.PointerHandlers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "DefaultMouseHandlers",
+      "Member": "PanHandler",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, Telerik.Windows.Documents.Fixed.UI.MouseHandlers namespace is changed to Telerik.Windows.Documents.Fixed.UI.PointerHandlers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "DefaultMouseHandlers",
+      "Member": "SelectionHandler",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, Telerik.Windows.Documents.Fixed.UI.MouseHandlers namespace is changed to Telerik.Windows.Documents.Fixed.UI.PointerHandlers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlersController, IFixedDocumentPresenter)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "CaptureMouse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Controller",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "GetCursor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "GetPositionWithScrollOffset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Initialize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Initialize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "MouseCaptured",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Presenter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "RegisterMouseLeftButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseLeftButtonDownArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "RegisterMouseLeftButtonDownMultipleTimes",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseLeftButtonDownMultipleTimesArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "RegisterMouseLeftButtonUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlerArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "RegisterMouseLostCapture",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlerArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "RegisterMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseMoveArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "RegisterMouseRightButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseRightButtonDownArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "Release",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "ReleaseMouseCapture",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlerBase",
+      "Member": "ShouldHandleMouse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MouseHandlersController",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlersController, IFixedDocumentPresenter)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": "RegisterMouseLeftButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseLeftButtonDownArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": "RegisterMouseLeftButtonUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlerArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": "RegisterMouseLostCapture",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlerArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": "RegisterMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseMoveArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "PanHandler",
+      "Member": "ShouldHandleMouse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlersController, IFixedDocumentPresenter)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "GetCursor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "Initialize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadFixedDocument)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "RegisterMouseLeftButtonDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseLeftButtonDownArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "RegisterMouseLeftButtonDownMultipleTimes",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseLeftButtonDownMultipleTimesArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "RegisterMouseLeftButtonUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseHandlerArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "RegisterMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(MouseMoveArgs)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "SelectionHandler",
+      "Member": "ShouldHandleMouse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "CurrentPage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "GetViewPointFromLocation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadFixedPage, Point, Point&)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "GoToDestination",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Destination)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "GoToPage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "HideCaret",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "Initialize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadFixedDocument)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "PageDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "PageUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "Release",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "ShowCaret",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPagesPresenter",
+      "Member": "UpdatePresenterLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "CanHorizontallyScroll",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "CanVerticallyScroll",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "GetScrollOffset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "HideCaret",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "Mode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "MouseHandlersController",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "Scroll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Nullable`1, Nullable`1)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "ScrollTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Nullable`1, Nullable`1)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "ShouldShowSelectionMarkers",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentPresenterBase",
+      "Member": "ShowCaret",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentSinglePagePresenter",
+      "Member": "Cursors",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "CanHorizontallyScroll",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "CanVerticallyScroll",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "GetScrollOffset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "HideCaret",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "Mode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "MouseHandlersController",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "Scroll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Nullable`1, Nullable`1)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "ScrollTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Nullable`1, Nullable`1)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "ShouldShowSelectionMarkers",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "ShowCaret",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadTextBlock)",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "Add",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Inline)",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "InsertAfter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Inline, Inline)",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Controls",
+      "Type": "RadInlineCollection",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the RadInlineCollection class is moved in a separate file."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleDialogContent",
+      "Member": "ProtectionProperties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ProtectionProperties property is re-added in the StyleDialogContent class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "HorizontalOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the HorizontalOffset property is moved in the IWorksheetPresenterBase which is inherited from IRadWorksheetEditorPresenter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "InvalidateLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the InvalidateLayout method is moved in the IWorksheetPresenterBase which is inherited from IRadWorksheetEditorPresenter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "UILayers",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the UILayers property is moved in the IWorksheetPresenterBase which is inherited from IRadWorksheetEditorPresenter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "VerticalOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the VerticalOffset property is moved in the IWorksheetPresenterBase which is inherited from IRadWorksheetEditorPresenter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "HorizontalOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the HorizontalOffset property is moved in the WorksheetPresenterBase which is inherited from RadWorksheetEditorPresenterBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "InvalidateLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the InvalidateLayout method is moved in the WorksheetPresenterBase which is inherited from RadWorksheetEditorPresenterBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "UILayers",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the UILayers property is moved in the WorksheetPresenterBase which is inherited from RadWorksheetEditorPresenterBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "VerticalOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the VerticalOffset property is moved in the WorksheetPresenterBase which is inherited from RadWorksheetEditorPresenterBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ActiveCellDependentCommandDescriptor",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Dispose method is moved in the CommandDescriptors class which is inherited from ActiveCellDependentCommandDescriptor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionDependentCommandDescriptor",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Dispose method is moved in the CommandDescriptors class which is inherited from SelectionDependentCommandDescriptor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetCommandDescriptors",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Dispose method is moved in the CommandDescriptors class which is inherited from WorksheetCommandDescriptors."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "AddHyperlinkArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex, Rect)",
+      "New": "",
+      "Message": "With Q1 2014 the AddHyperlinkArea method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "CalculateIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the CalculateIndent method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "CurrentTheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the CurrentTheme property is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetActualBoundingRectangleByContentAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellLayoutBox)",
+      "New": "",
+      "Message": "With Q1 2014 the GetActualBoundingRectangleByContentAlignment method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetBottomBorder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetBottomBorder method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetCellClipping",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellLayoutBox)",
+      "New": "",
+      "Message": "With Q1 2014 the GetCellClipping method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetCellContentSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellLayoutBox)",
+      "New": "",
+      "Message": "With Q1 2014 the GetCellContentSize method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetCellFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetCellFormat method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetCellValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetCellValue method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetDiagonalDownBorder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetDiagonalDownBorder method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetDiagonalUpBorder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetDiagonalUpBorder method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetFill",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetFill method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetFontProperties",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetFontProperties method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetHorizontalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetHorizontalAlignment method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetHyperlinkArea",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetHyperlinkArea method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetHyperlinkInfo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetHyperlinkInfo method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetIndentPropertyValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetIndentPropertyValue method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetIsWrapped",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetIsWrapped method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetLeftBorder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetLeftBorder method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetPreviousNextNonEmptyNonMergedCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex, CellLayoutBox&, CellLayoutBox&)",
+      "New": "",
+      "Message": "With Q1 2014 the GetPreviousNextNonEmptyNonMergedCells method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetRightBorder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetRightBorder method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetTopBorder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetTopBorder method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetVerticalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "With Q1 2014 the GetVerticalAlignment method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetVisibleCellBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "With Q1 2014 the GetVisibleCellBox method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetVisibleCellBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "With Q1 2014 the GetVisibleCellBox method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetVisibleColumnLayoutBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q1 2014 the GetVisibleColumnLayoutBox method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "GetVisibleRowLayoutBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q1 2014 the GetVisibleRowLayoutBox method is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "VisibleColumnBoxes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the VisibleColumnBoxes property is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "VisibleRowBoxes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the VisibleRowBoxes property is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "Worksheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Worksheet property is moved in the WorksheetUIUpdateContextBase class which is inherited from WorksheetUIUpdateContext class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ColumnHeadingMargin",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Dispose method is moved in the ColumnHeadingMargin<T> base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ColumnHeadingMargin",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Name property is moved in the ColumnHeadingMargin<T> base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RowHeadingMargin",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Dispose method is moved in the RowHeadingMargin<T> base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RowHeadingMargin",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Name property is moved in the RowHeadingMargin<T> base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "ResizingHitTestRadius",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "GetValueOrNull<TKey, TValue>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IDictionary`2, TKey)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the GetValueOrNull<TKey, TValue> method is made for Silverlight only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PageOrientation",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 PageOrientation is moved to Documents.Core.dll."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PaperTypeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the PaperTypeConverter is moved from Documents.Flow to Documents.Core dll."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PaperTypeConverter",
+      "Member": "ToSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PaperTypes)",
+      "New": "",
+      "Message": "With Q1 2014 the PaperTypeConverter is moved from Documents.Flow to Documents.Core dll."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PaperTypes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the PaperTypes is moved from Documents.Flow to Documents.Core dll."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<>c__DisplayClass3",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<>c__DisplayClass3",
+      "Member": "<ShouldExport>b__2",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlChildElement)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<>c__DisplayClass3",
+      "Member": "context",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "<>3__context",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "<>3__reader",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "<element>5__7",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "<elementName>5__6",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "context",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.OpenXml",
+      "Type": "<ReadContentElements>d__5",
+      "Member": "reader",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase.<ReadContentElements> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenDecoder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenDecoder",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenDecoder",
+      "Member": "Decode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Decoder, UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenDecoder",
+      "Member": "Init",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralDecoder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralDecoder",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralDecoder",
+      "Member": "DecodeNormal",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Decoder, UInt32, Byte)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralDecoder",
+      "Member": "DecodeWithMatchByte",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Decoder, UInt32, Byte, Byte)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralDecoder",
+      "Member": "Init",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenEncoder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenEncoder",
+      "Member": "Encode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Encoder, UInt32, UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenEncoder",
+      "Member": "Init",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenEncoder",
+      "Member": "SetPrices",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32, UInt32, UInt32[], UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenPriceTableEncoder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenPriceTableEncoder",
+      "Member": "Encode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Encoder, UInt32, UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenPriceTableEncoder",
+      "Member": "GetPrice",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32, UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenPriceTableEncoder",
+      "Member": "SetTableSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LenPriceTableEncoder",
+      "Member": "UpdateTables",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralEncoder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralEncoder",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralEncoder",
+      "Member": "GetSubCoder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32, Byte)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "LiteralEncoder",
+      "Member": "Init",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "BackPrev",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "BackPrev2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Backs0",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Backs1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Backs2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Backs3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "IsShortRep",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "MakeAsChar",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "MakeAsShortRep",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "PosPrev",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "PosPrev2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Prev1IsChar",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Prev2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "Price",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.LZMA",
+      "Type": "Optimal",
+      "Member": "State",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    }
+  ]
+}

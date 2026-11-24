@@ -1,0 +1,96 @@
+{
+  "fromVersion": "2019.3.1022",
+  "toVersion": "2020.1.113",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<>3__previousPoint",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<>7__wrap5",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<>g__initLocal0",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<bezierSegment>5__4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<bezierSegments>5__3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "<sweepDirection>5__2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.Model.Graphics",
+      "Type": "<ToBezierSegments>d__1",
+      "Member": "previousPoint",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ArcSegment class is moved to the Telerik.Windows.Documents.Core assembly."
+    }
+  ]
+}

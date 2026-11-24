@@ -1,0 +1,86 @@
+{
+  "fromVersion": "2022.1.222",
+  "toVersion": "2022.2.510",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorContentElement",
+      "Member": "ButtonSubstract",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ButtonSubtract property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalculatorContentElement",
+      "Member": "CalculatorElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "CalculatorElement property type was changed. Use CalculatorElement or CalculationBehavior instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadDateTimePickerCalendar",
+      "Member": "GetDpiScaledSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetDpiScaledSize' has been removed from 'RadDateTimePickerCalendar'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.Model",
+      "Type": "<>c__DisplayClass19_0",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of '<>c__DisplayClass19_0' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.Model",
+      "Type": "<>c__DisplayClass19_0",
+      "Member": "range",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'range' has been removed from '<>c__DisplayClass19_0'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.Model",
+      "Type": "<>c__DisplayClass20_0",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of '<>c__DisplayClass20_0' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.Model",
+      "Type": "<>c__DisplayClass20_0",
+      "Member": "<>9__0",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>9__0' has been removed from '<>c__DisplayClass20_0'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.Model",
+      "Type": "<>c__DisplayClass20_0",
+      "Member": "range",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'range' has been removed from '<>c__DisplayClass20_0'."
+    }
+  ]
+}

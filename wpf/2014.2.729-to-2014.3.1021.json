@@ -1,0 +1,946 @@
+{
+  "fromVersion": "2014.2.729",
+  "toVersion": "2014.3.1021",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryParser",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, GeometryParser is moved to Telerik.Windows.Controls.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryParser",
+      "Member": "GetGeometry",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2014, GeometryParser is moved to Telerik.Windows.Controls.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryParser",
+      "Member": "GetString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Geometry)",
+      "New": "",
+      "Message": "With Q3 2014, GeometryParser is moved to Telerik.Windows.Controls.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "InternalGeometryParser",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, InternalGeometryParser is moved to Telerik.Windows.Controls.dll and is renamed to PathGeometryParser.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "InternalGeometryParser",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PathGeometry)",
+      "New": "",
+      "Message": "With Q3 2014, InternalGeometryParser is moved to Telerik.Windows.Controls.dll and is renamed to PathGeometryParser.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "InternalGeometryParser",
+      "Member": "Parse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Int32)",
+      "New": "",
+      "Message": "With Q3 2014, InternalGeometryParser is moved to Telerik.Windows.Controls.dll and is renamed to PathGeometryParser.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreateBezier",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point, Point, Point, Point, Double)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreateConnectionGeometry",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IConnection, BridgeType)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreateEllipse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point, Double, Double)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreateLineGeometry",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PolylineSpecification)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreateLineGeometry",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PolylineSpecification)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreatePathGeometry",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point, IList`1)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreatePolylineLineFigure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PolylineSpecification)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "CreateRoundedPolyline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PathFigure, IList`1, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GeometryFactory",
+      "Member": "FindIntersection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point, Point, Geometry, Double, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "IGeometryButton",
+      "Member": "EllipseVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "IGeometryButton",
+      "Member": "GeometryVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryButton",
+      "Member": "EllipseVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryButton",
+      "Member": "EllipseVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryButton",
+      "Member": "GeometryVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryButton",
+      "Member": "GeometryVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryDropDownButton",
+      "Member": "EllipseVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryDropDownButton",
+      "Member": "EllipseVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryDropDownButton",
+      "Member": "GeometryVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryDropDownButton",
+      "Member": "GeometryVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryRadioButton",
+      "Member": "EllipseVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryRadioButton",
+      "Member": "EllipseVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryRadioButton",
+      "Member": "GeometryVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryRadioButton",
+      "Member": "GeometryVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryToggleButton",
+      "Member": "EllipseVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryToggleButton",
+      "Member": "EllipseVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.EllipseVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryToggleButton",
+      "Member": "GeometryVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.Extensions.dll",
+      "Type": "RadGeometryToggleButton",
+      "Member": "GeometryVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Use GeometryButtons.GeometryVisibility attached property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Tile",
+      "Member": "GroupProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadButton)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetHelpTextCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetItemStatusCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadButtonAutomationPeer",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDropDownButton)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "Collapse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "Expand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "ExpandCollapseState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetHelpTextCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetItemStatusCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadDropDownButtonAutomationPeer",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadDropDownButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadRadioButton)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetHelpTextCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetItemStatusCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "Toggle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRadioButtonAutomationPeer",
+      "Member": "ToggleState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadRadioButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadSplitButton)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "Collapse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "Expand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "ExpandCollapseState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetChildrenCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetHelpTextCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetItemStatusCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadSplitButtonAutomationPeer",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadSplitButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadToggleButton)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetAutomationIdCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetHelpTextCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetItemStatusCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "Toggle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToggleButtonAutomationPeer",
+      "Member": "ToggleState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of RadToggleButtonAutomationPeer.cs is changed to Telerik.Windows.Automation.Peers."
+    }
+  ]
+}

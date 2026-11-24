@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2020.3.1020",
+  "toVersion": "2021.1.122",
+  "changes": [
+    {
+      "Assembly": "TelerikCommon.dll",
+      "Type": "VirtualKeyboardNativeMethods",
+      "Member": "GetForegroundWindow",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method moved to Telerik.WinControls.NativeMethods"
+    },
+    {
+      "Assembly": "TelerikCommon.dll",
+      "Type": "VirtualKeyboardNativeMethods",
+      "Member": "SetForegroundWindow",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method moved to Telerik.WinControls.NativeMethods"
+    }
+  ]
+}

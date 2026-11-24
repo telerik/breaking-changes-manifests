@@ -1,0 +1,946 @@
+{
+  "fromVersion": "2017.2.502",
+  "toVersion": "2017.2.613",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the DragDropBehavior property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "GetAppointmentElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the AppointmentElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "GetSelectedAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectedAppointment property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "ResizeBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.ResizeBehavior property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "SelectAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RadScheduler.SelectionBehavior.SelectAppointment method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAllDayHeader",
+      "Member": "SelectCell",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectCell method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the DragDropBehavior property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "GetAppointmentElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the AppointmentElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "GetSelectedAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectedAppointment property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "GetSelectedAppointments",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RadScheduler.SelectionBehavior.SelectAppointment method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "RefreshElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the InitializeChildren method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "ResizeBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResizeBehavior property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "SelectAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RadScheduler.SelectionBehavior.SelectAppointment method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewAppointmentsTable",
+      "Member": "SelectCell",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectCell method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "DayViewHeader",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the DragDropBehavior property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "GetAppointmentElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the AppointmentElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "GetDaysCount",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use GetMonthView().WeekDaysCount property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "GetSelectedAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectedAppointment property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "GetSelectedCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectionStartDate and SelectionEndDate properties instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "HandleViewOffset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the NavigateForward and NavigateBackward methods."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "ResetSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.ResizeBehavior property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "ResizeBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.ResizeBehavior property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewAreaElement",
+      "Member": "SelectCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectDateRange method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewHeader",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "MonthViewVerticalHeader",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadScheduler",
+      "Member": "ContextMenuShowing",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use ContextMenuOpening instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadScheduler",
+      "Member": "DropDownMenu",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use RadContextMenu instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadSchedulerElement",
+      "Member": "AppointmentShadowShape",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. The shape of the shadow follows the shape of the appointment element."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadSchedulerElement",
+      "Member": "AppointmentStatusShape",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. The shape of the status follows the shape of the appointment element."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadSchedulerElement",
+      "Member": "BackwardsNavigator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the BackwardNavigator property of the ViewElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadSchedulerElement",
+      "Member": "CallViewChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. The collection argument in not needed. Please use the overload with a single argument."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadSchedulerElement",
+      "Member": "ForwardNavigator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ForwardNavigator property of the ViewElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "RadSchedulerElement",
+      "Member": "Refresh",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RefreshViewElement method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerContextMenuShowingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use ContextMenuOpeningEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerContextMenuShowingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use ContextMenuOpeningEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerContextMenuShowingEventArgs",
+      "Member": "Cancel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use ContextMenuOpeningEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerContextMenuShowingEventArgs",
+      "Member": "ContextMenu",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use ContextMenuOpeningEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerContextMenuShowingEventArgs",
+      "Member": "Element",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use ContextMenuOpeningEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerDayViewBase",
+      "Member": "RulerTimeFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RulerFormatStrings property to set the time format on the ruler scale."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerDayViewElement",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the DragDropBehavior property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerDayViewGroupedByResourceElement",
+      "Member": "GetDayViewElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the GetChildViewElements method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerDayViewGroupedByResourceElement",
+      "Member": "GetSelectedCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectionStartDate and SelectionEndDate properties instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerDayViewGroupedByResourceElement",
+      "Member": "HScrollBar",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResourceScrollBar property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "GetAllCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the GetChildViewElements to get the child month views, then for each of them use MonthViewAreaElement.CellElements to get the header cells."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "GetAllHeaderCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the GetChildViewElements to get the child month views, then for each of them use Header.CellElements to get the header cells."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "GetMonthViewElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the GetChildViewElements method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "GetSelectedAppointmentElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectAppointment method."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "GetSelectedCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectionStartDate and SelectionEndDate properties instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "HScrollBar",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResourceScrollBar property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "ResetAppointmentsSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "ResetCellsSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.ResetAppointmentSelection method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "SelectAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RadScheduler.SelectionBehavior.SelectAppointment method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerMonthViewGroupedByResourceElement",
+      "Member": "SelectCell",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectCell method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "CreateTemporaryAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CreateTemporaryAppointment method of RadScheduler.ViewElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "DeleteSelectedAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the InputBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "GetAppointmentElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the AppointmentElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "GetSelectedAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectedAppointment property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "GetSelectedCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectionStartDate and SelectionEndDate properties instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "GetSelectedDates",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "ResetAppointmentsSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "ResetCellsSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.ResetAppointmentSelection method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "SelectAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the RadScheduler.SelectionBehavior.SelectAppointment method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "SelectAppointmentInDayViewElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "SelectAppointmentInMonthView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "SelectAppointmentInTimelineView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "SelectDate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerUIHelper",
+      "Member": "SelectDates",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionBehavior of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "SchedulerView",
+      "Member": "HeaderFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the HeaderFormat property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the DragDropBehavior property of RadScheduler instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "GetAppointmentElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the AppointmentElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "GetCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the CellElements property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "GetSelectedCells",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectionStartDate and SelectionEndDate properties instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "RefreshAppointments",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the InitializeAppointments method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "ResetSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResetSelection method of RadScheduler.SelectionBehavior"
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "ResizeBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.ResizeBehavior property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior's SelectDateRange method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "SelectAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResetSelection method of RadScheduler.SelectionBehavior"
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "SelectAppointment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResetSelection method of RadScheduler.SelectionBehavior"
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineAppointmentsPresenter",
+      "Member": "SelectedDates",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the SelectionStartDate and SelectionEndDate properties of RadScheduler.SelectionBehavior"
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "CurrentResourceIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResourceScrollBar property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "GetSelectionInterval",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectionStartDate and Scheduler.SelectionBehavior.SelectionEndDate."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "GetTimelineElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the GetChildViewElements method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "ResetAppointmentsSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.ResetAppointmentSelection method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "ResetCellsSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.ResetAppointmentSelection method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "SelectCell",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectCell method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "UnselectCell",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the Scheduler.SelectionBehavior.SelectCell method instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineGroupingByResourcesElement",
+      "Member": "VScrollBar",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the ResourceScrollBar property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.Scheduler.dll",
+      "Type": "TimelineHeader",
+      "Member": "FocusedDate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsolete. Use the StartDate property of the active view."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadFormControlBase",
+      "Member": "AutoSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Form's property AutoSize"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadTextBoxControlElement",
+      "Member": "DpiScaleChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadElement DpiScaleChanged"
+    }
+  ]
+}

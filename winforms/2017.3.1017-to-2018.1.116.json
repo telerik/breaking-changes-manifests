@@ -1,0 +1,126 @@
+{
+  "fromVersion": "2017.3.1017",
+  "toVersion": "2018.1.116",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadColorBox",
+      "Member": "Focus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Focus' has been removed from 'RadColorBox'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadColorBox",
+      "Member": "TabStop",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TabStop' has been removed from 'RadColorBox'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "BlendColorCommand",
+      "Member": "ColorSubstitution",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ColorSubstitution' has been removed from 'BlendColorCommand'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design",
+      "Type": "ColorSubstitutionFilter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ColorSubstitutionFilter' has been removed."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design",
+      "Type": "ColorSubstitutionFilter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ColorSubstitutionFilter' has been removed."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design",
+      "Type": "ColorSubstitutionFilter",
+      "Member": "MixRatio",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MixRatio' has been removed from 'ColorSubstitutionFilter'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design",
+      "Type": "ColorSubstitutionFilter",
+      "Member": "NewColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'NewColor' has been removed from 'ColorSubstitutionFilter'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design",
+      "Type": "ColorSubstitutionFilter",
+      "Member": "SourceColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SourceColor' has been removed from 'ColorSubstitutionFilter'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design",
+      "Type": "ColorSubstitutionFilter",
+      "Member": "ThresholdValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ThresholdValue' has been removed from 'ColorSubstitutionFilter'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "BlendColorCommand",
+      "Member": "CompareColors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CompareColors' has been removed from 'BlendColorCommand'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "BlendColorCommand",
+      "Member": "Mix",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Mix' has been removed from 'BlendColorCommand'."
+    },
+    {
+      "Assembly": "VisualStyleBuilder.Design.dll",
+      "Type": "ColorBlendParamInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ColorBlendParamInfo' has been removed."
+    }
+  ]
+}

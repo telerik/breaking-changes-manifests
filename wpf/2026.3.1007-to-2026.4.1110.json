@@ -1,0 +1,886 @@
+{
+  "fromVersion": "2026.3.1007",
+  "toVersion": "2026.4.1110",
+  "changes": [
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderBase",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetAggregateFunctionsForAggregateDescription' on 'DataProviderBase' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderBase",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetAggregateFunctionToAggregateDescription' on 'DataProviderBase' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetAggregateFunctionsForAggregateDescription' on 'IDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetAggregateFunctionToAggregateDescription' on 'IDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetAggregateFunctionToAggregateDescription' on 'LocalDataSourceProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetAggregateFunctionsForAggregateDescription' on 'LocalDataSourceProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Adomd.dll",
+      "Type": "AdomdDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetAggregateFunctionsForAggregateDescription' on 'AdomdDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Adomd.dll",
+      "Type": "AdomdDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetAggregateFunctionToAggregateDescription' on 'AdomdDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryableQuarterGroup",
+      "Member": "Quarter",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'Quarter' on 'QueryableQuarterGroup' has been removed. Previous Obsolete message: Not used. Obsoleted after 2017.Q3."
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryableDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetAggregateFunctionsForAggregateDescription' on 'QueryableDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryableDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetAggregateFunctionToAggregateDescription' on 'QueryableDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Xmla.dll",
+      "Type": "XmlaDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetAggregateFunctionsForAggregateDescription' on 'XmlaDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Xmla.dll",
+      "Type": "XmlaDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetAggregateFunctionToAggregateDescription' on 'XmlaDataProvider' has been removed. Previous Obsolete message: Not used. Obsoleted after 2013.Q2.SP1"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "LineSeries",
+      "Member": "RenderMode",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'RenderMode' on 'LineSeries' has been removed. Previous Obsolete message: This property is obsolete and will be removed. Use RenderOptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "LineSeries",
+      "Member": "RenderModeProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'RenderModeProperty' has been removed from 'LineSeries'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "PointSeries",
+      "Member": "RenderMode",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'RenderMode' on 'PointSeries' has been removed. Previous Obsolete message: This property is obsolete and will be removed. Use RenderOptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "PointSeries",
+      "Member": "RenderModeProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'RenderModeProperty' has been removed from 'PointSeries'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "RenderMode",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'RenderMode' on 'ScatterPointSeries' has been removed. Previous Obsolete message: This property is obsolete and will be removed. Use RenderOptions property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "RenderModeProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'RenderModeProperty' has been removed from 'ScatterPointSeries'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "Folder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.Folder",
+      "New": "",
+      "Message": "Type 'Folder' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "FolderItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.FolderItem",
+      "New": "",
+      "Message": "Type 'FolderItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellDispatch",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch",
+      "New": "",
+      "Message": "Type 'IShellDispatch' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellDispatch2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch2",
+      "New": "",
+      "Message": "Type 'IShellDispatch2' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellDispatch3",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch3",
+      "New": "",
+      "Message": "Type 'IShellDispatch3' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellDispatch4",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch4",
+      "New": "",
+      "Message": "Type 'IShellDispatch4' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellDispatch5",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch5",
+      "New": "",
+      "Message": "Type 'IShellDispatch5' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellDispatch6",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellDispatch6",
+      "New": "",
+      "Message": "Type 'IShellDispatch6' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellLinkDual",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellLinkDual",
+      "New": "",
+      "Message": "Type 'IShellLinkDual' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IShellLinkDual2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.IShellLinkDual2",
+      "New": "",
+      "Message": "Type 'IShellLinkDual2' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "Shell",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.Shell",
+      "New": "",
+      "Message": "Type 'Shell' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "ShellLinkObject",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Shell32.ShellLinkObject",
+      "New": "",
+      "Message": "Type 'ShellLinkObject' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "System.EventArgs",
+      "New": "Telerik.Windows.Controls.HyperlinkClickedEventArgsBase",
+      "Message": "Base type of 'HyperlinkClickedEventArgs' changed from 'System.EventArgs' to 'Telerik.Windows.Controls.HyperlinkClickedEventArgsBase'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "Url",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Url' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "Handled",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Handled' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "IsTrustedUrl",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsTrustedUrl' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttCommands",
+      "Member": "InlineEditCommand",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'InlineEditCommand' on 'GanttCommands' has been removed. Previous Obsolete message: This command is redundant with the InlineEdit command and will be deleted. Please use the InlineEdit command instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinitionBase",
+      "Member": "ColumnWidth",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'ColumnWidth' on 'ColumnDefinitionBase' has been removed. Previous Obsolete message: This property will be deleted in one of the upcoming releases. Use the Width property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinitionBase",
+      "Member": "ColumnWidthProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'ColumnWidthProperty' on 'ColumnDefinitionBase' has been removed. Previous Obsolete message: This property will be deleted in one of the upcoming releases. Use the Width property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadClockAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Controls.RadClockAutomationPeer",
+      "New": "Telerik.Windows.Automation.Peers.RadListBoxAutomationPeer",
+      "Message": "Base type of 'RadClockAutomationPeer' changed from 'Telerik.Windows.Controls.RadClockAutomationPeer' to 'Telerik.Windows.Automation.Peers.RadListBoxAutomationPeer'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadAutoCompleteBox",
+      "Member": "System.IDisposable",
+      "MemberKind": "Interface",
+      "ChangeKind": "InterfaceRemoved",
+      "Old": "System.IDisposable",
+      "New": "",
+      "Message": "Interface 'System.IDisposable' removed from 'RadAutoCompleteBox'. Update code that casts to this interface."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadAutoCompleteBox",
+      "Member": "Dispose",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'Dispose' on 'RadAutoCompleteBox' has been removed. Previous Obsolete message: The RadAutoCompleteBox control will no longer implement the IDisposable interface and this method will be removed in a future release."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDown",
+      "Member": "IncreaseButtonContentTemplate",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'IncreaseButtonContentTemplate' on 'RadNumericUpDown' has been removed. Previous Obsolete message: This is property is not used with the current implementation of RadNumericUpDown and will be deleted in the next official release."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDown",
+      "Member": "DecreaseButtonContentTemplate",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'DecreaseButtonContentTemplate' on 'RadNumericUpDown' has been removed. Previous Obsolete message: This is property is not used with the current implementation of RadNumericUpDown and will be deleted in the next official release."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDown",
+      "Member": "IncreaseButtonContentTemplateProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'IncreaseButtonContentTemplateProperty' on 'RadNumericUpDown' has been removed. Previous Obsolete message: This is property is not used with the current implementation of RadNumericUpDown and will be deleted in the next official release."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadNumericUpDown",
+      "Member": "DecreaseButtonContentTemplateProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'DecreaseButtonContentTemplateProperty' on 'RadNumericUpDown' has been removed. Previous Obsolete message: This is property is not used with the current implementation of RadNumericUpDown and will be deleted in the next official release."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SelectionHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SelectionHelper' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SelectionHelper",
+      "Member": "ResumeExecution",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'ResumeExecution' on 'SelectionHelper' has been removed. Previous Obsolete message: Obsoleted in Q2 2014. Not used and it will be deleted in future versions."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ValidationErrorTemplateHelper",
+      "Member": "GetShowWhenFocused",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'GetShowWhenFocused' on 'ValidationErrorTemplateHelper' has been removed. Previous Obsolete message: This property is obsolete. Use the DisplayMode property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ValidationErrorTemplateHelper",
+      "Member": "SetShowWhenFocused",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SetShowWhenFocused' on 'ValidationErrorTemplateHelper' has been removed. Previous Obsolete message: This property is obsolete. Use the DisplayMode property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ValidationErrorTemplateHelper",
+      "Member": "ShowWhenFocusedProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'ShowWhenFocusedProperty' on 'ValidationErrorTemplateHelper' has been removed. Previous Obsolete message: This property is obsolete. Use the DisplayMode property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadContextMenuAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Controls.RadContextMenuAutomationPeer",
+      "New": "System.Windows.Automation.Peers.FrameworkElementAutomationPeer",
+      "Message": "Base type of 'RadContextMenuAutomationPeer' changed from 'Telerik.Windows.Controls.RadContextMenuAutomationPeer' to 'System.Windows.Automation.Peers.FrameworkElementAutomationPeer'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Controls.RadMenuAutomationPeer",
+      "New": "System.Windows.Automation.Peers.FrameworkElementAutomationPeer",
+      "Message": "Base type of 'RadMenuAutomationPeer' changed from 'Telerik.Windows.Controls.RadMenuAutomationPeer' to 'System.Windows.Automation.Peers.FrameworkElementAutomationPeer'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItemAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Controls.RadMenuItemAutomationPeer",
+      "New": "System.Windows.Automation.Peers.FrameworkElementAutomationPeer",
+      "Message": "Base type of 'RadMenuItemAutomationPeer' changed from 'Telerik.Windows.Controls.RadMenuItemAutomationPeer' to 'System.Windows.Automation.Peers.FrameworkElementAutomationPeer'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TreeViewExpandCollapseAnimation",
+      "Member": "TargetName",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'TargetName' on 'TreeViewExpandCollapseAnimation' has been removed. Previous Obsolete message: This property will be removed because confuses the XAML parser. Use AnimationTargetName instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "SubmenuHeaderTemplateKey",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SubmenuHeaderTemplateKey' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "SeparatorTemplateKey",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SeparatorTemplateKey' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use RadMenuSeparatorItem container and set its Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "SubmenuItemTemplateKey",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SubmenuItemTemplateKey' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "TopLevelHeaderTemplateKey",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'TopLevelHeaderTemplateKey' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use RadMenuRootItem container and set its Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "TopLevelItemTemplateKey",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'TopLevelItemTemplateKey' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use RadMenuRootItem container and set its Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "SubmenuHeaderTemplateKeyProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SubmenuHeaderTemplateKeyProperty' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "SeparatorTemplateKeyProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SeparatorTemplateKeyProperty' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use RadMenuSeparatorItem container and set its Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "SubmenuItemTemplateKeyProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SubmenuItemTemplateKeyProperty' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "TopLevelHeaderTemplateKeyProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'TopLevelHeaderTemplateKeyProperty' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use RadMenuRootItem container and set its Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadMenuItem",
+      "Member": "TopLevelItemTemplateKeyProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'TopLevelItemTemplateKeyProperty' on 'RadMenuItem' has been removed. Previous Obsolete message: Since 2013 Q1 this property is not needed. Please use RadMenuRootItem container and set its Template property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadOutlookBar",
+      "Member": "SelectedItemHeaderTemplateProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SelectedItemHeaderTemplateProperty' on 'RadOutlookBar' has been removed. Previous Obsolete message: This property is obsolete."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadOutlookBar",
+      "Member": "SelectedItemHeaderTemplateSelectorProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'SelectedItemHeaderTemplateSelectorProperty' on 'RadOutlookBar' has been removed. Previous Obsolete message: This property is obsolete."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TabbedWindowCreatingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'TabbedWindowCreatingEventArgs' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TabbedWindowCreatingEventArgs",
+      "Member": "DraggedTab",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'DraggedTab' on 'TabbedWindowCreatingEventArgs' has been removed. Previous Obsolete message: This property is obsolete. Use the DraggedItem property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TileViewItemHeader",
+      "Member": "HeaderTemplate",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'HeaderTemplate' on 'TileViewItemHeader' has been removed. Previous Obsolete message: Use the ContentTemplate property instead!"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "TileViewItemHeader",
+      "Member": "HeaderTemplateProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member 'HeaderTemplateProperty' on 'TileViewItemHeader' has been removed. Previous Obsolete message: Use the ContentTemplate property instead!"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DurationPicker",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.DurationPicker",
+      "New": "",
+      "Message": "Type 'DurationPicker' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDays",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.ScheduleView.RecurrenceDays",
+      "New": "",
+      "Message": "Type 'RecurrenceDays' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDaysExtensions",
+      "Member": "AddDay",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AddDay' has been removed from 'RecurrenceDaysExtensions'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDaysExtensions",
+      "Member": "GetDayOfWeek",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetDayOfWeek' has been removed from 'RecurrenceDaysExtensions'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDaysExtensions",
+      "Member": "GetDaysOfWeek",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetDaysOfWeek' has been removed from 'RecurrenceDaysExtensions'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDaysExtensions",
+      "Member": "HasDay",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'HasDay' has been removed from 'RecurrenceDaysExtensions'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceDaysExtensions",
+      "Member": "HasDay",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'HasDay' has been removed from 'RecurrenceDaysExtensions'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceFrequency",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.ScheduleView.RecurrenceFrequency",
+      "New": "",
+      "Message": "Type 'RecurrenceFrequency' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrencePattern",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.ScheduleView.RecurrencePattern",
+      "New": "",
+      "Message": "Type 'RecurrencePattern' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "System.EventArgs",
+      "New": "Telerik.Windows.Controls.HyperlinkClickedEventArgsBase",
+      "Message": "Base type of 'HyperlinkClickedEventArgs' changed from 'System.EventArgs' to 'Telerik.Windows.Controls.HyperlinkClickedEventArgsBase'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "Url",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Url' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "Handled",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Handled' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "IsTrustedUrl",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsTrustedUrl' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "ExpressionFunctionContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ExpressionFunctionContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "System.EventArgs",
+      "New": "Telerik.Windows.Controls.HyperlinkClickedEventArgsBase",
+      "Message": "Base type of 'HyperlinkClickedEventArgs' changed from 'System.EventArgs' to 'Telerik.Windows.Controls.HyperlinkClickedEventArgsBase'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "URL",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'URL' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "Handled",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Handled' has been removed from 'HyperlinkClickedEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HyperlinkClickedEventArgs",
+      "Member": "IsTrustedUrl",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsTrustedUrl' has been removed from 'HyperlinkClickedEventArgs'."
+    }
+  ]
+}

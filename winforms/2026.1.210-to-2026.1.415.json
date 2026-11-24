@@ -1,0 +1,116 @@
+{
+  "fromVersion": "2026.1.210",
+  "toVersion": "2026.1.415",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "BaseWatermarkButton",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.BaseWatermarkButton",
+      "New": "",
+      "Message": "Type 'BaseWatermarkButton' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "IWatermarkBanner",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.IWatermarkBanner",
+      "New": "",
+      "Message": "Type 'IWatermarkBanner' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkBannerElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkBannerElement",
+      "New": "",
+      "Message": "Type 'WatermarkBannerElement' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkBannerOld",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkBannerOld",
+      "New": "",
+      "Message": "Type 'WatermarkBannerOld' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkButton",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkButton",
+      "New": "",
+      "Message": "Type 'WatermarkButton' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkFormCloseButton",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkFormCloseButton",
+      "New": "",
+      "Message": "Type 'WatermarkFormCloseButton' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkLabel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkLabel",
+      "New": "",
+      "Message": "Type 'WatermarkLabel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkLicenseUserControlOld",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkLicenseUserControlOld",
+      "New": "",
+      "Message": "Internal licensing/diagnostics type 'WatermarkLicenseUserControlOld' has been removed. Remove any references; this type was not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkLinkLabel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkLinkLabel",
+      "New": "",
+      "Message": "Type 'WatermarkLinkLabel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WatermarkLinkLabelElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SplashScreen.WatermarkLinkLabelElement",
+      "New": "",
+      "Message": "Type 'WatermarkLinkLabelElement' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadControlBaseRootUIAutomationProvider&lt;T&gt;",
+      "Member": "T",
+      "MemberKind": "TypeParameter",
+      "ChangeKind": "TypeParameterConstraintTightened",
+      "Old": "",
+      "New": "System.Windows.Forms.Control",
+      "Message": "A 'TypeParameterConstraintTightened' change was detected for 'T' on 'RadControlBaseRootUIAutomationProvider&lt;T&gt;'."
+    }
+  ]
+}

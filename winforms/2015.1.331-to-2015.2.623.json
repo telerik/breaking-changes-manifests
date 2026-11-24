@@ -1,0 +1,1826 @@
+{
+  "fromVersion": "2015.1.331",
+  "toVersion": "2015.2.623",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "ContentType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the Telerik.WinControls assembly."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "DisplayFormatType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the Telerik.WinControls assembly."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "SizeChangedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The SizeChangedEventArgs type is moved to the Telerik.WinControls.UI.Diagrams namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "SizeChangedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The SizeChangedEventArgs type is moved to the Telerik.WinControls.UI.Diagrams namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "SizeChangedEventArgs",
+      "Member": "NewSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The SizeChangedEventArgs type is moved to the Telerik.WinControls.UI.Diagrams namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "SizeChangedEventArgs",
+      "Member": "PreviousSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The SizeChangedEventArgs type is moved to the Telerik.WinControls.UI.Diagrams namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "AdditionalContentActivatedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "AutoFit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "AutoFit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Thickness, Boolean)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "AutoFitAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Thickness, Boolean)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "CommandExecutedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.CommandExecuted instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ConnectionDeserializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ConnectionDeserialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ConnectionManipulationCompletedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ConnectionManipulationCompleted instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ConnectionManipulationStartedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ConnectionManipulationStarted instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ConnectionSerializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ConnectionSerialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ConnectorActivationChangedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ConnectorActivationChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "DeserializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.Deserialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "DiagramLayoutCompletedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.DiagramLayoutComplete instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "DragEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.Drag instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "GroupsChangedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.GroupsChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ItemsChangedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ItemsChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ItemsChangingEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ItemsChanging instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "MetadataDeserializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.MetadataDeserialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "MetadataSerializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.MetadataSerialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PanEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.Pan instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PositionChangedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PositionChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewAdditionalContentActivatedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewAdditionalContentActivated instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewDragEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewDrag instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewPanEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewPan instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewResizeEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewResize instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewRotateEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewRotate instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewSelectionChangedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewSelectionChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "PreviewZoomEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.PreviewZoom instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ResizeEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.Resize instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "RotateEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.Rotate instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "SelectedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.SelectionChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "SerializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.Serialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ShapeDeserializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ShapeDeserialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ShapeSerializedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ShapeSerialized instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "UnselectedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.SelectionChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramElement",
+      "Member": "ZoomChangedEvent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.UI.ZoomChanged instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramShape",
+      "Member": "InternalElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use DiagramShapeElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramShape",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is irrelevant, delete any code using it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "LineSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The LineSegment type is moved to the Telerik.WinControls.UI.Diagrams.MissingTypes namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "LineSegment",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The LineSegment type is moved to the Telerik.WinControls.UI.Diagrams.MissingTypes namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "LineSegment",
+      "Member": "Point",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The LineSegment type is moved to the Telerik.WinControls.UI.Diagrams.MissingTypes namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "OnPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "Transform",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "This method should be used only internally."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "TransformGroup",
+      "Member": "EnsureTransforms",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method was removed, delete any code using it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "DoubleCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The DoubleCollection type is moved to the Telerik.WinControls.UI.Diagrams namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "DoubleCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The DoubleCollection type is moved to the Telerik.WinControls.UI.Diagrams namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "OnPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RenderTransform",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "Angle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "CenterX",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "CenterY",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "Inverse",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "Transform",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "TransformBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RotateTransform",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.RotateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "CenterX",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "CenterY",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "ScaleX",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "ScaleY",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ScaleTransform",
+      "Member": "Transform",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.ScaleTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "Transform",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "Transform",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.Transform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "TranslateTransform",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.TranslateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "TranslateTransform",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.TranslateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "TranslateTransform",
+      "Member": "X",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.TranslateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "TranslateTransform",
+      "Member": "Y",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.UI.Diagrams.TranslateTransform type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadPopupEditor",
+      "Member": "TextBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TextBoxElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadPopupEditorElement",
+      "Member": "TextBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TextBoxElement instead."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ChildViewExportingEventArgs is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, GridViewHierarchyRowInfo)",
+      "New": "",
+      "Message": "The ChildViewExportingEventArgs is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventArgs",
+      "Member": "ActiveViewIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ChildViewExportingEventArgs is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventArgs",
+      "Member": "ParentRow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ChildViewExportingEventArgs is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ChildViewExportingEventHandler is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The ChildViewExportingEventHandler is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, ChildViewExportingEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The ChildViewExportingEventHandler is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The ChildViewExportingEventHandler is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportingEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, ChildViewExportingEventArgs)",
+      "New": "",
+      "Message": "The ChildViewExportingEventHandler is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ChildViewExportMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ChildViewExportMode is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ExcelMaxRows",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ExcelMaxRows is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ExportGridTraverser",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ExportGridTraverser is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ExportGridTraverser",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(GridViewInfo)",
+      "New": "",
+      "Message": "The ExportGridTraverser is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ExportGridTraverser",
+      "Member": "CanStepInHierarchy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ExportGridTraverser is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "ExportGridTraverser",
+      "Member": "CreateTraverser",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(GridViewInfo)",
+      "New": "",
+      "Message": "The ExportGridTraverser is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "HiddenOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The HiddenOption is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "IExportGridTo",
+      "Member": "FileExtension",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The IExportGridTo is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "IExportGridTo",
+      "Member": "HiddenColumnOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The IExportGridTo is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace.."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "IExportGridTo",
+      "Member": "HiddenRowOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The IExportGridTo is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace.."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "IExportGridTo",
+      "Member": "RadGridViewToExport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The IExportGridTo is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace.."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "IExportGridTo",
+      "Member": "RunExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The IExportGridTo is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace.."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "IExportGridTo",
+      "Member": "SummariesExportOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The IExportGridTo is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace.."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "PagingExportOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The PagingExportOption is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "SummariesOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The SummariesOption is moved to the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The DataType is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "CanConvert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "ConvertDataEnumToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DataType)",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "ConvertToDataType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "DataTypeConvertor",
+      "Member": "ConvertToDataType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The DataTypeConvertor is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Type, GridViewCellInfo, CellSelection, CellStyleInfo)",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "CellSelection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "CellStyleInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "GridCellInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "GridColumnIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "GridRowIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventArgs",
+      "Member": "GridRowInfoType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventArgs type is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CellFormattingEventHandler delegate is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The CellFormattingEventHandler delegate is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, CellFormattingEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The CellFormattingEventHandler delegate is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The CellFormattingEventHandler delegate is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellFormattingEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, CellFormattingEventArgs)",
+      "New": "",
+      "Message": "The CellFormattingEventHandler delegate is moved to the Telerik.WinControls.GridView assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(CellSelection, GridCellElement)",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(CellSelection, GridCellElement)",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "BackColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "Borders",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "FontFamily",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "ForeColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "IsBold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "IsItalic",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "TextAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "TextWrap",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": "Underline",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The CellStyleInfo type is moved to the TelerikExport assembly, under the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "ExtendedPage",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace is changed to Telerik.WinControls.Export"
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PageMatrix",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace is changed to Telerik.WinControls.Export"
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadGridView)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadGridView)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "CellFormatting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "ChildViewExporting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "ChildViewExportMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "ExportCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "ExportFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "ExportHierarchy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "ExportVisualSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "HiddenColumnOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "HiddenRowOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "OnCellFormatting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellFormattingEventArgs)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "OnChildViewExporting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ChildViewExportingEventArgs)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "OnExportCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "OnWorkbookCreated",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorkbookCreatedEventArgs)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "PagingExportOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "RadGridViewToExport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "RunExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "RunExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Export.SpreadExport",
+      "Type": "RunExportCallback",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "The RunExportCallback delegate is now located in the Telerik.WinControls.Export.GridViewSpreadExport type, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Export.SpreadExport",
+      "Type": "RunExportCallback",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The RunExportCallback delegate is now located in the Telerik.WinControls.Export.GridViewSpreadExport type, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Export.SpreadExport",
+      "Type": "RunExportCallback",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The RunExportCallback delegate is now located in the Telerik.WinControls.Export.GridViewSpreadExport type, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Export.SpreadExport",
+      "Type": "RunExportCallback",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The RunExportCallback delegate is now located in the Telerik.WinControls.Export.GridViewSpreadExport type, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "SheetMaxRows",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "SheetName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "SummariesExportOption",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExport",
+      "Member": "WorkbookCreated",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Telerik.WinControls.Export.GridViewSpreadExport type instead, which is located in the Telerik.WinControls.GridView assembly."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExportFormat",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the Telerik.WinControls assembly, under the Telerik.WinControls.Export namespace"
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "Utils",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.WinControls.Export.ExportUtils instead."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Workbook)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventArgs",
+      "Member": "Workbook",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, WorkbookCreatedEventArgs, AsyncCallback, Object)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, WorkbookCreatedEventArgs)",
+      "New": "",
+      "Message": "Namespace changed to Telerik.WinControls.Export."
+    }
+  ]
+}

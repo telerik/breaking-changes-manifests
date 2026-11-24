@@ -1,0 +1,166 @@
+{
+  "fromVersion": "15.0.0",
+  "toVersion": "16.0.0",
+  "changes": [
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "AreaSeries",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Maui.Controls.Charts.CartesianSeries",
+      "New": "Telerik.Maui.Controls.Charts.CartesianValueSeries",
+      "Message": "AreaSeries now derives from CartesianValueSeries, which still derives from CartesianSeries. Existing assignments to CartesianSeries remain valid. VerticalBinding, LabelOffset, ShowLabels, Stroke, StrokeThickness, and LabelStyle remain available on AreaSeries through the new base class. Code accessing these members through CartesianSeries or ChartSeries must use CartesianValueSeries or the concrete series type; reflection that checks the immediate base type must account for the new intermediate class."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "BarSeries",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Maui.Controls.Charts.CartesianSeries",
+      "New": "Telerik.Maui.Controls.Charts.CartesianValueSeries",
+      "Message": "BarSeries now derives from CartesianValueSeries, which still derives from CartesianSeries. Existing assignments to CartesianSeries remain valid. VerticalBinding, LabelOffset, ShowLabels, Stroke, StrokeThickness, and LabelStyle remain available on BarSeries through the new base class. Code accessing these members through CartesianSeries or ChartSeries must use CartesianValueSeries or the concrete series type; reflection that checks the immediate base type must account for the new intermediate class."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "CartesianSeries",
+      "Member": "VerticalBinding",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "VerticalBinding moved from CartesianSeries to CartesianValueSeries. Change variables, parameters, and style TargetType values that access this property through CartesianSeries to CartesianValueSeries or a supported concrete value-series type. Existing VerticalBinding assignments on AreaSeries, BarSeries, LineSeries, and PointSeries remain available through inheritance. FinancialSeries uses OpenBinding, HighBinding, LowBinding, and CloseBinding instead of a single vertical-value binding."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "CartesianSeries",
+      "Member": "LabelOffset",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "LabelOffset moved from CartesianSeries to CartesianValueSeries. Access it through CartesianValueSeries or a concrete value series, and retarget styles that set LabelOffset on CartesianSeries. Existing LabelOffset assignments on AreaSeries, BarSeries, LineSeries, and PointSeries remain available through inheritance. FinancialSeries does not support data point labels."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "CartesianSeries",
+      "Member": "VerticalBindingProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Replace CartesianSeries.VerticalBindingProperty with CartesianValueSeries.VerticalBindingProperty in SetBinding, GetValue, SetValue, and Setter.Property references. The bindable property is now declared and owned by CartesianValueSeries; its VerticalBinding CLR property remains inherited by AreaSeries, BarSeries, LineSeries, and PointSeries. Code inspecting BindableProperty.DeclaringType must use the new owner."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "CartesianSeries",
+      "Member": "LabelOffsetProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Replace CartesianSeries.LabelOffsetProperty with CartesianValueSeries.LabelOffsetProperty in bindable-property and style-setter references. The bindable property is now declared and owned by CartesianValueSeries. Use it only with CartesianValueSeries-derived series; FinancialSeries does not support labels. Code inspecting BindableProperty.DeclaringType must use the new owner."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "ShowLabels",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ShowLabels is no longer declared on ChartSeries. Use CartesianValueSeries.ShowLabels for Cartesian value series or PieSeries.ShowLabels for pie and donut series; DonutSeries inherits it from PieSeries. Existing assignments on these concrete series remain available. Split ChartSeries-targeted label styles and base-typed configuration code by series family. FinancialSeries does not support labels and has no equivalent property."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "Stroke",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Stroke is no longer declared on ChartSeries. Use CartesianValueSeries.Stroke for Cartesian value series or PieSeries.Stroke for pie and donut series; existing assignments on these concrete series remain available. Split ChartSeries-targeted stroke styles and base-typed configuration code by series family. For FinancialSeries, use BullishStroke and BearishStroke; set both to the same brush when a common stroke is required."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "StrokeThickness",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "StrokeThickness is no longer declared on ChartSeries. It is now declared separately on CartesianValueSeries, PieSeries, and FinancialSeries; DonutSeries inherits the PieSeries property. Existing assignments on concrete series remain available. Access it through the appropriate family type and split ChartSeries-targeted styles that set StrokeThickness into styles for those families."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "LabelStyle",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "LabelStyle is no longer declared on ChartSeries. Use CartesianValueSeries.LabelStyle for Cartesian data point labels or PieSeries.LabelStyle for pie and donut slice labels; DonutSeries inherits it from PieSeries. Existing assignments on these concrete series remain available. Split ChartSeries-targeted label styles and base-typed configuration code by series family. FinancialSeries does not support labels and has no equivalent property."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "ShowLabelsProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Replace ChartSeries.ShowLabelsProperty with CartesianValueSeries.ShowLabelsProperty for Cartesian value series or PieSeries.ShowLabelsProperty for pie and donut series. These are separate bindable properties with different declaring types, not one shared ChartSeries property. Update SetBinding, GetValue, SetValue, and Setter.Property references for the target series family. FinancialSeries has no label-visibility property."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "StrokeProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Replace ChartSeries.StrokeProperty with CartesianValueSeries.StrokeProperty for Cartesian value series or PieSeries.StrokeProperty for pie and donut series. These are separate bindable properties owned by their respective series families. For FinancialSeries, configure FinancialSeries.BullishStrokeProperty and FinancialSeries.BearishStrokeProperty instead; set both when a common stroke is required. Update bindings and style setters to reference the appropriate properties."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "StrokeThicknessProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Replace ChartSeries.StrokeThicknessProperty with CartesianValueSeries.StrokeThicknessProperty, PieSeries.StrokeThicknessProperty, or FinancialSeries.StrokeThicknessProperty according to the target series family. DonutSeries uses the PieSeries property. These are separate bindable properties with different declaring types; update bindings, GetValue/SetValue calls, and style setters rather than sharing the removed ChartSeries identifier across all series."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "ChartSeries",
+      "Member": "LabelStyleProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Replace ChartSeries.LabelStyleProperty with CartesianValueSeries.LabelStyleProperty for Cartesian value series or PieSeries.LabelStyleProperty for pie and donut series. These are separate bindable properties owned by their respective series families. Update bindings, GetValue/SetValue calls, and style setters to use the property for the target family. FinancialSeries does not support labels and has no equivalent property."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "LineSeries",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Maui.Controls.Charts.CartesianSeries",
+      "New": "Telerik.Maui.Controls.Charts.CartesianValueSeries",
+      "Message": "LineSeries now derives from CartesianValueSeries, which still derives from CartesianSeries. Existing assignments to CartesianSeries remain valid. VerticalBinding, LabelOffset, ShowLabels, Stroke, StrokeThickness, and LabelStyle remain available on LineSeries through the new base class. Code accessing these members through CartesianSeries or ChartSeries must use CartesianValueSeries or the concrete series type; reflection that checks the immediate base type must account for the new intermediate class."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PointSeries",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Maui.Controls.Charts.CartesianSeries",
+      "New": "Telerik.Maui.Controls.Charts.CartesianValueSeries",
+      "Message": "PointSeries now derives from CartesianValueSeries, which still derives from CartesianSeries. Existing assignments to CartesianSeries remain valid. VerticalBinding, LabelOffset, ShowLabels, Stroke, StrokeThickness, and LabelStyle remain available on PointSeries through the new base class. Code accessing these members through CartesianSeries or ChartSeries must use CartesianValueSeries or the concrete series type; reflection that checks the immediate base type must account for the new intermediate class."
+    }
+  ]
+}

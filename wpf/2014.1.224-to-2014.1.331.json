@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2014.1.224",
+  "toVersion": "2014.1.331",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCheckBoxColumn",
+      "Member": "OwnerGrid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik Support if this is critical for your development."
+    }
+  ]
+}

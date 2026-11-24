@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2026.2.519",
+  "toVersion": "2026.2.624",
+  "changes": [
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Spreadsheet.dll",
+      "Type": "SingleWorkbookRepository",
+      "Member": "CreateDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "string CreateDocument(string documentId, string[] worksheetNames)",
+      "New": "string CreateDocument(string documentId, string[] args)",
+      "Message": "Signature of 'CreateDocument' on 'SingleWorkbookRepository' changed from 'string CreateDocument(string documentId, string[] worksheetNames)' to 'string CreateDocument(string documentId, string[] args)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.RAG.dll",
+      "Type": "DefaultContextRetriever",
+      "Member": "GetContextAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "System.Threading.Tasks.Task<string> GetContextAsync(string question)",
+      "New": "System.Threading.Tasks.Task<string> GetContextAsync(string text)",
+      "Message": "Signature of 'GetContextAsync' on 'DefaultContextRetriever' changed from 'System.Threading.Tasks.Task<string> GetContextAsync(string question)' to 'System.Threading.Tasks.Task<string> GetContextAsync(string text)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.Tools.Spreadsheet.Core.dll",
+      "Type": "InMemoryWorkbookRepository",
+      "Member": "CreateDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "string CreateDocument(string documentId, string[] worksheetNames)",
+      "New": "string CreateDocument(string documentId, string[] args)",
+      "Message": "Signature of 'CreateDocument' on 'InMemoryWorkbookRepository' changed from 'string CreateDocument(string documentId, string[] worksheetNames)' to 'string CreateDocument(string documentId, string[] args)'. Update calls accordingly."
+    }
+  ]
+}

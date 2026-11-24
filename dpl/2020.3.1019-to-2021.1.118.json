@@ -1,0 +1,266 @@
+{
+  "fromVersion": "2020.3.1019",
+  "toVersion": "2021.1.118",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BezierSegment",
+      "Member": "Point1",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BezierSegment",
+      "Member": "Point2",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BezierSegment",
+      "Member": "Point3",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RgbColor",
+      "Member": "A",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RgbColor",
+      "Member": "B",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RgbColor",
+      "Member": "G",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RgbColor",
+      "Member": "R",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "FillColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "IsFilled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "IsStroked",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "MiterLimit",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "StrokeColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "StrokeDashArray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "StrokeDashOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "StrokeLineCap",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "StrokeLineJoin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GraphicProperties",
+      "Member": "StrokeThickness",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "BaselineAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "CharacterSpacing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "HighlightColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "HorizontalScaling",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "RenderingMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "UnderlineColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "UnderlinePattern",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "WordSpacing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is now replaced with a public field with the same name to improve performance during export. No modification is needed."
+    }
+  ]
+}

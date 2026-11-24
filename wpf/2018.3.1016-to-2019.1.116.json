@@ -1,0 +1,186 @@
+{
+  "fromVersion": "2018.3.1016",
+  "toVersion": "2019.1.116",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPane",
+      "Member": "StateChangeEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Please use PaneStateChange event of RadDocking."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "ISelectionBridge",
+      "Member": "SubscribeToSourceEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is no longer present. This logic should be handled in accordance to the concrete implementation in an subclass."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(T, RadMultiColumnComboBox)",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "CleanUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "ClearOwnerSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "ClearSourceSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "InitializeCollectionView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(QueryableCollectionView)",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "ItemsDeselectedInOwner",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "ItemsDeselectedInSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "ItemsSelectedInOwner",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "ItemsSelectedInSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "Owner",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "SelectedItemsResetInOwner",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "SubscribeToSourceEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is no longer present. This logic should be handled in accordance to the concrete implementation in an subclass."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "SynchronizeCurrentItemWithSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "SynchronizeSelectedItemsWithSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member is present in Telerik.Windows.Controls.MultiColumnComboBox.SelectionBridge. Please use it instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SelectionBridge<T>",
+      "Member": "UnsubscribeFromSourceEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is no longer present. This logic should be handled in accordance to the concrete implementation in an subclass."
+    }
+  ]
+}

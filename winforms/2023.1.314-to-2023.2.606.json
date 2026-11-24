@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2023.1.314",
+  "toVersion": "2023.2.606",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "GetSelectedTextAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetSelectedTextAsync' has been removed from 'RadPdfViewerElement'."
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "fromVersion": "2019.2.618",
+  "toVersion": "2019.3.917",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019Palette",
+      "Member": "DefaultForegroundColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019Palette",
+      "Member": "DefaultForegroundColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019Palette",
+      "Member": "FontSizeXXL",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019Palette",
+      "Member": "FontSizeXXLProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019Palette",
+      "Member": "FontSizeXXXS",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019Palette",
+      "Member": "FontSizeXXXSProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019ResourceKey",
+      "Member": "DefaultForegroundColor",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019ResourceKey",
+      "Member": "FontSizeXXL",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019ResourceKey",
+      "Member": "FontSizeXXS",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "VisualStudio2019ResourceKey",
+      "Member": "FontSizeXXXS",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed for the official version of the theme - it is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "CheckedBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "CornerRadiusProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "FocusBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "GetCheckedBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "GetCornerRadius",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "GetFocusBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "GetMouseOverBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "GetPressedBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "MouseOverBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "PressedBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "SetCheckedBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Brush)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "SetCornerRadius",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, CornerRadius)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "SetFocusBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Brush)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "SetMouseOverBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Brush)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialAssist",
+      "Member": "SetPressedBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Brush)",
+      "New": "",
+      "Message": "Moved to the ThemeHelper base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "ImageHistory",
+      "Member": "MaxmimumMemoryBufferSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Please use MaximumMemoryBufferSize property instead of this property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "ButtonContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "CustomCommand",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "CustomCommandProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "Image",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "ImageProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "IsCommandEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "IsCommandEnabledProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "OnNotifyPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "SelectedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ProtectionButton",
+      "Member": "SelectedValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use button instead."
+    }
+  ]
+}

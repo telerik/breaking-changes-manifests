@@ -1,0 +1,326 @@
+{
+  "fromVersion": "2015.3.1104",
+  "toVersion": "2016.1.112",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadCalculatorEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RadCalculatorEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadCalculatorEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadCalculatorEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadCalculatorEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadCalculatorEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDateTimeEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDateTimeEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDateTimeEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDateTimeEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDateTimeEditorElement",
+      "Member": "CreateChildElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDateTimeEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDateTimeEditorElement",
+      "Member": "DisposeManagedResources",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDateTimeEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDateTimeEditorElement",
+      "Member": "DisposeUnmanagedResources",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDateTimeEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDateTimeEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDateTimeEditorElement editor is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorAutoCompleteAppendHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorAutoCompleteAppendHelper is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorAutoCompleteAppendHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDropDownListEditorElement)",
+      "New": "",
+      "Message": "The RadDropDownListEditorAutoCompleteAppendHelper is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorAutoCompleteAppendHelper",
+      "Member": "SetEditableElementText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The RadDropDownListEditorAutoCompleteAppendHelper is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "CreateAutoCompleteAppendHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "HandleKeyDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "HandleKeyUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "ProcessKeyDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, KeyEventArgs)",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "ProcessKeyUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, KeyEventArgs)",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadDropDownListEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadDropDownListEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadMaskedEditBoxEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RadMaskedEditBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadMaskedEditBoxEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadMaskedEditBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadMaskedEditBoxEditorElement",
+      "Member": "InitializeFields",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadMaskedEditBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadMaskedEditBoxEditorElement",
+      "Member": "MaskType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadMaskedEditBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadMaskedEditBoxEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadMaskedEditBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadTextBoxEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The RadTextBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadTextBoxEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadTextBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadTextBoxEditorElement",
+      "Member": "InitializeFields",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadTextBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadTextBoxEditorElement",
+      "Member": "IsCaretAtFirstLine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadTextBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadTextBoxEditorElement",
+      "Member": "IsCaretAtLastLine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadTextBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadTextBoxEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The RadTextBoxEditorElement is moved to the Telerik.WinControls.UI assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "Resources",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The resources are used internally."
+    }
+  ]
+}
