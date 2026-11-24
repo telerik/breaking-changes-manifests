@@ -47,7 +47,7 @@
       "fromVersion": "2026.2.520",
       "toVersion": "2026.2.701",
       "file": "2026.2.520-to-2026.2.701.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "7993c4f1bdfc01a04b0ba6540abd6ccdd9bedd2f80bca3fdda91cb252af8e4d8",
       "dependencies": [
         {
@@ -117,7 +117,7 @@
       "fromVersion": "2025.3.813",
       "toVersion": "2025.4.1111",
       "file": "2025.3.813-to-2025.4.1111.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "dc0ddae39f5a104f2c6d9a6700432302d83b51f621ae1eb8f0814838cbd46794",
       "dependencies": [
         {
@@ -131,7 +131,7 @@
       "fromVersion": "2025.2.521",
       "toVersion": "2025.3.813",
       "file": "2025.2.521-to-2025.3.813.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "a9df31a9d17dcf9d29e7420de957de9438ea8bcbf3fa152a220405a6eb7a4ea1",
       "dependencies": [
         {
@@ -187,7 +187,7 @@
       "fromVersion": "2024.2.514",
       "toVersion": "2024.3.806",
       "file": "2024.2.514-to-2024.3.806.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "ebdb932d3d10660cfd766bf12a61d04448a14f547b88b48ffb08ec582cebbd42",
       "dependencies": [
         {
@@ -208,7 +208,7 @@
       "fromVersion": "2023.3.1114",
       "toVersion": "2024.1.130",
       "file": "2023.3.1114-to-2024.1.130.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "f3a1a4f71d4fc7deb394934ee044f8ddaeedf69dc4e80388f5995e05f715270b",
       "dependencies": [
         {
@@ -271,7 +271,7 @@
       "fromVersion": "2023.1.117",
       "toVersion": "2023.1.315",
       "file": "2023.1.117-to-2023.1.315.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "f2b90e7e69e8710a4759485633adb854c298b3960512677b7949866ea780c457",
       "dependencies": [
         {
@@ -285,7 +285,7 @@
       "fromVersion": "2022.3.1109",
       "toVersion": "2023.1.117",
       "file": "2022.3.1109-to-2023.1.117.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "a576cedc8f966619cab2837ae71cf22648a1c9fee70267a92eb43bb669d47441",
       "dependencies": [
         {
@@ -348,7 +348,7 @@
       "fromVersion": "2022.1.117",
       "toVersion": "2022.1.222",
       "file": "2022.1.117-to-2022.1.222.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "6af63b82749ef3b365984f6abbd6dfbbbc2ef347b124d323636b189bca5bb85e",
       "dependencies": [
         {
@@ -404,7 +404,7 @@
       "fromVersion": "2021.1.223",
       "toVersion": "2021.1.325",
       "file": "2021.1.223-to-2021.1.325.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "fed118e8146229fad1bfd101704e9df01f1629de6c1cb39312d09242e4696e8d",
       "dependencies": [
         {
@@ -418,7 +418,7 @@
       "fromVersion": "2021.1.119",
       "toVersion": "2021.1.223",
       "file": "2021.1.119-to-2021.1.223.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "436e297daef5523abba6fe036f22fedec649621decc50cf5890c64b92ad0c7c1",
       "dependencies": [
         {
@@ -446,7 +446,7 @@
       "fromVersion": "2020.3.915",
       "toVersion": "2020.3.1020",
       "file": "2020.3.915-to-2020.3.1020.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "56b8516e768820fd1bc227b570e884d4782acfa0aba617186fddb82b15548c78",
       "dependencies": [
         {
@@ -467,7 +467,7 @@
       "fromVersion": "2020.2.513",
       "toVersion": "2020.2.617",
       "file": "2020.2.513-to-2020.2.617.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "0e7cd75afd385dd49d33fdebca053cb00565956b076befb826d71be897fccc0c"
     },
     {
@@ -481,7 +481,7 @@
       "fromVersion": "2020.1.115",
       "toVersion": "2020.1.218",
       "file": "2020.1.115-to-2020.1.218.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "2cea5b556587bc42ef9b22f19fbaa1ff47299a00a7c5364d591a5414271787f3"
     },
     {
@@ -628,7 +628,7 @@
       "fromVersion": "2018.1.115",
       "toVersion": "2018.1.122",
       "file": "2018.1.115-to-2018.1.122.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "071d83398411ef761560713a983211756d0f86f20f34ee7bbfa7d16187849d50"
     },
     {
@@ -642,7 +642,7 @@
       "fromVersion": "2017.3.913",
       "toVersion": "2017.3.1018",
       "file": "2017.3.913-to-2017.3.1018.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "70b717361de995ada9a4020af636f4e745d46071477267657b6753c726d6b0cd"
     },
     {
@@ -656,7 +656,7 @@
       "fromVersion": "2017.2.503",
       "toVersion": "2017.2.614",
       "file": "2017.2.503-to-2017.2.614.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "f835ab3873871cd7b0a162177e4e53756c4f7d8e906f67a7a629667afe55dac9"
     },
     {
@@ -677,7 +677,7 @@
       "fromVersion": "2017.1.116",
       "toVersion": "2017.1.222",
       "file": "2017.1.116-to-2017.1.222.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "49103391b2fa9e5367c1df55c0cd98c0dd254cabe3135dae11aa736dad65283c",
       "dependencies": [
         {
@@ -698,7 +698,7 @@
       "fromVersion": "2016.3.914",
       "toVersion": "2016.3.1024",
       "file": "2016.3.914-to-2016.3.1024.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "027e40306d4a7a3c742c1622906da148ed11d35bf316448a44ce814198c38e13"
     },
     {
@@ -754,7 +754,7 @@
       "fromVersion": "2015.3.930",
       "toVersion": "2015.3.1104",
       "file": "2015.3.930-to-2015.3.1104.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "be4dead9f9c6f15fa440c15d394381d76caf263aef5e569e4e4c9950330acc4f"
     },
     {
@@ -768,7 +768,7 @@
       "fromVersion": "2015.2.623",
       "toVersion": "2015.2.728",
       "file": "2015.2.623-to-2015.2.728.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "b9dd1a4a4d1ae7bec64d20b5bc236e041582ae8cd3f76d1a92b10278d947fd85"
     },
     {
@@ -817,7 +817,7 @@
       "fromVersion": "2014.3.1021",
       "toVersion": "2014.3.1202",
       "file": "2014.3.1021-to-2014.3.1202.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "ef72dd8bcbd9adddd0e7face5cf9bdbbeb632ff6047f1af73e56e1902da71e0e",
       "dependencies": [
         {
@@ -845,7 +845,7 @@
       "fromVersion": "2014.2.617",
       "toVersion": "2014.2.729",
       "file": "2014.2.617-to-2014.2.729.json",
-      "commit": "",
+      "commit": "f6740faa3f85e67dfa51e191a3dac0fcd3f183d9",
       "sha256": "7bcbec792a665a47c329de9ed459f4f7b824a2898b97e4a5f040c13c90c41f90",
       "dependencies": [
         {
