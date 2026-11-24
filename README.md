@@ -49,7 +49,7 @@ array. For example:
       "fromVersion": "15.0.0",
       "toVersion": "16.0.0",
       "file": "15.0.0-to-16.0.0.json",
-      "commit": "",
+      "commit": "b041c75dd10bc85dd609c16d1df43cb90c241a83",
       "sha256": "0839dd0471b57256b384cd8f8c7bdb1cc98a122341108709d84b85b594ce0f22",
       "dependencies": [
         {
