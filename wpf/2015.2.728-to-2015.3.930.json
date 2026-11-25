@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2015.2.728",
+  "toVersion": "2015.3.930",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DefaultInsertDateTimeDialogAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2015."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DefaultStyleFormattingPropertiesDialogAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2015."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DefaultWatermarkSettingsDialogAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2015."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "fromVersion": "2015.2.728",
+  "toVersion": "2015.3.930",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "FileExportMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the Telerik.WinControls assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "ExcelMaxRows",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the Telerik.WinControls assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "HiddenOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to the Telerik.WinControls assembly with the same namespace."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "PreviewCanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the CanExecute event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "CommandBinding",
+      "Member": "PreviewExecuted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Executed event instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ValidationError",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The type namespace is changed to Telerik.WinControls.Diagrams"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ValidationError",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The type namespace is changed to Telerik.WinControls.Diagrams"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ValidationError",
+      "Member": "ErrorContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The type namespace is changed to Telerik.WinControls.Diagrams"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ValidationError",
+      "Member": "Exception",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The namespace of this type is changed to Telerik.WinControls.Diagrams"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "ValidationErrorEventAction",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The namespace of this type is changed to Telerik.WinControls.UI.Diagrams"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadDiagram.dll",
+      "Type": "RadDiagramRibbonBar",
+      "Member": "radLabelElementSettings3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use radLabelGridColor instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "RichTextBoxLocalizationProvider",
+      "Member": "IsLoaded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is no longer needed. Delete any code using it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "PdfViewerActionList",
+      "Member": "ReadingMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This reading mode is marked as obsolete. Use some of the other options."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PdfExportRenderer",
+      "Member": "CurrentMatrixColumn",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The PdfExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PdfExportRenderer",
+      "Member": "CurrentMatrixRow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The PdfExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PdfExportRenderer",
+      "Member": "OnPageExported",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PageExportedEventArgs)",
+      "New": "",
+      "Message": "The PdfExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExportRenderer",
+      "Member": "CreateGridViewExportDataRowInfo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, List`1, Boolean)",
+      "New": "",
+      "Message": "The SpreadExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExportRenderer",
+      "Member": "CreateGridViewExportDataRowInfo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, List`1, Boolean)",
+      "New": "",
+      "Message": "The SpreadExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExportRenderer",
+      "Member": "CreateGridViewExportGroupRowInfo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, String, Int32, Boolean)",
+      "New": "",
+      "Message": "The SpreadExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "SpreadExportRenderer",
+      "Member": "CreateGridViewExportGroupRowInfo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, String, Int32, Boolean)",
+      "New": "",
+      "Message": "The SpreadExportRenderer type is moved to the Telerik.WinControls.Export namespace."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2023.2.519",
+  "toVersion": "2023.2.713",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "Field",
+      "Member": "GeneralFormatting",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the new GeneralFormattings property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "FieldParameters",
+      "Member": "GetSwitchArgument",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use the new GetSwitchArguments method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "FieldParameters",
+      "Member": "TryGetSwitch",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, FieldSwitch&)",
+      "New": "",
+      "Message": "Use the new TryGetSwitch method instead."
+    }
+  ]
+}

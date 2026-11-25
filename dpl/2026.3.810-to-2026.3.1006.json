@@ -1,0 +1,76 @@
+{
+  "fromVersion": "2026.3.810",
+  "toVersion": "2026.3.1006",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CountIf",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'CountIf'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HLookup",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'HLookup'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Lookup",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'Lookup'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Choose",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'Choose'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Match",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'Match'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SumIf",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'SumIf'."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "VLookup",
+      "Member": "IsSpillingArgument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsSpillingArgument' has been removed from 'VLookup'."
+    }
+  ]
+}

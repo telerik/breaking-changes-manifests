@@ -1,0 +1,96 @@
+{
+  "fromVersion": "2015.3.1104",
+  "toVersion": "2016.1.112",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadPropertyGrid",
+      "Member": "SelectedField",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "An obsolete member that was removed with Q1 2016. Use SelectedPropertyDefinitions/SelectionPropertyDefinition for Multiple/Single modes instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadPropertyGrid",
+      "Member": "SelectedFieldChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "An obsolete member that was removed with Q1 2016. Use the SelectionChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadPropertyGrid",
+      "Member": "SelectedFieldChangedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "An obsolete member that was removed with Q1 2016. Use the SelectionChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadPropertyGrid",
+      "Member": "SelectedFieldProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "An obsolete member that was removed with Q1 2016. Use SelectedPropertyDefinitions/SelectionPropertyDefinition for Multiple/Single modes instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadPropertyGrid",
+      "Member": "SelectedFieldPropertyKey",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "An obsolete member that was removed with Q1 2016. Use SelectedPropertyDefinitions/SelectionPropertyDefinition for Multiple/Single modes instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ListControl",
+      "Member": "CanListControlKeyboardNavigationSelectItemsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CanListControlKeyboardNavigationSelectItemsProperty' removed from 'ListControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TouchMoveThreshold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinition",
+      "Member": "Width",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2016, it is moved to base class Telerik.Windows.Controls.GanttView.ColumnDefinitionBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinition",
+      "Member": "WidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2016, it is moved to base class Telerik.Windows.Controls.GanttView.ColumnDefinitionBase."
+    }
+  ]
+}

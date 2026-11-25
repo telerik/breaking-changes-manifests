@@ -1,0 +1,76 @@
+{
+  "fromVersion": "2023.3.1106",
+  "toVersion": "2024.1.124",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "CompressionType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchive instead of ZipPackage."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "DefaultEncryptionSettings",
+      "Member": "Password",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PasswordEncryptionSettings."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipCompression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchive instead of ZipPackage."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use CompressedStream instead of ZipInputStream."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use CompressedStream instead of ZipOutputStream."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipPackage",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchive instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipPackageEntry",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchiveEntry instead."
+    }
+  ]
+}

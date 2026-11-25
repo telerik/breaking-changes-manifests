@@ -1,0 +1,126 @@
+{
+  "fromVersion": "2026.1.210",
+  "toVersion": "2026.1.402",
+  "changes": [
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Fixed.dll",
+      "Type": "FixedDocumentContentAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FixedDocumentContentAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Fixed.dll",
+      "Type": "FixedDocumentFormAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FixedDocumentFormAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Fixed.dll",
+      "Type": "FixedFileManagementAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FixedFileManagementAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Fixed.dll",
+      "Type": "FixedFileManagementAgentTools",
+      "Member": "ExportFixedDocument",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Documents.AI.Tools.Core.CallToolResult ExportFixedDocument(string filePath, string documentId)",
+      "New": "Telerik.Documents.AI.Tools.Core.CallToolResult ExportFixedDocument(string filePath, Telerik.Documents.AI.Tools.Core.DocumentFormat format, string documentId)",
+      "Message": "Signature of 'ExportFixedDocument' on 'FixedFileManagementAgentTools' changed from 'Telerik.Documents.AI.Tools.Core.CallToolResult ExportFixedDocument(string filePath, string documentId)' to 'Telerik.Documents.AI.Tools.Core.CallToolResult ExportFixedDocument(string filePath, Telerik.Documents.AI.Tools.Core.DocumentFormat format, string documentId)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Spreadsheet.dll",
+      "Type": "SpreadProcessingFileManagementAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SpreadProcessingFileManagementAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Spreadsheet.dll",
+      "Type": "SpreadProcessingFormulaAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SpreadProcessingFormulaAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Spreadsheet.dll",
+      "Type": "SpreadProcessingReadAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SpreadProcessingReadAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Spreadsheet.dll",
+      "Type": "SpreadProcessingWorksheetAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SpreadProcessingWorksheetAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.AgentTools.Spreadsheet.dll",
+      "Type": "SpreadProcessingWriteAgentTools",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SpreadProcessingWriteAgentTools' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.Tools.Fixed.Core.dll",
+      "Type": "InMemoryFixedDocumentRepository",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InMemoryFixedDocumentRepository' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.Tools.Flow.Core.dll",
+      "Type": "InMemoryFlowDocumentRepository",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InMemoryFlowDocumentRepository' is now sealed. Remove any classes that inherit from it; use composition instead."
+    },
+    {
+      "Assembly": "Telerik.Documents.AI.Tools.Spreadsheet.Core.dll",
+      "Type": "InMemoryWorkbookRepository",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "SealedAdded",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InMemoryWorkbookRepository' is now sealed. Remove any classes that inherit from it; use composition instead."
+    }
+  ]
+}

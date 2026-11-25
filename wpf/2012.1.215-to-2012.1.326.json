@@ -1,0 +1,726 @@
+{
+  "fromVersion": "2012.1.215",
+  "toVersion": "2012.1.326",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataFilter",
+      "Member": "FilterDescriptorsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a partial class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataFilter",
+      "Member": "FilteredSourceProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a partial class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "DeferredGeometry",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "DependencyProperty is removed targetting better performance. Use the 'DeferredPath' template element instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "DeferredGeometryProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "DependencyProperty is removed targetting better performance. Use the 'DeferredPath' template element instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "Geometry",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "DependencyProperty is removed targetting better performance. Use the 'GeometryPath' template element instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "GeometryProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "DependencyProperty is removed targetting better performance. Use the 'GeometryPath' template element instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "SelectedInGroupGeometry",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "DependencyProperty is removed targetting better performance. Use the 'SelectedInGroupPath' template element instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "SelectedInGroupGeometryProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "DependencyProperty is removed targetting better performance. Use the 'SelectedInGroupPath' template element instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadRoutedEditEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constructor overload is removed for better consistency. Use RadRoutedEditEventArgs(RoutedEvent routedEvent, object source, object editedContent) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadRoutedEditEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constructor overload is removed for better consistency. Use RadRoutedEditEventArgs(RoutedEvent routedEvent, object source, object editedContent) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadRoutedEditEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This constructor overload is removed for better consistency. Use RadRoutedEditEventArgs(RoutedEvent routedEvent, object source, object editedContent) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "ExpandDirection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "ExpandDirectionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "IsExpandedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "IsHighlighted",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "IsHighlightedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "IsPressed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "IsPressedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderDecorator",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderDecorator is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "CornerRadius",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "CornerRadiusProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "DecoratorTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "DecoratorTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "ExpandDirection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "ExpandDirectionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "IsExpanded",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "IsExpandedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpanderHeader",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadExpanderHeader is no longer used in control's visual structure. A description of the latest visual structure of RadExpander can be found here: http://docs.telerik.com/devtools/wpf/controls/radexpander/styles-and-templates/styles-templates-template-structure"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": "CleanContainer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": "CreateContainer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ContainerTypeIdentifier)",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": "GetContainerType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": "GetDataItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ContainerGeneratorBase",
+      "Member": "PrepareContainerForItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Object)",
+      "New": "",
+      "Message": "ContainerGeneratorBase is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "InternalRelation",
+      "Member": "From",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is not read-only, as it is not expected to modify it through the public API."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "SchedulingSelectionBehavior",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "SchedulingSelectionBehavior is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "SchedulingSelectionBehavior",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "SchedulingSelectionBehavior is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "TimerRulerContainerGenerator",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "TimerRulerContainerGenerator is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "TimerRulerContainerGenerator",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "TimerRulerContainerGenerator is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "TimerRulerContainerGenerator",
+      "Member": "GetContainerType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "TimerRulerContainerGenerator is moved to Telerik.Windows.Scheduling.Core.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "AutoCompleteItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is renamed as AutocompleteItems."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "AutoCompleteItemsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is renamed as AutocompleteItems."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "SelectedAutoCompleteItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is renamed as SelectedAutocompleteItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadBreadcrumb",
+      "Member": "SelectedAutoCompleteItemProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is renamed as SelectedAutocompleteItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "StyleTypeToStringMapping",
+      "Member": "StyleTypeToEditableStyleType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(StyleType)",
+      "New": "",
+      "Message": "Method's name is changed to ConvertToEditableStyleType."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "GridCellHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Unused members removed after refactoring."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "GridCellWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Unused members removed after refactoring."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "GridLineThickness",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Unused members removed after refactoring."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationPointService",
+      "Member": "ManipulationInProgress",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property is renamed as IsManipulationActive."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "RotationService",
+      "Member": "InflatedBounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is moved to Telerik.Windows.Diagrams.Core.SelectionService"
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "RotationService",
+      "Member": "SelectionBounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property is moved to Telerik.Windows.Diagrams.Core.SelectionService"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "CustomListStyles",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed after refactoring the Lists logic as it is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Proofing.dll",
+      "Type": "IsStringEmptyToBoolConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type moved to Telerik.Windows.Documents.Utils.IsStringEmptyToBoolConverter"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Proofing.dll",
+      "Type": "IsStringEmptyToBoolConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type moved to Telerik.Windows.Documents.Utils.IsStringEmptyToBoolConverter"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Proofing.dll",
+      "Type": "IsStringEmptyToBoolConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Type moved to Telerik.Windows.Documents.Utils.IsStringEmptyToBoolConverter"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Proofing.dll",
+      "Type": "IsStringEmptyToBoolConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Type moved to Telerik.Windows.Documents.Utils.IsStringEmptyToBoolConverter"
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "GroupHeaderContainer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed as GroupHeaderContainerBase"
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "GroupHeaderContainer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed as GroupHeaderContainerBase and made abstract. Use the concrete implementation GanttGroupHeaderContainer"
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "GroupHeaderContainer",
+      "Member": "ChildrenPadding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed as GroupHeaderContainerBase and made abstract. Use the concrete implementation GanttGroupHeaderContainer"
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "GroupHeaderContainer",
+      "Member": "ChildrenPaddingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed as GroupHeaderContainerBase and made abstract. Use the concrete implementation GanttGroupHeaderContainer"
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "TimeLineSettings",
+      "Member": "VisibleRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Proeprty is moved to the VisibleRangeSettings class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "ToolTipManager",
+      "Member": "OnDataContextChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, DependencyPropertyChangedEventArgs)",
+      "New": "",
+      "Message": "TooltipManager no longer uses ToolTipManager.DataContext to track tool tip chagnes."
+    }
+  ]
+}

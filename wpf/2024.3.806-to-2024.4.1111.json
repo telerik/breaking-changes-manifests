@@ -1,0 +1,2226 @@
+{
+  "fromVersion": "2024.3.806",
+  "toVersion": "2024.4.1111",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BarcodeBaseAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcodeAutomationPeer. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodePDF417AutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcodeAutomationPeer. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeQRAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcodeAutomationPeer. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode11",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code11 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode128",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code128 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode128A",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code128A symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode128B",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code128B symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode128C",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code128C symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode25Interleaved",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code25Interleaved symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode25Standard",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code25Standard symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode39",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code39 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode39Extended",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code39Extended symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode93",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code93 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcode93Extended",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Code93Extended symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeCodebar",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Codabar symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeEAN13",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the EAN13 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeEAN8",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the EAN8 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeMSI",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the CodeMSI symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodePDF417",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the PDF417 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodePostnet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the Postnet symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeQR",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the QRCode symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeUPCA",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the UPCA symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeUPCE",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the UPCE symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeUPCSupplement2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the UPCSupplement2 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBarcodeUPCSupplement5",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode with the UPCSupplement5 symbology. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BarcodeBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MultiSectionBarcodeBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "SingleSectionBarcodeBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBarcode. More info on upgrading at https://docs.telerik.com/devtools/wpf/controls/radbarcode/upgrading"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BarcodeDecoder",
+      "Member": "CodeType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BarcodeDecoder",
+      "Member": "Orientation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadLinearSparklineBase",
+      "Member": "IndicatorsVisiblity",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use IndicatorsVisibility property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadLinearSparklineBase",
+      "Member": "IndicatorsVisiblityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use IndicatorsVisibilityProperty instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RectToRectangleGeometryConveter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RectToRectangleGeometryConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalContainerBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use TimeBarIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "IntervalControlBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use TimeBarIntervalControlBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodContainerBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use TimeIntervalContainerBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TimelinePeriodControlBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use TimeIntervalControlBase instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "AbsoluteValueBrushColorizer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ValueBrushColorizer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "AbsoluteValueGradientColorizer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ValueGradientColorizer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RelativeValueBrushColorizer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ValueBrushColorizer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RelativeValueBrushColorizer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ValueGradientColorizer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagram",
+      "Member": "FitTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect, Boolean)",
+      "New": "",
+      "Message": "Use BringIntoView instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramCommands",
+      "Member": "Print",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Print command in the Telerik.Windows.Controls.Diagrams.Extensions.DiagramExtensionCommands class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "DockingLogicalTreeHelper",
+      "Member": "GetRootlevelSplitContainer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ISplitItem)",
+      "New": "",
+      "Message": "Use the GetRootLevelSplitContainer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "DockingLogicalTreeHelper",
+      "Member": "GetRootlevelSplitContainer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadPane)",
+      "New": "",
+      "Message": "Use the GetRootLevelSplitContainer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentViewerBase",
+      "Member": "GetSelectedTextAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Action`1)",
+      "New": "",
+      "Message": "Use the GetSelectedTextAsync method of TextSelection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "RadPdfViewer",
+      "Member": "CommandsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use CommandDescriptorsProperty property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "RadPdfViewer",
+      "Member": "Commands",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use CommandDescriptors property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "CaretMovementType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use CommandDescriptorsProperty property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "MoveCaretCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use CommandDescriptors' commands instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "OnExceptionEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use DocumentUnhandledExceptionEventArgs instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentViewerSettings",
+      "Member": "UseOnlyStandardFonts",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is not longer in use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "QuickAccessToolBar",
+      "Member": "Position",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the QuickAccessToolBarPosition property of the RadRibbonView instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "QuickAccessToolBar",
+      "Member": "PositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the QuickAccessToolBarPosition property of the RadRibbonView instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "ViewportHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Height property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadGallery",
+      "Member": "ViewportHeightProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Height property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonContextualGroup",
+      "Member": "IsFixedSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonContextualGroup",
+      "Member": "IsFixedSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "Align",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "AllowDragOverTab",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "AllowDragReorder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "AllTabsEqualHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "BottomTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "DropDownButtonStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "DropDownDisplayMemberPath",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "DropDownDisplayMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "DropDownStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "IsDropDownOpen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "ItemDropDownContentTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "ItemDropDownContentTemplateSelector",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "LeftTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "OverflowMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "RightTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "ScrollMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "TabOrientation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "TabStripPlacement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "TopTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "ButtonGroupPanel",
+      "Member": "DividerDarkBrush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadButtonGroupItem BorderBrush property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "ButtonGroupPanel",
+      "Member": "DividerDarkBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadButtonGroupItem BorderBrush property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "ButtonGroupPanel",
+      "Member": "DividerLightBrush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadButtonGroupItem BorderBrush property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "ButtonGroupPanel",
+      "Member": "DividerLightBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RadButtonGroupItem BorderBrush property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ContextMenuContentBuilder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadRichTextBox)",
+      "New": "",
+      "Message": "Use the default constructor instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "FixedColumnsPanel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use a WrapPanel instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ColorToBrushConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.Windows.Controls.ColorToBrushConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DoubleToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "DocumentContentChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TextChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "CommonExtensions",
+      "Member": "IsLocalValueSet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, DependencyProperty)",
+      "New": "",
+      "Message": "Use Telerik.Windows.Controls.DependencyExtensions instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "InflatedRouterMinimumMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the RouterInflationValue instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "RotationHitTestRadius",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ManipulationAdorner.RotationHitTestRadius instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "DiagramConstants",
+      "Member": "ZoomFactor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ZoomScaleFactor instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "GraphExtensions",
+      "Member": "UnionRects",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect, Rect)",
+      "New": "",
+      "Message": "Use Utils.Union instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ILayer",
+      "Member": "Id",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This interface was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ILayer",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This interface was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationInfo",
+      "Member": "Create",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Boolean)",
+      "New": "",
+      "Message": "Use CreateitemsInfo, CreateDiagramInfo or CreateMetadataInfo methods."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "TreeLayoutProcessor",
+      "Member": "Center",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the non-static LayoutCenter property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Utils",
+      "Member": "FromLtrd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Double, Double)",
+      "New": "",
+      "Message": "Use new Rect(new Point(left, top), new Point(right, bottom))."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Utils",
+      "Member": "IsPointInRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point, Rect)",
+      "New": "",
+      "Message": "Use rect.Contains(point) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentViewManager",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer supported."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "AddOrReplaceTabStop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TabStop, TabStop)",
+      "New": "",
+      "Message": "Use ReplaceTabStop instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "ChangeTableColumnsLayoutMode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Table, TableLayoutMode)",
+      "New": "",
+      "Message": "Use ChangeTableLayoutMode instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "ContinueNumbering",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ContinueListNumbering() method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "InsertCustomAnnotationRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(AnnotationRangeStart, AnnotationRangeEnd)",
+      "New": "",
+      "Message": "Use InsertAnnotationRange instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, String, StyleDefinition)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, StyleDefinition)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "ResizeColumn",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Table, Int32, Double)",
+      "New": "",
+      "Message": "Use ResizeTableColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "RestartNumbering",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RestartListNumbering() method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "SetNumberingValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SetNumberingValueOption, Int32)",
+      "New": "",
+      "Message": "Use ContinueListNumbering() and RestartListNumbering() methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextPageView",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer supported."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPageItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer supported."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentLayoutBox, Boolean, Action`2)",
+      "New": "",
+      "Message": "Use any of the other contstuctors instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "GetCurrentPositionInSpan",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use GetIndexInCurrentSpanBox() instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtCellEnd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtTableCellEnd instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtCellStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtTableCellStart instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtDocumentEnd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtDocumentEnd instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtDocumentStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtDocumentStart instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtParagraphEnd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtParagraphEnd instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtParagraphStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtParagraphStart instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPosition",
+      "Member": "IsAtRowStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "Use the IsPositionAtTableRowStart instance property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocumentBindingSource",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer supported."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HtmlExportSettings",
+      "Member": "ForbiddentPropertiesForExportCollection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PropertiesToIgnore instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentChangedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RichTextPageViewPresenter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ListItemSerializationInfo",
+      "Member": "ListType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ListStyle instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ListType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ListStyle instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentElement",
+      "Member": "DefaultStyleSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocument's Style property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Hyperlink",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use HyperlinkRangeStart/HyperlinkRangeEnd inlines instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, String)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, String, StyleDefinition)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, StyleDefinition)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageInline",
+      "Member": "Target",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use HyperlinkRangeStart/HyperlinkRangeEnd inlines instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageInline",
+      "Member": "URL",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use HyperlinkRangeStart/HyperlinkRangeEnd inlines instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PageLayoutSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Please use RadDocument.SectionDefaultPageSize instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PageLayoutSettingsConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocument.SectionDefaultPageSize instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Paragraph",
+      "Member": "ChangeLeftIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "Use Paragraph.LeftIndent or RadDocumentEditor.IncreaseLeftIndent or RadDocumentEditor.DecreaseLeftIndent instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Paragraph",
+      "Member": "DecreaseLeftIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Paragraph.LeftIndent or RadDocumentEditor.DecreaseLeftIndent instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Paragraph",
+      "Member": "IncreaseLeftIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Paragraph.LeftIndent or RadDocumentEditor.IncreaseLeftIndent instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "ChangeAllFieldsDisplayMode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldDisplayMode)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.ChangeAllFieldsDisplayMode method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "ChangeBibliographicStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(BibliographicReferenceStyleBase)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.ChangeBibliographicStyle method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "ChangeFieldDisplayMode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldRangeStart, FieldDisplayMode)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.ChangeFieldDisplayMode method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DefaultPageLayoutSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocument.SectionDefaultPageSize instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DefaultStyleSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocument's Style property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, DocumentPosition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.Delete method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.Delete method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteAtDocumentPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, Boolean)",
+      "New": "",
+      "Message": "Use Delete method of RadDocument."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteBookmark",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(BookmarkRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.DeleteBookmark method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteBookmark",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.DeleteBookmark method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteComment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CommentRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.DeleteComment method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteCustomAnnotationRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(AnnotationRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.DeleteAnnotationRange method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeletePermissionRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PermissionRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.DeletePermissionRange method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.Delete method with appropriate document selection instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "DeleteReadOnlyRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ReadOnlyRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.DeleteReadOnlyRange method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, StyleDefinition, DocumentPosition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertInline method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, StyleDefinition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertInline method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertBookmark",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition, String)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertBookmark method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertComment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Comment)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertComment method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertComment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition, Comment)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertComment method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertCustomAnnotationRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition, AnnotationRangeStart, AnnotationRangeEnd)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertAnnotationRange method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertEndnote",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertEndnote method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertEndnote",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Note)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertEndnote method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertField",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Field)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertField method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertField",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Field, FieldDisplayMode)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertField method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertFootnote",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertFootnote method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertFootnote",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Note)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertFootnote method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertFragment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentFragment, DocumentPosition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertFragment method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertFragment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentFragment)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertFragment method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition, HyperlinkInfo)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertHyperlink method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, IEnumerable`1)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertHyperlink method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertInline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Inline, DocumentPosition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertInline method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertInline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Inline)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertInline method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertLineBreak",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocumentEditor method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertPageBreak",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocumentEditor method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertPermissionRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition, PermissionRangeInfo)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertPermissionRange method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertReadOnlyRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, DocumentPosition)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertReadOnlyRange method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "InsertSectionBreak",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition, StyleDefinition, SectionBreakType)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.InsertSectionBreak method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "PageViewMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Section.PageMargin property of the corresponding document section."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "ToggleFieldCodes",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.ToggleFieldCodes method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateAllFields",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadDocumentEditor.UpdateAllFields method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateAllFields",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldDisplayMode)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.UpdateAllFields method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateField",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FieldRangeStart)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.UpdateField method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdatePermissionRanges",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, IEnumerable`1)",
+      "New": "",
+      "Message": "Use RadDocumentEditor.UpdatePermissionRanges method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateSectionsStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, UpdateDocumentElementDelegate`1)",
+      "New": "",
+      "Message": "Use RadDocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateSelectedParagraphsStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UpdateDocumentElementDelegate`1)",
+      "New": "",
+      "Message": "Use RadDocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateSelectedSectionsStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UpdateDocumentElementDelegate`1)",
+      "New": "",
+      "Message": "Use RadDocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocument",
+      "Member": "UpdateSelectedSpansStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UpdateDocumentElementDelegate`1)",
+      "New": "",
+      "Message": "Use RadDocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocumentEditor",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, String, StyleDefinition)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadDocumentEditor",
+      "Member": "InsertHyperlink",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HyperlinkInfo, StyleDefinition)",
+      "New": "",
+      "Message": "The parameter hyperlinkStyle is not used. The document hyperlink style will be used instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableLook",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Table)",
+      "New": "",
+      "Message": "Use the default constructor instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "Unit",
+      "Member": "EMUsToDIP",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Use EmuToDip method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FieldsUpdateManager",
+      "Member": "RegisterFieldUpdatePriority",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, Int32)",
+      "New": "",
+      "Message": "Use RegisterFieldUpdateInfo method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TProperties>",
+      "Member": "PropertySelector",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use GetStyleProperty method of DocumentElementPropertiesBase class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentSelection",
+      "Member": "BeginUpdate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Use BeginUpdate() method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentSelection",
+      "Member": "EndUpdate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "Use EndUpdate() method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentTextMap",
+      "Member": "TrimWord",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "This method is for internal use only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentTextMap",
+      "Member": "TrimWordEnd",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Boolean)",
+      "New": "",
+      "Message": "This method is for internal use only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentTextMap",
+      "Member": "TrimWordStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String&, Boolean)",
+      "New": "",
+      "Message": "This method is for internal use only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPresenterBase",
+      "Member": "IsFocusable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use System.Windows.UIElement.Focusable property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PrintSettings",
+      "Member": "HtmlPrintExportSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, ListStyle)",
+      "New": "",
+      "Message": "Use the constructor with StyleType instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddChangeEndnotesPositionCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EndnotesPosition)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddChangeFootnotesPositionCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FootnotesPosition)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddEndnotesFirstNumberCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, ApplyType)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddEndnotesNumberingFormatCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ListNumberingFormat, ApplyType)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddEndnotesNumberingRestartTypeCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(NumberingRestartType, ApplyType)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddFootnotesFirstNumberCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, ApplyType)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddFootnotesNumberingFormatCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ListNumberingFormat, ApplyType)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddFootnotesNumberingRestartTypeCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(NumberingRestartType, ApplyType)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddInsertEndnoteCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Note, FontFamily)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "AddInsertFootnoteCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Note, FontFamily)",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "NotesDialogContext",
+      "Member": "ExecuteCommands",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use DocumentEditor methods instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadCompositionInitializer",
+      "Member": "Container",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use GetCompostionContainerConatinerCallback."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, Action`1, RadDocument, Action`3, RadRichTextBox)",
+      "New": "",
+      "Message": "Use one of the other constructors instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, StyleDefinition, Action`1, RadDocument, Action`3, RadRichTextBox)",
+      "New": "",
+      "Message": "Use one of the other constructors instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, ListStyle, Action`1, RadDocument, Action`3, RadRichTextBox)",
+      "New": "",
+      "Message": "Use one of the other constructors instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": "CustomStyleDefinitionAction",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use AddStyleDefinition, EditStyleDefinition or AddListStyle, EditListStyle instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": "EditCustomStyleDefinition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use AddStyleDefinition, EditStyleDefinition or AddListStyle, EditListStyle instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": "ShowInsertSymbolDialogAction",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use GetShowInsertSymbolDialogAction method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DefaultUILayers",
+      "Member": "TableCellBordersResizeLayer",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use TableRowBordersResizeLayer and TableColumnBordersResizeLayer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBordersResizeDecorationUILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use TableRowBordersResizeLayer and TableColumnBordersResizeLayer instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.MsRichTextBoxXaml.dll",
+      "Type": "MsRichTextBoxXamlFormatProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer supported."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Proofing.dll",
+      "Type": "BoolToVisibilityConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use Telerik.Windows.Controls.BooleanToVisibilityConverter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LogicalCanvasPanel",
+      "Member": "GetCorrectedRect",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect, Rect)",
+      "New": "",
+      "Message": "This method was not used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "LogicalCanvasPanel",
+      "Member": "GetCorrectedSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect)",
+      "New": "",
+      "Message": "This method was not used."
+    }
+  ]
+}

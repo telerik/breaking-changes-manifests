@@ -1,0 +1,46 @@
+{
+  "fromVersion": "2014.3.1202",
+  "toVersion": "2015.1.225",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedDocumentEditor",
+      "Member": "TableProperties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TableProperties",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "TableProperties class is deleted. Contact Telerik support if this  is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TableProperties",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "TableProperties class is deleted. Contact Telerik support if this  is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TableProperties",
+      "Member": "LayoutType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "TableProperties class is deleted. Contact Telerik support if this  is critical for your development"
+    }
+  ]
+}

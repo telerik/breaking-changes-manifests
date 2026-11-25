@@ -1,0 +1,46 @@
+{
+  "fromVersion": "2017.2.614",
+  "toVersion": "2017.3.913",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ChartPalettes",
+      "Member": "Metro",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Metro' removed from 'ChartPalettes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ChartPalettes",
+      "Member": "MetroPaletteName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MetroPaletteName' removed from 'ChartPalettes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupHeaderRow",
+      "Member": "RowIndicatorVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowIndicatorVisibility' removed from 'GroupHeaderRow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GroupHeaderRow",
+      "Member": "RowIndicatorVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RowIndicatorVisibilityProperty' removed from 'GroupHeaderRow'. Check the updated API for a replacement."
+    }
+  ]
+}

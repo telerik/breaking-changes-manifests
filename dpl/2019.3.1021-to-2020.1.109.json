@@ -1,0 +1,466 @@
+{
+  "fromVersion": "2019.3.1021",
+  "toVersion": "2020.1.109",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigureCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PathFigureCollection' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigureCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PathFigureCollection' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigureCollection",
+      "Member": "AddPathFigure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'AddPathFigure' removed from 'PathFigureCollection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegmentCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PathSegmentCollection' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegmentCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PathSegmentCollection' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegmentCollection",
+      "Member": "AddArcSegment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'AddArcSegment' removed from 'PathSegmentCollection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegmentCollection",
+      "Member": "AddBezierSegment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'AddBezierSegment' removed from 'PathSegmentCollection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegmentCollection",
+      "Member": "AddLineSegment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'AddLineSegment' removed from 'PathSegmentCollection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegmentCollection",
+      "Member": "AddQuadraticBezierSegment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'AddQuadraticBezierSegment' removed from 'PathSegmentCollection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ArcSegment' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ArcSegment' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "IsLargeArc",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsLargeArc' removed from 'ArcSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "Point",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point' removed from 'ArcSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "RadiusX",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RadiusX' removed from 'ArcSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "RadiusY",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RadiusY' removed from 'ArcSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "RotationAngle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RotationAngle' removed from 'ArcSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ArcSegment",
+      "Member": "SweepDirection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SweepDirection' removed from 'ArcSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "BezierSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'BezierSegment' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "BezierSegment",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'BezierSegment' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "BezierSegment",
+      "Member": "Point1",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point1' removed from 'BezierSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "BezierSegment",
+      "Member": "Point2",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point2' removed from 'BezierSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "BezierSegment",
+      "Member": "Point3",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point3' removed from 'BezierSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FillRule",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FillRule' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GeometryBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GeometryBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GeometryBase",
+      "Member": "Bounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Bounds' removed from 'GeometryBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "GeometryBase",
+      "Member": "GetBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetBounds' removed from 'GeometryBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "LineSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LineSegment' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "LineSegment",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'LineSegment' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "LineSegment",
+      "Member": "Point",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point' removed from 'LineSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigure",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PathFigure' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigure",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PathFigure' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigure",
+      "Member": "IsClosed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsClosed' removed from 'PathFigure'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigure",
+      "Member": "Segments",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Segments' removed from 'PathFigure'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathFigure",
+      "Member": "StartPoint",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'StartPoint' removed from 'PathFigure'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathGeometry",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PathGeometry' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathGeometry",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PathGeometry' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathGeometry",
+      "Member": "Figures",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Figures' removed from 'PathGeometry'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathGeometry",
+      "Member": "FillRule",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FillRule' removed from 'PathGeometry'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathGeometry",
+      "Member": "GetBounds",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetBounds' removed from 'PathGeometry'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PathSegment' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PathSegment",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'PathSegment' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "QuadraticBezierSegment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'QuadraticBezierSegment' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "QuadraticBezierSegment",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'QuadraticBezierSegment' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "QuadraticBezierSegment",
+      "Member": "Point1",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point1' removed from 'QuadraticBezierSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "QuadraticBezierSegment",
+      "Member": "Point2",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Point2' removed from 'QuadraticBezierSegment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "SweepDirection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SweepDirection' has been removed. Remove all usages and check release notes for a replacement."
+    }
+  ]
+}

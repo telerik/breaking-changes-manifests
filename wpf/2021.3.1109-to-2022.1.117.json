@@ -1,0 +1,56 @@
+{
+  "fromVersion": "2021.3.1109",
+  "toVersion": "2022.1.117",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RadParagraphPropertiesDialog",
+      "Member": "NumericWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is now moved to a new subclass - ParagraphPropertiesDialogBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RadParagraphPropertiesDialog",
+      "Member": "NumericWidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is now moved to a new subclass - ParagraphPropertiesDialogBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "SectionColumnsDialog",
+      "Member": "ColumnPropertiesNumericWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is now moved to a new subclass - SectionColumnsDialogBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "SectionColumnsDialog",
+      "Member": "ColumnPropertiesNumericWidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member is now moved to a new subclass - SectionColumnsDialogBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPresenterBase",
+      "Member": "InertiaScroll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "Calling the method had no effect, so it was removed. For modifying RTB's current scrolling state, use its underlying ScrollViewer element."
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "fromVersion": "2013.2.611",
+  "toVersion": "2013.2.724",
+  "changes": [
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyAggregateDescriptionBase",
+      "Member": "GetEffectiveFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 the GetEffectiveFormat method is moved from PropertyAggregateDescriptionBase class to the LocalAggregateDescription base class. "
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyAggregateDescriptionBase",
+      "Member": "StringFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 the StringFormat property is moved from PropertyAggregateDescriptionBase class to the LocalAggregateDescription base class. "
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyAggregateDescriptionBase",
+      "Member": "StringFormatSelector",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 the StringFormatSelector property is moved from PropertyAggregateDescriptionBase class to the LocalAggregateDescription base class. "
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ConditionOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013, the namespace of ConditionOption.cs is changed to Telerik.Windows.Controls.FieldList.Editing."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ConditionOption",
+      "Member": "Condition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013, the namespace of ConditionOption.cs is changed to Telerik.Windows.Controls.FieldList.Editing."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ConditionOption",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013, the namespace of ConditionOption.cs is changed to Telerik.Windows.Controls.FieldList.Editing."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "FlagEnumEditor",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramZoomEventArgs",
+      "Member": "IsAnimatonRunning",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 this property was changed to IsAnimationRunning, since there was a typo."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DragEventArgs",
+      "Member": "Data",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the Data property is made readonly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "KeyBindingCollection",
+      "Member": "RegisterCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ICommand, Key, ModifierKeys, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommand method is deleted. Use the RegisterCommandDescriptor method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "RegisterCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(InputBindingCollection, ICommand, Key, ModifierKeys, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommand method is deleted. Use the RegisterCommandDescriptor method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "RegisterCommandOrShift",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(InputBindingCollection, ICommand, Key, ModifierKeys, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommandOrShift method is deleted. Use the RegisterCommandDescriptorOrShift method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "RegisterCommandOrShiftOrAlt",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(InputBindingCollection, ICommand, Key, ModifierKeys, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommandOrShiftOrAlt method is deleted. Use the RegisterCommandDescriptorOrShiftOrAlt method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "RegisterCommandWithCtrlOrApple",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(InputBindingCollection, ICommand, Key, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommandWithCtrlOrApple method is deleted. Use the RegisterCommandDescriptorWithCtrlOrApple method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "RegisterCommandWithCtrlOrApplePlusAlt",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(InputBindingCollection, ICommand, Key, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommandWithCtrlOrApplePlusAlt method is deleted. Use the RegisterCommandDescriptorWithCtrlOrApplePlusAlt method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "InputBindingCollectionExtensions",
+      "Member": "RegisterCommandWithCtrlOrApplePlusShift",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(InputBindingCollection, ICommand, Key, Object)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RegisterCommandWithCtrlOrApplePlusShift method is deleted. Use the RegisterCommandDescriptorWithCtrlOrApplePlusShift method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "IsMouseOverHeader",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the IsMouseOverHeader property of RadPanelBarItem class is moved in the RadTreeViewItem class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPanelBarItem",
+      "Member": "IsMouseOverHeaderProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the IsMouseOverHeader property of RadPanelBarItem class is moved in the RadTreeViewItem class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ItemsSetFilterViewModel",
+      "Member": "Selection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "LabelFilterViewModel",
+      "Member": "AvailableConditions",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "LabelFilterViewModel",
+      "Member": "From",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "LabelFilterViewModel",
+      "Member": "IgnoreCase",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1 . Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "LabelFilterViewModel",
+      "Member": "SelectedCondition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1 . Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "LabelFilterViewModel",
+      "Member": "Than",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "LabelFilterViewModel",
+      "Member": "To",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FunctionToolTipManager",
+      "Member": "UnRegisterEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ICellEditor)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the UnRegisterEditor method is changed to UnregisterEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadSheetEditor",
+      "Member": "Sheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the Sheet property is moved to ISheetEditor base interface."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSheetEditorBase",
+      "Member": "PreviewKeyDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the PreviewKeyDown method is made for Silverlight only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FormulaBarFunctionEditor",
+      "Member": "CaretIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the CaretIndex property is made for Silverlight only."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FunctionsMenu",
+      "Member": "IsOpen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FunctionsMenu",
+      "Member": "IsOpenProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FunctionsMenu",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "IsEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "IsEnabledProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2013 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NumberFormatAutoCompleteComboBox",
+      "Member": "FormatStringAttachedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NumberFormatAutoCompleteComboBox",
+      "Member": "GetFormatStringAttached",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NumberFormatAutoCompleteComboBox",
+      "Member": "SetFormatStringAttached",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, String)",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "GalleryContentItemStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "GalleryContentItemStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "GalleryHeaderItemStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "GalleryHeaderItemStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "IsParentDropDownOpened",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "IsParentDropDownOpenedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "PopupContentWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "PopupContentWidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "RadSpreadsheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PopupGalleryBase<T>",
+      "Member": "RadSpreadsheetProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupGalleryBase<T> class is renamed to PopupGalleryBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SheetSelectorTabItem",
+      "Member": "EditCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SheetSelectorTabItem",
+      "Member": "IsMouseOver",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the IsMouseOver property is renamed to IsMousePointerOver property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SheetSelectorTabItem",
+      "Member": "IsMouseOverProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the IsMouseOver property is renamed to IsMousePointerOver property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGallery",
+      "Member": "PopupContenMenuProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the PopupContenMenuProperty property is renamed to PopupContentWidth property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "AlignmentTabContent",
+      "Member": "VerticalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the VerticalAlignment property is renamed to SelectedVerticalAlignment property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "AlignmentTabContent",
+      "Member": "VerticalAlignmentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the VerticalAlignment property is renamed to SelectedVerticalAlignment property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "BorderTabContent",
+      "Member": "ColunmsCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the ColunmsCount property is renamed to SelectedColumnsCount property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FontStyle",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the FontStyle class is renamed to RadFontStyle."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FontTabContent",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the FontSize property is renamed to SelectedFontSize property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FontTabContent",
+      "Member": "FontSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the FontSize property is renamed to SelectedFontSize property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FontTabContent",
+      "Member": "FontStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the FontStyle property is renamed to SelectedFontStyle property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FontTabContent",
+      "Member": "FontStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the FontStyle property is renamed to SelectedFontStyle property."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IFormatCellsTabContent<TContext>",
+      "Member": "IsPreventApplyingChanges",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IFormatCellsTabContent<TContext>",
+      "Member": "OnApplyingChanges",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IFormatCellsTabContent<TContext>",
+      "Member": "OnWindowClosed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2013. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "CanMove",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "CanMoveProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "DialogResult",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "DialogResultProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "Header",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HeaderProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMaxHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMaxHeightProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMaxWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMaxWidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMinHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMinHeightProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMinWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "HostWindowMinWidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "ResizeMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "ResizeModeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "WindowStartupLocation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSpreadsheetDialogContentBase<TContext>",
+      "Member": "WindowStartupLocationProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the RadSpreadsheetDialogContentBase<TContext> class is renamed to RadSpreadsheetDialogContentBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetEditorDialogs",
+      "Member": "ScaleFactorDilog",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ScaleFactorDilog property is renamed to ScaleFactorDialog."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RowColumnHeadingBase",
+      "Member": "FulllySelectedFillBrushProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the FulllySelectedFillBrushProperty field is renamed to FullySelectedFillBrushProperty."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraphExtensions",
+      "Member": "GetConnectionsForShapeRecursivly",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IGraph, IShape)",
+      "New": "",
+      "Message": "With Q2 2013 SP 1 the GetConnectionsForShapeRecursivly method is renamed to GetConnectionsForShapeRecursively."
+    }
+  ]
+}

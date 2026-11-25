@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2022.2.511",
+  "toVersion": "2022.2.621",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ShapesUILayer",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method moved to ShapesUILayerBase base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ShapesUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContextBase)",
+      "New": "",
+      "Message": "Method moved to ShapesUILayerBase base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageContextCommandBase",
+      "Member": "GetCurrentSelectedInline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Obsolete method GetCurrentSelectedInline is now removed. Please use RichTextBoxCommandBase.GetSelectedInlineOrSelectCurrent instead."
+    }
+  ]
+}

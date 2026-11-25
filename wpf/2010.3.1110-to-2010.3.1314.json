@@ -1,0 +1,466 @@
+{
+  "fromVersion": "2010.3.1110",
+  "toVersion": "2010.3.1314",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapEllipse",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapEllipse'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapLine",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapLine'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapPath",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapPath'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapPolygon",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapPolygon'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapPolyline",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapPolyline'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapRectangle",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapRectangle'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MapShape",
+      "Member": "IsVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsVisible' removed from 'MapShape'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "AppointmentItemProxy",
+      "Member": "Copy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Copy' removed from 'AppointmentItemProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DragDropState",
+      "Member": "Data",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Data' removed from 'DragDropState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "DragDropState",
+      "Member": "IsResizedFromEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsResizedFromEnd' removed from 'DragDropState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IObjectEditor<T>",
+      "Member": "CreateNew",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateNew' removed from 'IObjectEditor<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IObjectEditor<T>",
+      "Member": "CreateNew",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateNew' removed from 'IObjectEditor<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadDragAndDropExtensions",
+      "Member": "GetNewTime",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropQueryEventArgs)",
+      "New": "",
+      "Message": "The method 'GetNewTime' removed from 'RadDragAndDropExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadDragAndDropExtensions",
+      "Member": "GetNewTime",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropQueryEventArgs)",
+      "New": "",
+      "Message": "The method 'GetNewTime' removed from 'RadDragAndDropExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadDragAndDropExtensions",
+      "Member": "GetResource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DragDropQueryEventArgs)",
+      "New": "",
+      "Message": "The method 'GetResource' removed from 'RadDragAndDropExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceChoiceDialogViewModel",
+      "Member": "IsDeleting",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsDeleting' removed from 'RecurrenceChoiceDialogViewModel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "Appointment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Appointment' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "End",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'End' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "IsDropPossible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsDropPossible' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "OffsetFromAppointment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OffsetFromAppointment' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "Resource",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Resource' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragVisualCue",
+      "Member": "Start",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Start' removed from 'SchedulerDragVisualCue'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "BeginDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SchedulerDragDropPayload)",
+      "New": "",
+      "Message": "The method 'BeginDrag' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "EditRecurrenceDragResizeActionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'EditRecurrenceDragResizeActionProperty' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "GetDragDropStateForDrag",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The method 'GetDragDropStateForDrag' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "GetHeader",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "The method 'GetHeader' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "GetTimePerPoint",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "The method 'GetTimePerPoint' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "HighlightedGroupProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HighlightedGroupProperty' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "HighlightedRangeEndProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HighlightedRangeEndProperty' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "HighlightedRangeStartProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HighlightedRangeStartProperty' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "RecurringSelectionKey",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RecurringSelectionKey' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "RecurringSelectionKeyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RecurringSelectionKeyProperty' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IAppointment",
+      "Member": "Copy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Copy' removed from 'IAppointment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "IAppointment",
+      "Member": "CopyFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAppointment)",
+      "New": "",
+      "Message": "The method 'CopyFrom' removed from 'IAppointment'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceRule",
+      "Member": "AddException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DateTime)",
+      "New": "",
+      "Message": "The method 'AddException' removed from 'RecurrenceRule'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceRule",
+      "Member": "AddException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DateTime)",
+      "New": "",
+      "Message": "The method 'AddException' removed from 'RecurrenceRule'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceRule",
+      "Member": "RemoveException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAppointment)",
+      "New": "",
+      "Message": "The method 'RemoveException' removed from 'RecurrenceRule'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceRule",
+      "Member": "ReplaceException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DateTime, IAppointment)",
+      "New": "",
+      "Message": "The method 'ReplaceException' removed from 'RecurrenceRule'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RecurrenceRule",
+      "Member": "RestoreException",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DateTime)",
+      "New": "",
+      "Message": "The method 'RestoreException' removed from 'RecurrenceRule'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": "Appointment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Appointment' removed from 'SchedulerDragDropPayload'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": "Appointments",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Appointments' removed from 'SchedulerDragDropPayload'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": "DragDropState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragDropState' removed from 'SchedulerDragDropPayload'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": "IsResizedFromEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsResizedFromEnd' removed from 'SchedulerDragDropPayload'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "SchedulerDragDropPayload",
+      "Member": "OffsetFromAppointment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OffsetFromAppointment' removed from 'SchedulerDragDropPayload'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "GroupDescriptor",
+      "Member": "MemberTypeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MemberTypeProperty' removed from 'GroupDescriptor'. Check the updated API for a replacement."
+    }
+  ]
+}

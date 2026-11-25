@@ -1,0 +1,296 @@
+{
+  "fromVersion": "2020.2.616",
+  "toVersion": "2020.3.915",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "ColorDialogActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "ColorDialogActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadContextMenuManagerActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadContextMenuManagerActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadControlDesignerLiteActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadControlDesignerLiteActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadDesktopAlertActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadDesktopAlertActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadMarkupDialogActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadMarkupDialogActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadPrintDocumentActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadReminderActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadReminderActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSchedulerReminderActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSchedulerReminderActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSpellCheckerActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadSpellCheckerActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadThemesActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RadThemesActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RichTextEditorRulerActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "RichTextEditorRulerActionList",
+      "Member": "SearchString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.Design.dll",
+      "Type": "SchedulerBindingDataSourceActionList",
+      "Member": "GetSortedActionItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "AllowColumnResize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "BeginResize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "EndResize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "HandleMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "IsResizing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "Owner",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ColumnResizingBehavior",
+      "Member": "ResizedColumn",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    }
+  ]
+}

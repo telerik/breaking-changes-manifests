@@ -1,0 +1,2426 @@
+{
+  "fromVersion": "2013.3.1316",
+  "toVersion": "2014.1.224",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "BaselineAlignment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ContentAlignment type from the RadDocument's model returned from Telerik.Windows.Documents.Flow to Telerik.Windows.Documents.Flow."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "ContentAlignment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ContentAlignment type from the RadDocument's model returned from Telerik.Windows.Documents.Flow to Telerik.Windows.Documents.Flow."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "AnnotationMarkerDeleteBehavior",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ContentAlignment type from the RadDocument's model returned from Telerik.Windows.Documents.Flow to Telerik.Windows.Documents.Flow."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "INamedObject",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the INamedObject class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NamedObjectBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the NamedObjectBase type is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NamedObjectBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q1 2014 the NamedObjectBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NamedObjectBase",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the NamedObjectBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IntersectionExpression",
+      "Member": "OperandsType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OperandsType property is moved in the CellReferenceBinaryOperatorExpression base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RangeExpression",
+      "Member": "OperandsType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OperandsType property is moved in the CellReferenceBinaryOperatorExpression base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ColorShadeType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ColorShadeType class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FontLanguageType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the FontLanguageType class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IThemableObject<T>",
+      "Member": "GetActualValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentTheme)",
+      "New": "",
+      "Message": "With Q1 2014 the IThemableObject<T> class, which contains the GetActualValue method, is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IThemableObject<T>",
+      "Member": "IsFromTheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the IThemableObject<T> class, which contains the IsFromTheme Property, is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IThemableObject<T>",
+      "Member": "LocalValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the IThemableObject<T> class, which contains the LocalValue Property, is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Color)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "ColorShadeType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "FromArgb",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte, Byte, Byte, Byte)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "GetActualValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentTheme)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "IsFromTheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "LocalValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "ThemeColorType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColor",
+      "Member": "TintAndShade",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FontFamily)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "GetActualValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentTheme)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "IsFromTheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "LocalValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "ThemeFontType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableFontFamily",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableFontFamily class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DocumentTheme",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the DocumentTheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DocumentTheme",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, ThemeColorScheme, ThemeFontScheme)",
+      "New": "",
+      "Message": "With Q1 2014 the DocumentTheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DocumentTheme",
+      "Member": "ColorScheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the DocumentTheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DocumentTheme",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the DocumentTheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DocumentTheme",
+      "Member": "FontScheme",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the DocumentTheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DocumentTheme",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the DocumentTheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PredefinedThemeSchemes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the PredefinedThemeSchemes class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PredefinedThemeSchemes",
+      "Member": "ColorSchemes",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the PredefinedThemeSchemes class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PredefinedThemeSchemes",
+      "Member": "DefaultTheme",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the PredefinedThemeSchemes class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PredefinedThemeSchemes",
+      "Member": "FontSchemes",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the PredefinedThemeSchemes class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Color, ThemeColorType)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColor",
+      "Member": "Color",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColor",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColor",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColor",
+      "Member": "ThemeColorType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColor class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, Color, Color, Color, Color, Color, Color, Color, Color, Color, Color, Color, Color)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": "GetTintAndShade",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ThemeColorType, ColorShadeType)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorScheme",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeColorType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeColorType class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFont",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFont class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFont",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(FontFamily, FontLanguageType)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFont class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFont",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFont class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFont",
+      "Member": "FontFamily",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFont class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFont",
+      "Member": "FontLanguageType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFont class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFont",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFont class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFonts",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFonts class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFonts",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, String, String)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFonts class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFonts",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFonts class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFonts",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFonts class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFonts",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFonts class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFontScheme",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFontScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFontScheme",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, String, String, String, String, String, String)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFontScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFontScheme",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFontScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFontScheme",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFontScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFontScheme",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFontScheme class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemeFontType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemeFontType class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColorTypeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColorTypeConverter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColorTypeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColorTypeConverter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColorTypeConverter",
+      "Member": "CanConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColorTypeConverter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColorTypeConverter",
+      "Member": "CanConvertTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, Type)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColorTypeConverter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThemableColorTypeConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext, CultureInfo, Object)",
+      "New": "",
+      "Message": "With Q1 2014 the ThemableColorTypeConverter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, OpenXmlNamespace, Boolean)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "GetValueAsString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "HasValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "IsRequired",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "Namespace",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "ResetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "SetStringValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute",
+      "Member": "ShouldExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, OpenXmlNamespace, Boolean)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": "GetValueAsString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": "HasValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": "ResetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": "SetStringValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": "ShouldExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlAttribute<T>",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlAttribute<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlChildElement<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlChildElement<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlChildElement<T>",
+      "Member": "Element",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlChildElement<T> class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlContentTypeNames",
+      "Member": "RelationshipContentType",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlContentTypeNames class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": "GetValueAsString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": "HasValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": "ResetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": "SetStringValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": "ShouldExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlCountAttribute",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlCountAttribute class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "AlwaysExport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "ChildElements",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "ClearProperties",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "CopyPropertiesFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlExportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "CopyPropertiesTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlImportContext, IEnumerable`1)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "CreateElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "ElementName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "EnumerateChildElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlExportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "InnerText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "Namespace",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "Namespaces",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "Read",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlReader, IOpenXmlImportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "RegisterAttribute<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, OpenXmlNamespace, T, Boolean)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "RegisterChildElement<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "RegisterCountAttribute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "ReleaseElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(OpenXmlElementBase)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "ShouldExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "TryGetChildElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, IOpenXmlChildElement&)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementBase",
+      "Member": "Write",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlWriter, IOpenXmlExportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlElementBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementsPoolBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The OpenXmlElementsPoolBase class is deleted with Q3 2013 SP2. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementsPoolBase",
+      "Member": "CreateInstance",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The OpenXmlElementsPoolBase class is deleted with Q3 2013 SP2. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementsPoolBase",
+      "Member": "GetChildElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The OpenXmlElementsPoolBase class is deleted with Q3 2013 SP2. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlElementsPoolBase",
+      "Member": "ReleaseChildElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(OpenXmlElementBase)",
+      "New": "",
+      "Message": "The OpenXmlElementsPoolBase class is deleted with Q3 2013 SP2. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExporter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExporter",
+      "Member": "AddOpenPartToPackage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ZipPackage, Stream, String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExporter",
+      "Member": "CreateOpenXmlWriter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(XmlWriter)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExporter",
+      "Member": "Export",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream, IOpenXmlExportContext, OpenXmlExportSettings)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExporter",
+      "Member": "ExportPart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(OpenXmlPartBase, IOpenXmlExportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExportSettings type is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlExportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlExportSettings class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "ConvertColorComponentToPercentage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "ConvertColorToHexString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "ConvertPercentageToColorComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "CreateRelationshipId",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "GetExtension",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "GetValue<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "IsValidId",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "NormalizePartName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "SpreadsheetCultureInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlHelper",
+      "Member": "TryGetContentTypeByExtension",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String&)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlHelper class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlImporter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlImporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlImporter",
+      "Member": "CreatePartsManager",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlImporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlImporter",
+      "Member": "CreateReader",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(XmlReader)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlImporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlImporter",
+      "Member": "Import",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream, IOpenXmlImportContext, OpenXmlImportSettings)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlImporter class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlImportSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlImportSettings class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlImportSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlImportSettings class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespace",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, String, String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespace",
+      "Member": "LocalName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespace",
+      "Member": "Prefix",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespace",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespaces",
+      "Member": "ContentTypesNamespace",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespaces",
+      "Member": "DrawingMLNamespace",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespaces",
+      "Member": "OfficeDocumentRelationshipsNamespace",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespaces",
+      "Member": "RelationshipsNamespace",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlNamespaces",
+      "Member": "SpreadsheetMLNamespace",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlNamespace class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "ContentType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "Export",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlWriter, IOpenXmlExportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "Import",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IOpenXmlReader, IOpenXmlImportContext)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "Level",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "OverrideDefaultContentType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartBase",
+      "Member": "RootElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartBase class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "ContainsPart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "GetElementByName<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "GetRequiredElementByName<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "Parts",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "RegisterPart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(OpenXmlPartBase)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "RegisterPartFirst",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(OpenXmlPartBase)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "OpenXmlPartsManager",
+      "Member": "RegisterPartLast",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(OpenXmlPartBase)",
+      "New": "",
+      "Message": "With Q3 2013 SP2 the OpenXmlPartsManager class is moved to Telerik.Windows.Documents.Core."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Stream, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "CanRead",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "CanSeek",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "CanWrite",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Close",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "CompressedSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "DeflatedBlockSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Flush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "IsBaseStreamStored",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Length",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Position",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Read",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte[], Int32, Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Seek",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int64, SeekOrigin)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "SetLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int64)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "ShouldReadAfterDeflatedBlock",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipInputStream",
+      "Member": "Write",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte[], Int32, Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Cancel",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "CanRead",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "CanSeek",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "CanWrite",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Checksum",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Close",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "CompressedSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Flush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Length",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Position",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Read",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte[], Int32, Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Seek",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int64, SeekOrigin)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "SetLength",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int64)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipOutputStream",
+      "Member": "Write",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte[], Int32, Int32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipPackage",
+      "Member": "Add",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipPackage",
+      "Member": "AddStream",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Stream)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "ZipPackage",
+      "Member": "Open",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Stream, FileAccess)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "GetLenToPosState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UInt32)",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kAlignMask",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kAlignTableSize",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kDicLogSizeMin",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kEndPosModelIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kMatchMaxLen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kMatchMinLen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumAlignBits",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumFullDistances",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumHighLenBits",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLenSymbols",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLenToPosStates",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLenToPosStatesBits",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLitContextBitsMax",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLitPosStatesBitsEncodingMax",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLowLenBits",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumLowLenSymbols",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumMidLenBits",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumMidLenSymbols",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumPosModels",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumPosSlotBits",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumPosStatesBitsEncodingMax",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumPosStatesBitsMax",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumPosStatesEncodingMax",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumPosStatesMax",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumRepDistances",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kNumStates",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "Base",
+      "Member": "kStartPosModelIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "LzmaDecoder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Zip.dll",
+      "Type": "LzmaEncoder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q1 2014. The existing ZIP library API (ZipPackage, ZipPackagerEntry, ZipInputStream, ZipOutputStream) has been changed to be a proxy to the new API. Contact Telerik support if its usage is critical for your development."
+    }
+  ]
+}

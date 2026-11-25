@@ -1,0 +1,116 @@
+{
+  "fromVersion": "2016.1.217",
+  "toVersion": "2016.2.503",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "LayoutSerializationEventArgs",
+      "Member": "AffectedElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With R2 2016, it is moved to base class Telerik.Windows.Controls.LayoutSerializationBaseEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "LayoutSerializationEventArgs",
+      "Member": "AffectedElementSerializationTag",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With R2 2016, it is moved to base class Telerik.Windows.Controls.LayoutSerializationBaseEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "GetHeight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is removed with R2 2016. Use the MergedCellInfo.Height property instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "GetHorizontalStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is removed with R2 2016. Use the MergedCellInfo.HorizontalStart property instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "GetValueAsString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is removed with R2 2016. Use MergedCellInfo.Value.ToString() instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "GetVerticalStart",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is removed with R2 2016. Use the MergedCellInfo.VerticalStart property instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "GetWidth",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This method is removed with R2 2016. Use the MergedCellInfo.Width property instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "IsCurrent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "In R2 2016, this property is no longer directly settable. Use RadGridView.CurrentCellInfo, by setting a child CellInfo of the current merged cell"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MergedCellInfo",
+      "Member": "IsInEditMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "In R2 2016, this property is no longer directly settable. Use RadGridView's editing logic to edit some of the child cells"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "IDocumentRulerController",
+      "Member": "GetIndents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FlowDirection&, SeparatorInfo&, SeparatorInfo&, Double&, Double&, Double&)",
+      "New": "",
+      "Message": "The method is renamed with R2 2016. Use the GetHorizontalSeparatorsInfo() method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "RadRichTextBoxRulerController",
+      "Member": "GetIndents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FlowDirection&, SeparatorInfo&, SeparatorInfo&, Double&, Double&, Double&)",
+      "New": "",
+      "Message": "The method is renamed with R2 2016. Use the GetHorizontalSeparatorsInfo() method instead."
+    }
+  ]
+}

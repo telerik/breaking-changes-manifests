@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2025.4.1319",
+  "toVersion": "2026.1.210",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Signature",
+      "Member": "Settings",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Documents.Fixed.Model.DigitalSignatures.SignatureSettings Settings { get; }",
+      "New": "Telerik.Documents.Fixed.Model.DigitalSignatures.SignatureSettings Settings { get; private set; }",
+      "Message": "Property 'Settings' on 'Signature': setter made private. Remove external assignments."
+    }
+  ]
+}

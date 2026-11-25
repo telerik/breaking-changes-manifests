@@ -1,0 +1,3556 @@
+{
+  "fromVersion": "2014.1.331",
+  "toVersion": "2014.2.617",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Office2013ResourceKey",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Office2013ResourceKey class is re-added."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Windows8ResourceKey",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Windows8ResourceKey class is re-added."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Windows8TouchResourceKey",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 the Windows8TouchResourceKey class is re-added."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellInfo",
+      "Member": "CellState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the CellState property is moved to Telerik.Windows.Controls.Scheduling.CellInfoBase class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, the CellState class is moved to Telerik.Windows.Controls.Scheduling.dll"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "RadGridViewAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, the GetPattern method logic is moved to GridViewDataControlAutomationPeer class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "RadGridViewAutomationPeer",
+      "Member": "HorizontallyScrollable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, the HorizontallyScrollable property is moved to GridViewDataControlAutomationPeer class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "RadGridViewAutomationPeer",
+      "Member": "VerticallyScrollable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014, the VerticallyScrollable property is moved to GridViewDataControlAutomationPeer class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": "CopyPropertiesFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": "CreateCellEditElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": "DefaultMaskType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": "Mask",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewMaskedTextBoxColumn",
+      "Member": "MaskType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewMaskedTextBoxColumn. Use GridViewMaskedInputColumn instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewIndicatorCell",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class GridViewIndicatorCell. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewIndicatorCell",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class GridViewIndicatorCell. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewIndicatorCell",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class GridViewIndicatorCell. Contact Telerik support if this class is critical for your developement"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadColorPicker",
+      "Member": "ColorButtonStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, deleted obsoleted property ColorButtonStyle. Use the SplitButtonStyle and the ButtonPartStyle property of the RadSplitButton instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadColorPicker",
+      "Member": "ColorButtonStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, deleted obsoleted property ColorButtonStyleProperty. Use the SplitButtonStyle and the ButtonPartStyle property of the RadSplitButton instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadColorPicker",
+      "Member": "ExpanderButtonStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, deleted obsoleted property ExpanderButtonStyle. Use the SplitButtonStyle and the TogglePartStyle property of the RadSplitButton instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadColorPicker",
+      "Member": "ExpanderButtonStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2014, deleted obsoleted property ExpanderButtonStyleProperty. Use the SplitButtonStyle and the TogglePartStyle property of the RadSplitButton instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "AcceptReturn",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "AcceptReturnProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "AutoCompleteInterval",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "AutoCompleteIntervalProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "CallSpin",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "Culture",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "CultureProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "EmptyContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "EmptyContentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "EmptyContentTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "EmptyContentTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "IsEmpty",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "IsEmptyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "IsReadOnly",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "IsReadOnlyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "IsSpinEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "IsSpinEnabledProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "Mask",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaskedText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaskedTextProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaskProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaskType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaskTypeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaxLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "MaxLengthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnGotFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnGotKeyboardFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnLostFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnLostKeyboardFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnMouseEnter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "OnMouseLeave",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "Placeholder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "PlaceholderProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "SelectionLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "SelectionOnFocus",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "SelectionOnFocusProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "SelectionStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "TextAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "TextAlignmentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "UndoLimit",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "UndoLimitProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "UpdateValueEvent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "UpdateValueEventProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "ValueChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "ValueChangedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "ValueChanging",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "ValueChangingEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBox",
+      "Member": "ValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBox. Use any of the RadMaskedInput controls instead of RadMaskedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBoxValueChangingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBoxValueChangingEventArgs. Use any of the RadMaskedInput controls instead of RadMaskedTextBoxValueChangingEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBoxValueChangingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBoxValueChangingEventArgs. Use any of the RadMaskedInput controls instead of RadMaskedTextBoxValueChangingEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBoxValueChangingEventArgs",
+      "Member": "NewMaskedText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBoxValueChangingEventArgs. Use any of the RadMaskedInput controls instead of RadMaskedTextBoxValueChangingEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "RadMaskedTextBoxValueChangingEventArgs",
+      "Member": "NewValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class RadMaskedTextBoxValueChangingEventArgs. Use any of the RadMaskedInput controls instead of RadMaskedTextBoxValueChangingEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": "Destroy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": "RetrieveResults",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmEditor",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmItem. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmItem. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskAmPmItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskAmPmItem. Use any of the RadMaskedInput controls instead of DateTimeMaskAmPmItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskCharacterItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskCharacterItem. Use any of the RadMaskedInput controls instead of DateTimeMaskCharacterItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskCharacterItem",
+      "Member": "Character",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskCharacterItem. Use any of the RadMaskedInput controls instead of DateTimeMaskCharacterItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskCharacterItem",
+      "Member": "DateParser",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskCharacterItem. Use any of the RadMaskedInput controls instead of DateTimeMaskCharacterItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskCollection. Use any of the RadMaskedInput controls instead of DateTimeMaskCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskCollection",
+      "Member": "Format",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskCollection. Use any of the RadMaskedInput controls instead of DateTimeMaskCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskCollection",
+      "Member": "Format",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskCollection. Use any of the RadMaskedInput controls instead of DateTimeMaskCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskDayEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskDayEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskDayEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskDayEditor",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskDayEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskDayEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskDayEditor",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskDayEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskDayEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskDayItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskDayItem. Use any of the RadMaskedInput controls instead of DateTimeMaskDayItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskDayItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskDayItem. Use any of the RadMaskedInput controls instead of DateTimeMaskDayItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskDayItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskDayItem. Use any of the RadMaskedInput controls instead of DateTimeMaskDayItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskh12Item",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskh12Item. Use any of the RadMaskedInput controls instead of DateTimeMaskh12Item."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskh12Item",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskh12Item. Use any of the RadMaskedInput controls instead of DateTimeMaskh12Item."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskh12Item",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskh12Item. Use any of the RadMaskedInput controls instead of DateTimeMaskh12Item."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskH24Item",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskH24Item. Use any of the RadMaskedInput controls instead of DateTimeMaskH24Item."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskH24Item",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskH24Item. Use any of the RadMaskedInput controls instead of DateTimeMaskH24Item."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskH24Item",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskH24Item. Use any of the RadMaskedInput controls instead of DateTimeMaskH24Item."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "Backspace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "CanEdit",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "CanUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "CaretPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "Cut",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "FormatInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleEndKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleHomeKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleLeftKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleMouseClick",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleRightKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleSelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "HasSelection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "InitializeText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "InitializeValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "InitializeValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "MaskedText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SelectedElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SelectedFormatInfoIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SelectionEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SelectionLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SelectionStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SetAppropriateEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "SetEditingValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "Undo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "UndoValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskHandler",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskHandler. Use any of the RadMaskedInput controls instead of DateTimeMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskItemBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskItemBase. Use any of the RadMaskedInput controls instead of DateTimeMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskItemBase",
+      "Member": "CanEdit",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskItemBase. Use any of the RadMaskedInput controls instead of DateTimeMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskItemBase",
+      "Member": "DateParser",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskItemBase. Use any of the RadMaskedInput controls instead of DateTimeMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskItemBase",
+      "Member": "DateTimeFormatInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskItemBase. Use any of the RadMaskedInput controls instead of DateTimeMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMiliSecondItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMiliSecondItem. Use any of the RadMaskedInput controls instead of DateTimeMaskMiliSecondItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMiliSecondItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMiliSecondItem. Use any of the RadMaskedInput controls instead of DateTimeMaskMiliSecondItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMiliSecondItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMiliSecondItem. Use any of the RadMaskedInput controls instead of DateTimeMaskMiliSecondItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMinutesItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMinutesItem. Use any of the RadMaskedInput controls instead of DateTimeMaskMinutesItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMinutesItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMinutesItem. Use any of the RadMaskedInput controls instead of DateTimeMaskMinutesItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMinutesItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMinutesItem. Use any of the RadMaskedInput controls instead of DateTimeMaskMinutesItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMonthEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMonthEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskMonthEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMonthEditor",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMonthEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskMonthEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMonthEditor",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMonthEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskMonthEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMonthItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMonthEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskMonthEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMonthItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMonthEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskMonthEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskMonthItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskMonthEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskMonthEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNonReadOnlyItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNonReadOnlyItem. Use any of the RadMaskedInput controls instead of DateTimeMaskNonReadOnlyItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNonReadOnlyItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNonReadOnlyItem. Use any of the RadMaskedInput controls instead of DateTimeMaskNonReadOnlyItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNonReadOnlyItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNonReadOnlyItem. Use any of the RadMaskedInput controls instead of DateTimeMaskNonReadOnlyItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "AreAnyDigitsEntered",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "Destroy",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "EnteredDigits",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "MaxEditPositions",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "MaximumValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "MinEditPositions",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "MinimumValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "RetrieveResults",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "Update",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskNumericEditor",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskNumericEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskNumericEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskReadOnlyItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskReadOnlyItem. Use any of the RadMaskedInput controls instead of DateTimeMaskReadOnlyItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskReadOnlyItem",
+      "Member": "DateParser",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskReadOnlyItem. Use any of the RadMaskedInput controls instead of DateTimeMaskReadOnlyItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskReadOnlyItem",
+      "Member": "Format",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskReadOnlyItem. Use any of the RadMaskedInput controls instead of DateTimeMaskReadOnlyItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskSecondsItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskSecondsItem. Use any of the RadMaskedInput controls instead of DateTimeMaskSecondsItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskSecondsItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskSecondsItem. Use any of the RadMaskedInput controls instead of DateTimeMaskSecondsItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskSecondsItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskSecondsItem. Use any of the RadMaskedInput controls instead of DateTimeMaskSecondsItem."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskYearEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskYearEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskYearEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskYearEditor",
+      "Member": "MinEditPositions",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskYearEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskYearEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskYearEditor",
+      "Member": "RetrieveResults",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskYearEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskYearEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskYearItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskYearEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskYearEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskYearItem",
+      "Member": "SetAssociatedEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskYearEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskYearEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "DateTimeMaskYearItem",
+      "Member": "SetItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class DateTimeMaskYearEditor. Use any of the RadMaskedInput controls instead of DateTimeMaskYearEditor."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "OnGotFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "OnKeyDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "OnLostFocus",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "OnMouseDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ExtendedTextBox",
+      "Member": "OnPreviewKeyDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class ExtendedTextBox. Use any of the RadMaskedInput controls instead of ExtendedTextBox."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "Backspace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "CanUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "CaretPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "Cut",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleEndKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleHomeKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleLeftKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleMouseClick",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleRightKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleSelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "InitializeText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "InitializeValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "MaskedText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "SelectionEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "SelectionLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "SelectionStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "SetAppropriateEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "Undo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NoneMaskHandler",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NoneMaskHandler. Use any of the RadMaskedInput controls instead of NoneMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "Backspace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "CanUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "DivideWith100",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "FormatValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "FormatValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleEndKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleHomeKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleLeftKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleRightKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleSelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "Undo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskEditingHandler",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskEditingHandler. Use any of the RadMaskedInput controls instead of NumericMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Backspace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "CanUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "CaretPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Cut",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleEndKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleHomeKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleLeftKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleMouseClick",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleRightKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleSelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "InitializeText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "InitializeValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "MaskedText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "NumericType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "SelectionEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "SelectionLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "SelectionStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "SetAppropriateEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "SetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Undo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "NumericMaskHandler",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class NumericMaskHandler. Use any of the RadMaskedInput controls instead of NumericMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskCharacter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskCharacter. Use any of the RadMaskedInput controls instead of StandardMaskCharacter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskCharacter",
+      "Member": "AssociatedString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskCharacter. Use any of the RadMaskedInput controls instead of StandardMaskCharacter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskCharacter",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskCharacter. Use any of the RadMaskedInput controls instead of StandardMaskCharacter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskCharacter",
+      "Member": "GetUnMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskCharacter. Use any of the RadMaskedInput controls instead of StandardMaskCharacter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskCharacter",
+      "Member": "IsDelimiter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskCharacter. Use any of the RadMaskedInput controls instead of StandardMaskCharacter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskDelimiter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskDelimiter. Use any of the RadMaskedInput controls instead of StandardMaskDelimiter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskDelimiter",
+      "Member": "AssociatedString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskDelimiter. Use any of the RadMaskedInput controls instead of StandardMaskDelimiter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskDelimiter",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskDelimiter. Use any of the RadMaskedInput controls instead of StandardMaskDelimiter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskDelimiter",
+      "Member": "GetUnMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskDelimiter. Use any of the RadMaskedInput controls instead of StandardMaskDelimiter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskDelimiter",
+      "Member": "IsDelimiter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskDelimiter. Use any of the RadMaskedInput controls instead of StandardMaskDelimiter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "Backspace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "CaretPositionElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "CaretPositionInsideElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "ClearValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "CursorPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "ElementCollection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "GetUnMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "HandleLeftEditing",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "HandleRightEditing",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "IsEmpty",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "Literals",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "MoveTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "SelectionPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "SelectionPositionElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskEditingHandler",
+      "Member": "SelectionPositionInsideElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskEditingHandler. Use any of the RadMaskedInput controls instead of StandardMaskEditingHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Backspace",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "CallEditTextChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "CanUndo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "CaretPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "CurrentState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Cut",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Delete",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "GetTheCursorPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "GetTheSelectionPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "GetUnMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleEndKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleHomeKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleLeftKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleMouseClick",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleRightKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleSelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleSpinDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HandleSpinUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "HasSelection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "InitializeText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "InitializeValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Insert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "MaskedText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "MaskedTextChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "SelectionEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "SelectionLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "SelectionStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "SetAppropriateEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "SetInitialState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Undo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskHandler",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskHandler. Use any of the RadMaskedInput controls instead of StandardMaskHandler."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": "AssociatedString",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": "GetCorrectChar",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": "GetUnMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": "IsCorrectInput",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemBase",
+      "Member": "IsDelimiter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemBase. Use any of the RadMaskedInput controls instead of StandardMaskItemBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "FillCollection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetCanEdit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetEmptyElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetFirstItemIndex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetLastItemIndex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetNextItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetPrevItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "StandardMaskItemCollection",
+      "Member": "GetUnMaskedText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, deleted obsoleted class StandardMaskItemCollection. Use any of the RadMaskedInput controls instead of StandardMaskItemCollection."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits ExportWhatSettings class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits ExportWhatSettings class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": "IgnorePrintArea",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits ExportWhatSettings class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionChangingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "SelectionChangingEventArgs constructor is deleted. Contact Telerik support if this  is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ShapesUILayer",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2014 SP1, a Clear method of ShapesUILayer class is deleted. Contact Telerik support if this class is critical for your developement"
+    }
+  ]
+}

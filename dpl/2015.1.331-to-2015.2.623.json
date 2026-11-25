@@ -1,0 +1,496 @@
+{
+  "fromVersion": "2015.1.331",
+  "toVersion": "2015.2.623",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Cells",
+      "Member": "Worksheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Worksheet' removed from 'Cells'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ClearType)",
+      "New": "",
+      "Message": "The method 'Clear' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearBorders",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearBorders' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearFill",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearFill' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearFontFamily",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearFontFamily' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearFontSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearFontSize' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearForeColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearForeColor' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearFormat' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearHorizontalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearHorizontalAlignment' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearIndent' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearIsBold",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearIsBold' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearIsItalic",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearIsItalic' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearIsLocked",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearIsLocked' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearIsWrapped",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearIsWrapped' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearStyleName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearStyleName' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearUnderline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearUnderline' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "ClearVerticalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearVerticalAlignment' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "DecreaseIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DecreaseIndent' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetBorders",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetBorders' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetFill",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetFill' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetFontFamily",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetFontFamily' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetFontSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetFontSize' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetForeColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetForeColor' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetFormat' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetHorizontalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetHorizontalAlignment' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetIndent' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetIsBold",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetIsBold' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetIsItalic",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetIsItalic' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetIsLocked",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetIsLocked' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetIsWrapped",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetIsWrapped' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetStyleName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetStyleName' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetUnderline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUnderline' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "GetVerticalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetVerticalAlignment' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "IncreaseIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'IncreaseIndent' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetFill",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IFill)",
+      "New": "",
+      "Message": "The method 'SetFill' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetFontFamily",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ThemableFontFamily)",
+      "New": "",
+      "Message": "The method 'SetFontFamily' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetFontSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "The method 'SetFontSize' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetForeColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ThemableColor)",
+      "New": "",
+      "Message": "The method 'SetForeColor' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellValueFormat)",
+      "New": "",
+      "Message": "The method 'SetFormat' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetHorizontalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadHorizontalAlignment)",
+      "New": "",
+      "Message": "The method 'SetHorizontalAlignment' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The method 'SetIndent' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetIsBold",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsBold' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetIsItalic",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsItalic' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetIsLocked",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsLocked' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetIsWrapped",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsWrapped' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetStyleName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'SetStyleName' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetUnderline",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UnderlineType)",
+      "New": "",
+      "Message": "The method 'SetUnderline' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellSelection",
+      "Member": "SetVerticalAlignment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadVerticalAlignment)",
+      "New": "",
+      "Message": "The method 'SetVerticalAlignment' removed from 'CellSelection'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RowsColumnsBase",
+      "Member": "Worksheet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Worksheet' removed from 'RowsColumnsBase'. Check the updated API for a replacement."
+    }
+  ]
+}

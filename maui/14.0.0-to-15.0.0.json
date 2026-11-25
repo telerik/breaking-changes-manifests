@@ -1,0 +1,386 @@
+{
+  "fromVersion": "14.0.0",
+  "toVersion": "15.0.0",
+  "changes": [
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchCellProbe",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Maui.Controls.DataGrid.DataGridSearchProbe",
+      "New": "Telerik.Maui.Controls.DataGrid.DataGridTextSearchProbe",
+      "Message": "Base type of 'DataGridSearchCellProbe' changed from 'Telerik.Maui.Controls.DataGrid.DataGridSearchProbe' to 'Telerik.Maui.Controls.DataGrid.DataGridTextSearchProbe'. Review inheritance, casts, and inherited members."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchProbe",
+      "Member": "SearchTerms",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "System.Collections.Generic.IList<string> SearchTerms { get; internal set; }",
+      "New": "",
+      "Message": "Member 'SearchTerms' was removed from 'Telerik.Maui.Controls.DataGrid.DataGridSearchProbe' in MAUI 15.0.0. The exact signature is now declared on the derived type 'Telerik.Maui.Controls.DataGrid.DataGridTextSearchProbe', not on a base class, and is not accessible through 'Telerik.Maui.Controls.DataGrid.DataGridSearchProbe'. It is available through 'Telerik.Maui.Controls.DataGrid.DataGridTextSearchProbe' (including 'Telerik.Maui.Controls.DataGrid.DataGridSearchCellProbe', which derives from that type). Its getter remains public and its setter internal."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchProbe",
+      "Member": "SearchTermsLogicalOperator",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "Telerik.Maui.LogicalOperator SearchTermsLogicalOperator { get; internal set; }",
+      "New": "",
+      "Message": "Member 'SearchTermsLogicalOperator' was removed from 'Telerik.Maui.Controls.DataGrid.DataGridSearchProbe' in MAUI 15.0.0. The exact signature is now declared on the derived type 'Telerik.Maui.Controls.DataGrid.DataGridTextSearchProbe', not on a base class, and is not accessible through 'Telerik.Maui.Controls.DataGrid.DataGridSearchProbe'. It is available through 'Telerik.Maui.Controls.DataGrid.DataGridTextSearchProbe' (including 'Telerik.Maui.Controls.DataGrid.DataGridSearchCellProbe', which derives from that type). Its getter remains public and its setter internal."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Microsoft.Maui.Controls.BindableObject",
+      "New": "Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase",
+      "Message": "Base type of 'DataGridSearchSettings' changed from 'Microsoft.Maui.Controls.BindableObject' to 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase'. Review inheritance, casts, and inherited members."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "OnSearchResultsChanged",
+      "MemberKind": "method",
+      "ChangeKind": "Removed",
+      "Old": "void OnSearchResultsChanged(System.Collections.Generic.IEnumerable<Telerik.Maui.Controls.DataGrid.DataGridSearchResultsItem> searchResults)",
+      "New": "void OnSearchResultsChanged(System.Collections.Generic.IEnumerable<Telerik.Maui.Controls.DataGrid.DataGridSearchResultsItem> searchResults)",
+      "Message": "Member 'OnSearchResultsChanged' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "DataGrid",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "Telerik.Maui.Controls.RadDataGrid DataGrid { get; internal set; }",
+      "New": "Telerik.Maui.Controls.RadDataGrid DataGrid { get; internal set; }",
+      "Message": "Member 'DataGrid' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchMatchesCount",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "int SearchMatchesCount { get; internal set; }",
+      "New": "int SearchMatchesCount { get; internal set; }",
+      "Message": "Member 'SearchMatchesCount' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "IntermediateSearchText",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "string IntermediateSearchText { get; set; }",
+      "New": "string IntermediateSearchText { get; set; }",
+      "Message": "Member 'IntermediateSearchText' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchText",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "string SearchText { get; set; }",
+      "New": "string SearchText { get; set; }",
+      "Message": "Member 'SearchText' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "ProvideSearchMatchesAction",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "System.Action<Telerik.Maui.Controls.DataGrid.DataGridSearchProbe> ProvideSearchMatchesAction { get; set; }",
+      "New": "System.Action<Telerik.Maui.Controls.DataGrid.DataGridSearchProbe> ProvideSearchMatchesAction { get; set; }",
+      "Message": "Member 'ProvideSearchMatchesAction' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "ApplyFilter",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "bool ApplyFilter { get; set; }",
+      "New": "bool ApplyFilter { get; set; }",
+      "Message": "Member 'ApplyFilter' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "ResultsSummary",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "string ResultsSummary { get; internal set; }",
+      "New": "string ResultsSummary { get; internal set; }",
+      "Message": "Member 'ResultsSummary' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchTrigger",
+      "MemberKind": "property",
+      "ChangeKind": "Removed",
+      "Old": "Telerik.Maui.Controls.DataGrid.DataGridSearchTrigger SearchTrigger { get; set; }",
+      "New": "Telerik.Maui.Controls.DataGrid.DataGridSearchTrigger SearchTrigger { get; set; }",
+      "Message": "Member 'SearchTrigger' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "IntermediateSearchTextProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty IntermediateSearchTextProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty IntermediateSearchTextProperty",
+      "Message": "Member 'IntermediateSearchTextProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchTextProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty SearchTextProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty SearchTextProperty",
+      "Message": "Member 'SearchTextProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "ApplyFilterProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty ApplyFilterProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty ApplyFilterProperty",
+      "Message": "Member 'ApplyFilterProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "ProvideSearchMatchesActionProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty ProvideSearchMatchesActionProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty ProvideSearchMatchesActionProperty",
+      "Message": "Member 'ProvideSearchMatchesActionProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchTriggerProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty SearchTriggerProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty SearchTriggerProperty",
+      "Message": "Member 'SearchTriggerProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "DataGridProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty DataGridProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty DataGridProperty",
+      "Message": "Member 'DataGridProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchMatchesCountProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty SearchMatchesCountProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty SearchMatchesCountProperty",
+      "Message": "Member 'SearchMatchesCountProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "ResultsSummaryProperty",
+      "MemberKind": "field",
+      "ChangeKind": "Removed",
+      "Old": "Microsoft.Maui.Controls.BindableProperty ResultsSummaryProperty",
+      "New": "Microsoft.Maui.Controls.BindableProperty ResultsSummaryProperty",
+      "Message": "Member 'ResultsSummaryProperty' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DataGridSearchSettings",
+      "Member": "SearchStarting",
+      "MemberKind": "event",
+      "ChangeKind": "Removed",
+      "Old": "System.EventHandler<Telerik.Maui.Controls.DataGrid.DataGridSearchStartingEventArgs> SearchStarting",
+      "New": "System.EventHandler<Telerik.Maui.Controls.DataGrid.DataGridSearchStartingEventArgs> SearchStarting",
+      "Message": "Member 'SearchStarting' is no longer declared on 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettings'; the exact accessible signature is inherited from 'Telerik.Maui.Controls.DataGrid.DataGridSearchSettingsBase' in MAUI 15.0.0."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "LinkAnnotationTappedEventArgs",
+      "Member": "LinkAnnotation",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Model.Annotations.Link LinkAnnotation { get; }",
+      "New": "Telerik.Documents.Fixed.Model.Annotations.Link LinkAnnotation { get; }",
+      "Message": "Signature of 'LinkAnnotation' on 'LinkAnnotationTappedEventArgs' changed from 'Telerik.Windows.Documents.Fixed.Model.Annotations.Link LinkAnnotation { get; }' to 'Telerik.Documents.Fixed.Model.Annotations.Link LinkAnnotation { get; }'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DocumentSource",
+      "Member": "PasswordNeeded",
+      "MemberKind": "",
+      "ChangeKind": "SignatureChanged",
+      "Old": "System.EventHandler<Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> PasswordNeeded",
+      "New": "System.EventHandler<Telerik.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> PasswordNeeded",
+      "Message": "Signature of 'PasswordNeeded' on 'DocumentSource' changed from 'System.EventHandler<Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> PasswordNeeded' to 'System.EventHandler<Telerik.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> PasswordNeeded'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "DocumentSource",
+      "Member": "op_Implicit",
+      "MemberKind": "operator",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Maui.Controls.PdfViewer.DocumentSource op_Implicit(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document)",
+      "New": "Telerik.Maui.Controls.PdfViewer.DocumentSource op_Implicit(Telerik.Documents.Fixed.Model.RadFixedDocument document)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.DocumentSource.op_Implicit' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: Telerik.Maui.Controls.PdfViewer.DocumentSource op_Implicit(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document). New: Telerik.Maui.Controls.PdfViewer.DocumentSource op_Implicit(Telerik.Documents.Fixed.Model.RadFixedDocument document). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "FixedDocumentSource",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Model.RadFixedDocument Document { get; set; }",
+      "New": "Telerik.Documents.Fixed.Model.RadFixedDocument Document { get; set; }",
+      "Message": "Signature of 'Document' on 'FixedDocumentSource' changed from 'Telerik.Windows.Documents.Fixed.Model.RadFixedDocument Document { get; set; }' to 'Telerik.Documents.Fixed.Model.RadFixedDocument Document { get; set; }'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "FixedDocumentSource",
+      "Member": ".ctor",
+      "MemberKind": "constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document)",
+      "New": "void .ctor(Telerik.Documents.Fixed.Model.RadFixedDocument document)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.FixedDocumentSource..ctor' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: void .ctor(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document). New: void .ctor(Telerik.Documents.Fixed.Model.RadFixedDocument document). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "FixedDocumentSource",
+      "Member": "op_Implicit",
+      "MemberKind": "operator",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Maui.Controls.PdfViewer.FixedDocumentSource op_Implicit(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document)",
+      "New": "Telerik.Maui.Controls.PdfViewer.FixedDocumentSource op_Implicit(Telerik.Documents.Fixed.Model.RadFixedDocument document)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.FixedDocumentSource.op_Implicit' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: Telerik.Maui.Controls.PdfViewer.FixedDocumentSource op_Implicit(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document). New: Telerik.Maui.Controls.PdfViewer.FixedDocumentSource op_Implicit(Telerik.Documents.Fixed.Model.RadFixedDocument document). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PageElementsLoadedEventArgs",
+      "Member": "Page",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Model.RadFixedPage Page { get; private set; }",
+      "New": "Telerik.Documents.Fixed.Model.RadFixedPage Page { get; private set; }",
+      "Message": "Signature of 'Page' on 'PageElementsLoadedEventArgs' changed from 'Telerik.Windows.Documents.Fixed.Model.RadFixedPage Page { get; private set; }' to 'Telerik.Documents.Fixed.Model.RadFixedPage Page { get; private set; }'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PdfViewerSearchContext",
+      "Member": ".ctor",
+      "MemberKind": "constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document, string text, Telerik.Windows.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken)",
+      "New": "void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Documents.Fixed.Model.RadFixedDocument document, string text, Telerik.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.PdfViewerSearchContext..ctor' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document, string text, Telerik.Windows.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken). New: void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Documents.Fixed.Model.RadFixedDocument document, string text, Telerik.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PdfViewerSearchContext",
+      "Member": ".ctor",
+      "MemberKind": "constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document, string[] phrases, Telerik.Windows.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken)",
+      "New": "void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Documents.Fixed.Model.RadFixedDocument document, string[] phrases, Telerik.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.PdfViewerSearchContext..ctor' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Windows.Documents.Fixed.Model.RadFixedDocument document, string[] phrases, Telerik.Windows.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken). New: void .ctor(Telerik.Maui.Controls.RadPdfViewer pdfViewer, Telerik.Documents.Fixed.Model.RadFixedDocument document, string[] phrases, Telerik.Documents.Fixed.Search.TextSearchOptions textSearchOptions, System.IProgress<Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult> searchProgress, System.Threading.CancellationToken cancellationToken). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PdfViewerSearchSettings",
+      "Member": "SearchOptions",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Search.TextSearchOptions SearchOptions { get; set; }",
+      "New": "Telerik.Documents.Fixed.Search.TextSearchOptions SearchOptions { get; set; }",
+      "Message": "Signature of 'SearchOptions' on 'PdfViewerSearchSettings' changed from 'Telerik.Windows.Documents.Fixed.Search.TextSearchOptions SearchOptions { get; set; }' to 'Telerik.Documents.Fixed.Search.TextSearchOptions SearchOptions { get; set; }'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PdfViewerSearchSettings",
+      "Member": "SearchAsync",
+      "MemberKind": "method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void SearchAsync(string text, Telerik.Windows.Documents.Fixed.Search.TextSearchOptions searchOptions = null)",
+      "New": "void SearchAsync(string text, Telerik.Documents.Fixed.Search.TextSearchOptions searchOptions = null)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.PdfViewerSearchSettings.SearchAsync' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: void SearchAsync(string text, Telerik.Windows.Documents.Fixed.Search.TextSearchOptions searchOptions = null). New: void SearchAsync(string text, Telerik.Documents.Fixed.Search.TextSearchOptions searchOptions = null). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "PdfViewerTextSearchResult",
+      "Member": ".ctor",
+      "MemberKind": "constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(System.Collections.Generic.IReadOnlyCollection<Telerik.Windows.Documents.Fixed.Search.SearchResult> searchResults, Telerik.Windows.Documents.Fixed.Search.SearchResult mainSearchResult = null)",
+      "New": "void .ctor(System.Collections.Generic.IReadOnlyCollection<Telerik.Documents.Fixed.Search.SearchResult> searchResults, Telerik.Documents.Fixed.Search.SearchResult mainSearchResult = null)",
+      "Message": "The 'Telerik.Maui.Controls.PdfViewer.PdfViewerTextSearchResult..ctor' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: void .ctor(System.Collections.Generic.IReadOnlyCollection<Telerik.Windows.Documents.Fixed.Search.SearchResult> searchResults, Telerik.Windows.Documents.Fixed.Search.SearchResult mainSearchResult = null). New: void .ctor(System.Collections.Generic.IReadOnlyCollection<Telerik.Documents.Fixed.Search.SearchResult> searchResults, Telerik.Documents.Fixed.Search.SearchResult mainSearchResult = null). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "RadPdfViewer",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Model.RadFixedDocument Document { get; }",
+      "New": "Telerik.Documents.Fixed.Model.RadFixedDocument Document { get; }",
+      "Message": "Signature of 'Document' on 'RadPdfViewer' changed from 'Telerik.Windows.Documents.Fixed.Model.RadFixedDocument Document { get; }' to 'Telerik.Documents.Fixed.Model.RadFixedDocument Document { get; }'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "RadPdfViewer",
+      "Member": "SourcePasswordNeeded",
+      "MemberKind": "",
+      "ChangeKind": "SignatureChanged",
+      "Old": "System.EventHandler<Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> SourcePasswordNeeded",
+      "New": "System.EventHandler<Telerik.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> SourcePasswordNeeded",
+      "Message": "Signature of 'SourcePasswordNeeded' on 'RadPdfViewer' changed from 'System.EventHandler<Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> SourcePasswordNeeded' to 'System.EventHandler<Telerik.Documents.Fixed.FormatProviders.Pdf.Import.PasswordNeededEventArgs> SourcePasswordNeeded'. Update usages to match the new signature."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "RadPdfViewer",
+      "Member": "ScrollIntoView",
+      "MemberKind": "method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void ScrollIntoView(Telerik.Windows.Documents.Fixed.Text.TextRange range)",
+      "New": "void ScrollIntoView(Telerik.Documents.Fixed.Text.TextRange range)",
+      "Message": "The 'Telerik.Maui.Controls.RadPdfViewer.ScrollIntoView' overload remains in MAUI 15.0.0, but its referenced Document Processing types change from Telerik.Windows.Documents.* to Telerik.Documents.*. Old: void ScrollIntoView(Telerik.Windows.Documents.Fixed.Text.TextRange range). New: void ScrollIntoView(Telerik.Documents.Fixed.Text.TextRange range). Update references and recompile."
+    },
+    {
+      "Assembly": "Telerik.Maui.Controls.dll",
+      "Type": "RadSpinnerResourceDictionary",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Maui.Controls.RadSpinnerResourceDictionary",
+      "New": "",
+      "Message": "Type 'Telerik.Maui.Controls.RadSpinnerResourceDictionary' was removed in MAUI 15.0.0. Source commit 1b47e1e0572c7030ca2ccde27b3890f547157182 removes its embedded resource dictionary and moves Spinner styling into generated Telerik and Platform theme resources. This is not an inherited type or a replacement public resource-dictionary type."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "fromVersion": "2019.1.219",
+  "toVersion": "2019.2.508",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ObservableStyleCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ObservableStyleCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead"
+    },
+    {
+      "Assembly": "Telerik.WinForms.RichTextEditor.RichTextBoxUI.Dialogs.Styles",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection."
+    },
+    {
+      "Assembly": "Telerik.WinForms.RichTextEditor.RichTextBoxUI.Dialogs.Styles",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<IntersectBuiltInStylesAndStyleRepositoryStyles>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    },
+    {
+      "Assembly": "Telerik.WinForms.RichTextEditor.RichTextBoxUI.Dialogs.Styles",
+      "Type": "<>c__DisplayClass2",
+      "Member": "builtInStyle",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    },
+    {
+      "Assembly": "Telerik.WinForms.RichTextEditor.RichTextBoxUI.Dialogs.Styles",
+      "Type": "<>c__DisplayClassa",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    },
+    {
+      "Assembly": "Telerik.WinForms.RichTextEditor.RichTextBoxUI.Dialogs.Styles",
+      "Type": "<>c__DisplayClassa",
+      "Member": "<RemoveRange>b__8",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    },
+    {
+      "Assembly": "Telerik.WinForms.RichTextEditor.RichTextBoxUI.Dialogs.Styles",
+      "Type": "<>c__DisplayClassa",
+      "Member": "style",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ObservableStyleCollection",
+      "Member": "Release",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use StyleDataCollection type instead."
+    }
+  ]
+}

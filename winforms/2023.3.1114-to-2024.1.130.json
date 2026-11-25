@@ -1,0 +1,66 @@
+{
+  "fromVersion": "2023.3.1114",
+  "toVersion": "2024.1.130",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "CompressionType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchive instead of ZipPackage."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ZipCompression",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchive instead of ZipPackage."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ZipInputStream",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use CompressedStream instead of ZipInputStream."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ZipOutputStream",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use CompressedStream instead of ZipOutputStream."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ZipPackage",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchive instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ZipPackageEntry",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ZipArchiveEntry instead."
+    }
+  ]
+}

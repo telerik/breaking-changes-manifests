@@ -1,0 +1,46 @@
+{
+  "fromVersion": "2026.3.1007",
+  "toVersion": "2026.4.1111",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ExpressionContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ExpressionContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "ExpandDownLeft",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ExpandDownLeft' has been removed from 'KeyboardSelectionHandler'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "ExpandTopRight",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ExpandTopRight' has been removed from 'KeyboardSelectionHandler'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "UpdateSelection",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'UpdateSelection' has been removed from 'KeyboardSelectionHandler'."
+    }
+  ]
+}

@@ -1,0 +1,1676 @@
+{
+  "fromVersion": "2019.2.618",
+  "toVersion": "2019.3.917",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AxisHorizontalLocation",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.AxisHorizontalLocation moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AxisPlotMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.AxisPlotMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AxisType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.AxisType moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AxisVerticalLocation",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.AxisVerticalLocation moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "Disposed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "DisposeManagedResources",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "DisposeUnmanagedResources",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "Disposing",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "Events",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "IsDisposed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DisposableObject",
+      "Member": "IsDisposing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.DisposableObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EventHandlerList",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.EventHandlerList moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EventHandlerList",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.EventHandlerList moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EventHandlerList",
+      "Member": "AddHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.EventHandlerList moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EventHandlerList",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.EventHandlerList moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EventHandlerList",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.EventHandlerList moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EventHandlerList",
+      "Member": "RemoveHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.EventHandlerList moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "MessageDispatchMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.MessageDispatchMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "MessageDispatchPhase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.MessageDispatchPhase moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "NodeState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.NodeState moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "NumericalAxisRangeExtendDirection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.NumericalAxisRangeExtendDirection moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "PropertyBagObject",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.PropertyBagObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "PropertyBagObject",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.PropertyBagObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "PropertyBagObject",
+      "Member": "DisposeManagedResources",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.PropertyBagObject moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "AreClose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "AreClose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "DegToRadFactor",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "Epsilon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "GetArcPoint",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "GetPointDistance",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "IsOne",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "IsOne",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "IsZero",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "IsZero",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadMath",
+      "Member": "RadToDegFactor",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadMath moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": "Cancel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": "Key",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": "NewValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": "OldValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "RadPropertyEventArgs",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.RadPropertyEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "TreeTraversalMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Charting.TreeTraversalMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ActionResult",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ActionResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ActionResult",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ActionResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ActionResult",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ActionResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ActionResult",
+      "Member": "ShouldInvalidate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ActionResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AnnotationDrawMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.AnnotationDrawMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AreaSeriesStrokeMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.AreaSeriesStrokeMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "BarLabelModes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.BarLabelModes moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartAreaType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartAreaType moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartGradientStyle",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartGradientStyle moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartPanZoomMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartPanZoomMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartSelectionMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartSelectionMode moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventArgs",
+      "Member": "Exception",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventArgs moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventHandler moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventHandler moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventHandler",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventHandler moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventHandler",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventHandler moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ChartViewDataErrorEventHandler",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ChartViewDataErrorEventHandler moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.Controller moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.Controller moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": "Empty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.Controller moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": "ExecuteCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.Controller moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": "OnPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.Controller moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": "ProcessNext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.Controller moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "Controller",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ControllerCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ControllerCollection moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ControllerCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ControllerCollection moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "DrillElementPosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.DrillElementPosition moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EmptyResult",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.EmptyResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EmptyResult",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.EmptyResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "EmptyResult",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.EmptyResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "GridLineVisibility",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.GridLineVisibility moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "IView",
+      "Member": "Render",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Interface Telerik.WinControls.UI.IView moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LegendPosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.LegendPosition moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LineSide",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.LineSide moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "PieLabelModes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.PieLabelModes moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ScaleBreakStyle",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ScaleBreakStyle moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "SweepDirection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.SweepDirection moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "TitlePosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.TitlePosition moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ViewResult",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ViewResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ViewResult",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ViewResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ViewResult",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ViewResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ViewResult",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ViewResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ViewResult",
+      "Member": "IsDirtyHost",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ViewResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "ViewResult",
+      "Member": "View",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.WinControls.UI.ViewResult moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "StringToDoubleConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Windows.Controls.Converters.StringToDoubleConverter moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "StringToDoubleConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Windows.Controls.Converters.StringToDoubleConverter moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "StringToDoubleConverter",
+      "Member": "CanConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Windows.Controls.Converters.StringToDoubleConverter moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "StringToDoubleConverter",
+      "Member": "CanConvertTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Windows.Controls.Converters.StringToDoubleConverter moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "StringToDoubleConverter",
+      "Member": "ConvertFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Windows.Controls.Converters.StringToDoubleConverter moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "StringToDoubleConverter",
+      "Member": "ConvertTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type Telerik.Windows.Controls.Converters.StringToDoubleConverter moved from Telerik.WinControls.ChartView.dll to Telerik.WinControls.dll"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass6",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass6",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass6",
+      "Member": "dirWrapper",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass6",
+      "Member": "e",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass8",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass8",
+      "Member": "<MainNavigationTreeView_NodesNeeded>b__5",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass8",
+      "Member": "CS$<>8__locals7",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClass8",
+      "Member": "networkLoaded",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassb",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassb",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassb",
+      "Member": "currParentDir",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassd",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassd",
+      "Member": "<SyncTreeViewWithCurrentDir>b__a",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassd",
+      "Member": "CS$<>8__localsc",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.FileDialogs",
+      "Type": "<>c__DisplayClassd",
+      "Member": "networkLoaded",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ControlThemeClassName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "CurrentDirectoryPath",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "CustomPlacesPaths",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "DirectoryRequesting",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ExceptionRaised",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ExpandToCurrentDirectory",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "FileBrowserListView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "Filter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "FilterDescriptors",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "FilterIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "GetLayoutTypeToIconConverter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "IsDragDropEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "IsFolderBrowser",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "LayoutType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "MainNavigationTreeView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "MainNavigationTreeViewProportionalWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "MinFileBrowserListViewWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "MinNavigationTreeViewWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "MultiSelect",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "NotifyViewModelListeners",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnCurrentDirectoryPathChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnFileDirectoryChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnFilterChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnFilterIndexChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnIsDragDropEnabledPropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnLayoutChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnLoad",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnMouseMove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnMouseUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnMultiSelectChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnShowHiddenFilesChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnSizeChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnThemeChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "OnViewModelChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SearchTextBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SelectedFileName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SelectedFileNames",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SelectedSafeFileNames",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SetupControlsForTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SetupControlsForTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SetupViewModelListeners",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SetViewModel",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ShowHiddenFiles",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ShowNetworkLocations",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "SizeMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ThemeName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ViewModel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "ViewModelChangedListeners",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ExplorerControl",
+      "Member": "WireEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "ExplorerControl - changed namespace from Telerik.WinControls.FileDialogs to Telerik.WinControls.UI"
+    }
+  ]
+}

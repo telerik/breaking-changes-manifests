@@ -1,0 +1,66 @@
+{
+  "fromVersion": "2019.1.220",
+  "toVersion": "2019.2.510",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PlotInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "PlotInfo class is renamed to CategoricalDataPoint."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PlotInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "PlotInfo class is renamed to CategoricalDataPoint."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PlotInfo",
+      "Member": "Category",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "PlotInfo class is renamed to CategoricalDataPoint."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PlotInfo",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "PlotInfo class is renamed to CategoricalDataPoint."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SeriesViewModel",
+      "Member": "CombineMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "CombineMode is now property of the CategoricalSeriesViewModel which is subclass of SeriesViewModel."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SeriesViewModel",
+      "Member": "Items",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Items is now property of the CategoricalSeriesViewModel which is subclass of SeriesViewModel."
+    }
+  ]
+}

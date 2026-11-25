@@ -1,0 +1,196 @@
+{
+  "fromVersion": "2021.1.325",
+  "toVersion": "2021.2.511",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "Arrange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UILayerUpdateContext)",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "BoundingRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "ContainingLayer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "CurrentUpdateContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "FloatingBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "GetUIElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UILayerUpdateContext)",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "IsInvalidated",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "IsRemoved",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingImageUIProvider",
+      "Member": "ReleaseElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.FloatingDrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "Arrange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UILayerUpdateContext)",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "BoundingRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "CurrentUpdateContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "GetUIElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UILayerUpdateContext)",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "HyperlinkInline",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "ImageUI",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "IsInvalidated",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "IsRemoved",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "ReleaseElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageUIProvider",
+      "Member": "UIElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base type Telerik.Windows.Documents.UI.UIProviders.DrawingUIProvider."
+    }
+  ]
+}

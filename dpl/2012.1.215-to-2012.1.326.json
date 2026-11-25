@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2012.1.215",
+  "toVersion": "2012.1.326",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PdfFormatProvider",
+      "Member": "FiltersManager",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed after refactoring. Please contact us if you encounter any difficulties with this change."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "Content",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed from a public property of an internal class to a read-only public property of a public class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "RadFixedPage",
+      "Member": "PageNo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed from a public property of an internal class to a read-only public property of a public class."
+    }
+  ]
+}

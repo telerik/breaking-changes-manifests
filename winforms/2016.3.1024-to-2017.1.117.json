@@ -1,0 +1,86 @@
+{
+  "fromVersion": "2016.3.1024",
+  "toVersion": "2017.1.117",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewPdfExport",
+      "Member": "RunExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use RunExport(string fileName, IPdfExportRenderer pdfExportRenderer) instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewPdfExport",
+      "Member": "RunExportAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use RunExportAsync(string fileName, IPdfExportRenderer exportRenderer) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewSpreadExport",
+      "Member": "RunExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String)",
+      "New": "",
+      "Message": "Use RunExport(string fileName, ISpreadExportRenderer exportRenderer) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewSpreadExport",
+      "Member": "RunExport",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String)",
+      "New": "",
+      "Message": "Use RunExport(string fileName, ISpreadExportRenderer exportRenderer, string sheetName) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewSpreadExport",
+      "Member": "RunExportAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use RunExportAsync(string fileName, ISpreadExportRenderer exportRenderer) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewSpreadExport",
+      "Member": "RunExportAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Use RunExportAsync(string fileName, ISpreadExportRenderer exportRenderer, string sheetName) instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "SpreadExport",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use GridViewSpreadExport instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "SpreadExport",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadGridView)",
+      "New": "",
+      "Message": "Use GridViewSpreadExport instead."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "fromVersion": "2023.1.104",
+  "toVersion": "2023.1.307",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "CellIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingResizableShapeBase and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "Fill",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingChartShape and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "Height",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingResizableShapeBase and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "IsHorizontallyFlipped",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingTransformableShape and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "IsVerticallyFlipped",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingTransformableShape and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "OffsetX",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingResizableShapeBase and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "OffsetY",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingResizableShapeBase and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "Outline",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingChartShape and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "RotationAngle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This member was only supported for FloatingChartShape and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "SetRotationAngle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Boolean)",
+      "New": "",
+      "Message": "This member was only supported for FloatingTransformableShape and has been moved there."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FloatingShapeBase",
+      "Member": "Width",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Boolean)",
+      "New": "",
+      "Message": "This member was only supported for FloatingResizableShapeBase and has been moved there."
+    }
+  ]
+}

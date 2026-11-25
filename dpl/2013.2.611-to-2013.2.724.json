@@ -1,0 +1,926 @@
+{
+  "fromVersion": "2013.2.611",
+  "toVersion": "2013.2.724",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BinaryOperatorExpression<T>",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules property is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnaryOperatorExpression",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules property is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AccrIntM",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules property is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AmorDegrc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules property is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AmorLinc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules property is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP 1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(ArgumentConvertionRules, ArrayArgumentInterpretation)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "ArrayArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "BoolDirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "BoolFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "BoolIndirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "DefaultValueNumberFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "EmptyDirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "EmptyIndirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NaryIgnoreIndirectNumberFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NaryNumberFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NonBoolNaryFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NonBoolNumberFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NonTextNumberDirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NonTextNumberIndirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NumberDirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NumberFunctionConvertion",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "NumberIndirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "TextNumberDirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ArgumentConvertionRules",
+      "Member": "TextNumberIndirectArgument",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Average",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AverageA",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BooleansInFunction",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP 1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CoupDayBs",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CoupDays",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CoupDaysNc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CoupNcd",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CoupNum",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CoupPcd",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CumIPmt",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CumPrinc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Disc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DollarDe",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DollarFr",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Duration",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Effect",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionBase",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP 1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Gcd",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IfFunction",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IntRate",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IsEven",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IsOdd",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Lcm",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Max",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MaxA",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MDuration",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Median",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Min",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MinA",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Mode",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MRound",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Multinomial",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "N",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Nominal",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Not",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NumbersInFunction",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "OddFPrice",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "OddFYield",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "OddLPrice",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "OddLYield",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Price",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PriceDisc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Product",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Quotient",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Received",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SqrtPi",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Stdev",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "StdevA",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "StdevP",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "StdevPA",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "StringsInFunction",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Sum",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SumSq",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TBillEq",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TBillPrice",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TBillYield",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Yield",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "YieldDisc",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "YieldMat",
+      "Member": "ArgumentConvertionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ArgumentConvertionRules class is renamed to ArgumentConversionRules."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellStyle",
+      "Member": "BuiltinId",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the BuiltinId property is renamed to BuiltInId."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellStyle",
+      "Member": "IsRemoveable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the IsRemoveable property is renamed to IsRemovable."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RowColumnPropertyChangedeventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RowColumnPropertyChangedeventArgs class is renamed to RowColumnPropertyChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RowColumnPropertyChangedeventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IPropertyDefinition, Int32, Int32)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RowColumnPropertyChangedeventArgs class is renamed to RowColumnPropertyChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RowColumnPropertyChangedeventArgs",
+      "Member": "FromIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RowColumnPropertyChangedeventArgs class is renamed to RowColumnPropertyChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RowColumnPropertyChangedeventArgs",
+      "Member": "Property",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RowColumnPropertyChangedeventArgs class is renamed to RowColumnPropertyChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RowColumnPropertyChangedeventArgs",
+      "Member": "ToInddex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the RowColumnPropertyChangedeventArgs class is renamed to RowColumnPropertyChangedEventArgs."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NameConverter",
+      "Member": "ConvertCellIndicesToName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32, Int32)",
+      "New": "",
+      "Message": "With Q2 2013 SP1 the ConvertCellIndicesToName method is renamed to ConvertCellIndexesToName."
+    }
+  ]
+}

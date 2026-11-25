@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2014.1.224",
+  "toVersion": "2014.1.331",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellRangeInsertedOrRemovedAwareCollectionBase",
+      "Member": "CanInsertOrRemove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellRange, ShiftType)",
+      "New": "",
+      "Message": "This method is changed to protected virtual. You can override virtual CanInsertOrRemove method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellRangeInsertedOrRemovedAwareCollectionBase",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is deleted. Contact Telerik support if this is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DefinedName",
+      "Member": "PrintAreaDefinedName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This field is now internal."
+    }
+  ]
+}

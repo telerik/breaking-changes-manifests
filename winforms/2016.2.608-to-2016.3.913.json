@@ -1,0 +1,56 @@
+{
+  "fromVersion": "2016.2.608",
+  "toVersion": "2016.3.913",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ResFinder",
+      "Member": "LogoBlack16",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "These icons were removed. Feel free to use some of the other icons e.g. Telerik.WinControls.ResFinder.ProgressIcon"
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ResFinder",
+      "Member": "LogoWhite16",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "These icons were removed. Feel free to use some of the other icons e.g. Telerik.WinControls.ResFinder.ProgressIcon"
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "ResFinder",
+      "Member": "WinFormsIcon64",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "These icons were removed. Feel free to use some of the other icons e.g. Telerik.WinControls.ResFinder.ProgressIcon"
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "DocumentDefaultSettings",
+      "Member": "SECTIONCOLUMN_DEFAULT_SPACING",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SECTIONCOLUMN_DEFAULT_SPACING' has been removed from 'DocumentDefaultSettings'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "DocumentDefaultSettings",
+      "Member": "SECTIONCOLUMN_MIN_WIDTH",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SECTIONCOLUMN_MIN_WIDTH' has been removed from 'DocumentDefaultSettings'."
+    }
+  ]
+}

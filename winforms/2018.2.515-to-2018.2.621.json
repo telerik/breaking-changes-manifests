@@ -1,0 +1,66 @@
+{
+  "fromVersion": "2018.2.515",
+  "toVersion": "2018.2.621",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LassoZoomController",
+      "Member": "CreateLassoRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method moved to base class BaseLassoController"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LassoZoomController",
+      "Member": "MouseDownLocation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property moved to base class BaseLassoController"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LassoZoomController",
+      "Member": "MouseMoveLocation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property moved to base class BaseLassoController"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LassoZoomController",
+      "Member": "ZoomAndPan",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method moved to base class BaseLassoController"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LassoZoomController",
+      "Member": "ZoomAndPan",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method moved to base class BaseLassoController"
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "LassoZoomController",
+      "Member": "ZoomOutUnderMouse",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property moved to base class BaseLassoController"
+    }
+  ]
+}

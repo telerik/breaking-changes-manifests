@@ -1,0 +1,506 @@
+{
+  "fromVersion": "2026.1.402",
+  "toVersion": "2026.2.519",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BinaryFormatProviderBase&#96;1",
+      "Member": "Import",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Import' member removed from 'BinaryFormatProviderBase&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BinaryFormatProviderBase&#96;1",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'BinaryFormatProviderBase&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "FormatProviderBase&#96;1",
+      "Member": "Import",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Import' member removed from 'FormatProviderBase&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "FormatProviderBase&#96;1",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'FormatProviderBase&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "IBinaryFormatProvider&#96;1",
+      "Member": "Import",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Import' member removed from 'IBinaryFormatProvider&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "IBinaryFormatProvider&#96;1",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'IBinaryFormatProvider&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "IFormatProvider&#96;1",
+      "Member": "Import",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Import' member removed from 'IFormatProvider&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "IFormatProvider&#96;1",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'IFormatProvider&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "ITextBasedFormatProvider&#96;1",
+      "Member": "Import",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Import' member removed from 'ITextBasedFormatProvider&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "ITextBasedFormatProvider&#96;1",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'ITextBasedFormatProvider&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "TextBasedFormatProviderBase&#96;1",
+      "Member": "Import",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Import' member removed from 'TextBasedFormatProviderBase&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "TextBasedFormatProviderBase&#96;1",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'TextBasedFormatProviderBase&#96;1'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextFormatProvider",
+      "Member": "Export",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The 'Export' member removed from 'TextFormatProvider'. Use the updated format provider API with Stream-based overloads."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Block",
+      "Member": "Measure",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method 'Measure' removed from 'Block'. Use the updated layout/measurement API."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "IBlockElement",
+      "Member": "Measure",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method 'Measure' removed from 'IBlockElement'. Use the updated layout/measurement API."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Table",
+      "Member": "Measure",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "System.Windows.Size Measure(System.Windows.Size availableSize)",
+      "New": "System.Windows.Size Measure(System.Threading.CancellationToken cancellationToken)",
+      "Message": "Signature of 'Measure' on 'Table' changed from 'System.Windows.Size Measure(System.Windows.Size availableSize)' to 'System.Windows.Size Measure(System.Threading.CancellationToken cancellationToken)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "HtmlImportSettings",
+      "Member": "LoadFromUri",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method 'LoadFromUri' removed from 'HtmlImportSettings'. Load content via HttpClient and pass to the import method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AdditionExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'AdditionExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "AmpersandExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'AmpersandExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRangeExpression",
+      "Member": "System.Windows.IWeakEventListener",
+      "MemberKind": "Interface",
+      "ChangeKind": "InterfaceRemoved",
+      "Old": "System.Windows.IWeakEventListener",
+      "New": "",
+      "Message": "Interface 'System.Windows.IWeakEventListener' removed from 'CellReferenceRangeExpression'. Update code that casts to this interface."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRangeExpression",
+      "Member": "Equals",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'Equals' removed from 'CellReferenceRangeExpression'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRangeExpression",
+      "Member": "GetHashCode",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'GetHashCode' removed from 'CellReferenceRangeExpression'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRangeExpression",
+      "Member": "Finalize",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Finalizer removed from 'CellReferenceRangeExpression'. No action needed unless calling GC.SuppressFinalize explicitly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "CellReferenceRangeExpression",
+      "Member": "ReceiveWeakEvent",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Method 'ReceiveWeakEvent' removed from 'CellReferenceRangeExpression'. Weak event pattern refactored; update event subscriptions."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "DivisionExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'DivisionExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "EqualExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'EqualExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FunctionEvaluationContext&#96;1",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(T[] arguments, Telerik.Windows.Documents.Spreadsheet.Model.Worksheet worksheet, int rowIndex, int columnIndex)",
+      "New": "void .ctor(T[] arguments, Telerik.Windows.Documents.Spreadsheet.Model.Worksheet worksheet, int rowIndex, int columnIndex, Telerik.Windows.Documents.Spreadsheet.Expressions.FunctionExpression functionExpression = null)",
+      "Message": "Constructor of 'FunctionEvaluationContext&#96;1' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(T[] arguments, Telerik.Windows.Documents.Spreadsheet.Model.Worksheet worksheet, int rowIndex, int columnIndex, Telerik.Windows.Documents.Spreadsheet.Expressions.FunctionExpression functionExpression = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GreaterThanExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'GreaterThanExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GreaterThanOrEqualToExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'GreaterThanOrEqualToExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IntersectionExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'IntersectionExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LessThanExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'LessThanExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LessThanOrEqualToExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'LessThanOrEqualToExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "MultiplicationExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'MultiplicationExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "NotEqualExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'NotEqualExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PercentExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'PercentExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "PowerExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'PowerExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "RangeExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'RangeExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetNameExpression",
+      "Member": "Equals",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'Equals' removed from 'SpreadsheetNameExpression'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetNameExpression",
+      "Member": "GetHashCode",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'GetHashCode' removed from 'SpreadsheetNameExpression'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SubtractionExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'SubtractionExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnaryMinusExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'UnaryMinusExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnaryPlusExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'UnaryPlusExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression operand, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnionExpression",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "SignatureChanged",
+      "Old": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right)",
+      "New": "void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)",
+      "Message": "Constructor of 'UnionExpression' has new optional parameters. Existing positional-argument calls remain valid. New signature: void .ctor(Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression left, Telerik.Windows.Documents.Spreadsheet.Expressions.RadExpression right, Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook = null)"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IBinaryWorkbookFormatProvider",
+      "Member": "Import",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Model.Workbook Import(byte[] input)",
+      "New": "Telerik.Windows.Documents.Spreadsheet.Model.Workbook Import(byte[] input, System.Nullable<System.TimeSpan> timeout)",
+      "Message": "Signature of 'Import' on 'IBinaryWorkbookFormatProvider' changed from 'Telerik.Windows.Documents.Spreadsheet.Model.Workbook Import(byte[] input)' to 'Telerik.Windows.Documents.Spreadsheet.Model.Workbook Import(byte[] input, System.Nullable<System.TimeSpan> timeout)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "IBinaryWorkbookFormatProvider",
+      "Member": "Export",
+      "MemberKind": "Method",
+      "ChangeKind": "SignatureChanged",
+      "Old": "byte[] Export(Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook)",
+      "New": "byte[] Export(Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook, System.Nullable<System.TimeSpan> timeout)",
+      "Message": "Signature of 'Export' on 'IBinaryWorkbookFormatProvider' changed from 'byte[] Export(Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook)' to 'byte[] Export(Telerik.Windows.Documents.Spreadsheet.Model.Workbook workbook, System.Nullable<System.TimeSpan> timeout)'. Update calls accordingly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FiveIconSetValueContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'FiveIconSetValueContext' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FourIconSetValueContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'FourIconSetValueContext' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThreeColorScaleValueContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ThreeColorScaleValueContext' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ThreeIconSetValueContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ThreeIconSetValueContext' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "TwoColorScaleValueContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'TwoColorScaleValueContext' removed. Use the parameterless constructor or a static factory method instead."
+    }
+  ]
+}

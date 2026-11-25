@@ -1,0 +1,176 @@
+{
+  "fromVersion": "2013.3.1016",
+  "toVersion": "2013.3.1204",
+  "changes": [
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryablePropertyAggregateDescription",
+      "Member": "AggregateFunction",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to QueryablePropertyAggregateDescriptionBase class"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryablePropertyAggregateDescription",
+      "Member": "GetUniqueName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to QueryablePropertyAggregateDescriptionBase class"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryablePropertyAggregateDescription",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to QueryablePropertyAggregateDescriptionBase class"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryablePropertyGroupDescription",
+      "Member": "GetUniqueName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to QueryablePropertyAggregateDescriptionBase class"
+    },
+    {
+      "Assembly": "Telerik.Pivot.DataProviders.Queryable.dll",
+      "Type": "QueryablePropertyGroupDescription",
+      "Member": "PropertyName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to QueryablePropertyAggregateDescriptionBase class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "EditTriggers",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'EditTriggers' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "EditTriggersProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'EditTriggersProperty' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "CalendarWeekNameFormatConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "CalendarWeekNameFormatConverter class is removed. Use UseShortestDayNames property of RadCalendar instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "CalendarWeekNameFormatConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "CalendarWeekNameFormatConverter class is removed. Use UseShortestDayNames property of RadCalendar instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "CalendarWeekNameFormatConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "CalendarWeekNameFormatConverter class is removed. Use UseShortestDayNames property of RadCalendar instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "CalendarWeekNameFormatConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "CalendarWeekNameFormatConverter class is removed. Use UseShortestDayNames property of RadCalendar instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconsSet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'IconsSet' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "NameBoxViewModel separated from the UI. Property/method moved to NameBoxViewModel class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "SelectedItem",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "NameBoxViewModel separated from the UI. Property/method moved to NameBoxViewModel class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "SpreadsheetNames",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "NameBoxViewModel separated from the UI. Property/method moved to NameBoxViewModel class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "NameBoxViewModel separated from the UI. Property/method moved to NameBoxViewModel class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameBox",
+      "Member": "TextProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "NameBoxViewModel separated from the UI. Property/method moved to NameBoxViewModel class."
+    }
+  ]
+}

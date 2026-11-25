@@ -1,0 +1,56 @@
+{
+  "fromVersion": "2016.1.216",
+  "toVersion": "2016.2.503",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HeaderFooterContent",
+      "Member": "CenterSectionText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CenterSectionText' removed from 'HeaderFooterContent'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HeaderFooterContent",
+      "Member": "LeftSectionText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftSectionText' removed from 'HeaderFooterContent'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HeaderFooterContent",
+      "Member": "RightSectionText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RightSectionText' removed from 'HeaderFooterContent'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HeaderFooterSettings",
+      "Member": "OddPageFooter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OddPageFooter' removed from 'HeaderFooterSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "HeaderFooterSettings",
+      "Member": "OddPageHeader",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OddPageHeader' removed from 'HeaderFooterSettings'. Check the updated API for a replacement."
+    }
+  ]
+}

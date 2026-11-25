@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2018.2.515",
+  "toVersion": "2018.2.620",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Block",
+      "Member": "InsertTab",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove the usage of this method as it throws exception."
+    }
+  ]
+}

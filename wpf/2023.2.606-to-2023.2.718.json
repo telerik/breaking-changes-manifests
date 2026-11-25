@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2023.2.606",
+  "toVersion": "2023.2.718",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Windows11ResourceKey",
+      "Member": "GanttViewDragResizeVisualCueOffsetMargin",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field was not used."
+    }
+  ]
+}

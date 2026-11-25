@@ -1,0 +1,3296 @@
+{
+  "fromVersion": "2011.3.1220",
+  "toVersion": "2012.1.215",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "NumericalAxis",
+      "Member": "MajorStep",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MajorStep' removed from 'NumericalAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "NumericalAxis",
+      "Member": "MajorStepProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MajorStepProperty' removed from 'NumericalAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "NumericalAxis",
+      "Member": "MinorTickTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinorTickTemplate' removed from 'NumericalAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "NumericalAxis",
+      "Member": "MinorTickTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MinorTickTemplateProperty' removed from 'NumericalAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RadChartBase",
+      "Member": "SelectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SelectionChanged' removed from 'RadChartBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Charting.dll",
+      "Type": "RadChart",
+      "Member": "StyleBuilderProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StyleBuilderProperty' removed from 'RadChart'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataFilter",
+      "Member": "ItemProperties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ItemProperties' removed from 'RadDataFilter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataFilter",
+      "Member": "ItemPropertiesProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ItemPropertiesProperty' removed from 'RadDataFilter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "FilterOperatorsLoadingEventArgs",
+      "Member": "ItemPropertyInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ItemPropertyInfo' removed from 'FilterOperatorsLoadingEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "DescriptionPresenter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DescriptionPresenter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "DescriptionPresenter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DescriptionPresenter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "FlatModeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FlatModeConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "FlatModeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'FlatModeConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "FlatModeConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'Convert' removed from 'FlatModeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "FlatModeConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'ConvertBack' removed from 'FlatModeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "NestedModeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'NestedModeConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "NestedModeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'NestedModeConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "NestedModeConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'Convert' removed from 'NestedModeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "NestedModeConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'ConvertBack' removed from 'NestedModeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "ActualMinZoomRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ActualMinZoomRange' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "ActualMinZoomRangeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ActualMinZoomRangeProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "ActualVisiblePeriodRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ActualVisiblePeriodRange' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "ActualVisiblePeriodRangeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ActualVisiblePeriodRangeProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "CurrentGroupInterval",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentGroupInterval' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "CurrentGroupIntervalProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CurrentGroupIntervalProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "CurrentItemInterval",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentItemInterval' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "CurrentItemIntervalProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CurrentItemIntervalProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "EndInit",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'EndInit' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "GroupIntervalChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GroupIntervalChanged' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "GroupIntervalChangedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'GroupIntervalChangedEvent' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "IntervalGroups",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IntervalGroups' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "IntervalGroupsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IntervalGroupsProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "IntervalItems",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IntervalItems' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "IntervalItemsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IntervalItemsProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "Intervals",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Intervals' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "IntervalsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IntervalsProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "ItemIntervalChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ItemIntervalChanged' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "ItemIntervalChangedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ItemIntervalChangedEvent' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "LargeChange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LargeChange' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "LargeChangeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LargeChangeProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "MinZoomRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinZoomRange' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "MinZoomRangeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MinZoomRangeProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "PeriodEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PeriodEnd' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "PeriodEndProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PeriodEndProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "PeriodStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PeriodStart' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "PeriodStartProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PeriodStartProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "SmallChange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SmallChange' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "SmallChangeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SmallChangeProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "VisiblePeriodChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'VisiblePeriodChanged' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "VisiblePeriodChangedEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VisiblePeriodChangedEvent' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "VisiblePeriodEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VisiblePeriodEnd' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "VisiblePeriodEndProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VisiblePeriodEndProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "VisiblePeriodStart",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VisiblePeriodStart' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTimeBar",
+      "Member": "VisiblePeriodStartProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VisiblePeriodStartProperty' removed from 'RadTimeBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FeaturedMeasureCollection' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'FeaturedMeasureCollection' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FeaturedMeasureContainerBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'FeaturedMeasureContainerBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "BarPanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BarPanel' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "BarPanelProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BarPanelProperty' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "EllipsePanel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'EllipsePanel' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "EllipsePanelProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'EllipsePanelProperty' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "GetContainerForItemOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetContainerForItemOverride' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "OnChildrenSourceChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable, IEnumerable)",
+      "New": "",
+      "Message": "The method 'OnChildrenSourceChanged' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "OnChildrenSourceCollectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, NotifyCollectionChangedEventArgs)",
+      "New": "",
+      "Message": "The method 'OnChildrenSourceCollectionChanged' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "OnRangeChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnRangeChanged' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "FeaturedMeasureContainerBase",
+      "Member": "Synchronize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Synchronize' removed from 'FeaturedMeasureContainerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "ProjectedMeasurePresenter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ProjectedMeasurePresenter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "ProjectedMeasurePresenter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ProjectedMeasurePresenter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "ProjectedMeasurePresenter",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "The method 'OnInitialized' removed from 'ProjectedMeasurePresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBulletGraphBase",
+      "Member": "FeaturedMeasures",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FeaturedMeasures' removed from 'RadBulletGraphBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBulletGraphBase",
+      "Member": "FeaturedMeasuresProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FeaturedMeasuresProperty' removed from 'RadBulletGraphBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBulletGraphBase",
+      "Member": "ProjectedMeasures",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ProjectedMeasures' removed from 'RadBulletGraphBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadBulletGraphBase",
+      "Member": "ProjectedMeasuresProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ProjectedMeasuresProperty' removed from 'RadBulletGraphBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpander",
+      "Member": "DecoratorTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DecoratorTemplate' removed from 'RadExpander'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpander",
+      "Member": "DecoratorTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DecoratorTemplateProperty' removed from 'RadExpander'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpander",
+      "Member": "HeaderControlTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HeaderControlTemplate' removed from 'RadExpander'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadExpander",
+      "Member": "HeaderControlTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HeaderControlTemplateProperty' removed from 'RadExpander'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadTickBar",
+      "Member": "IsAutoArranged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsAutoArranged' removed from 'RadTickBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadTickBar",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadTickBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToolTipService",
+      "Member": "GetShowOnDisabled",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetShowOnDisabled' removed from 'RadToolTipService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToolTipService",
+      "Member": "SetShowOnDisabled",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Boolean)",
+      "New": "",
+      "Message": "The method 'SetShowOnDisabled' removed from 'RadToolTipService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadToolTipService",
+      "Member": "ShowOnDisabledProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ShowOnDisabledProperty' removed from 'RadToolTipService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadTransitionControl",
+      "Member": "IsTransitionPlayingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsTransitionPlayingProperty' removed from 'RadTransitionControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Theming",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'Theming' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Theming",
+      "Member": "GetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetTheme' removed from 'Theming'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Theming",
+      "Member": "SetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Theme)",
+      "New": "",
+      "Message": "The method 'SetTheme' removed from 'Theming'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Theming",
+      "Member": "SetThemeFromParent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, DependencyObject)",
+      "New": "",
+      "Message": "The method 'SetThemeFromParent' removed from 'Theming'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "Theming",
+      "Member": "ThemeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ThemeProperty' removed from 'Theming'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "CreateFieldFilterEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateFieldFilterEditor' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "FilteringControl",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FilteringControl' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "FilteringControlStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FilteringControlStyle' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "FilteringControlStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FilteringControlStyleProperty' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewBoundColumnBase",
+      "Member": "ItemType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ItemType' removed from 'GridViewBoundColumnBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewImageColumn",
+      "Member": "CanFilter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CanFilter' removed from 'GridViewImageColumn'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "DistinctValueViewModel",
+      "Member": "IsDirty",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsDirty' removed from 'DistinctValueViewModel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "DistinctValueViewModel",
+      "Member": "Revert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Revert' removed from 'DistinctValueViewModel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FilterDescriptorViewModel",
+      "Member": "IsDirty",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsDirty' removed from 'FilterDescriptorViewModel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FilteringViewModel",
+      "Member": "IsActive",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsActive' removed from 'FilteringViewModel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewCellBase",
+      "Member": "HasValidationErrors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'HasValidationErrors' removed from 'GridViewCellBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ColorConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ColorConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "CmykaToHex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CmykaColor)",
+      "New": "",
+      "Message": "The method 'CmykaToHex' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "CmykaToHlsa",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CmykaColor)",
+      "New": "",
+      "Message": "The method 'CmykaToHlsa' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "CmykaToHsva",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CmykaColor)",
+      "New": "",
+      "Message": "The method 'CmykaToHsva' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "CmykaToRgba",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CmykaColor)",
+      "New": "",
+      "Message": "The method 'CmykaToRgba' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HexToCmyka",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HexColor)",
+      "New": "",
+      "Message": "The method 'HexToCmyka' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HexToHlsa",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HexColor)",
+      "New": "",
+      "Message": "The method 'HexToHlsa' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HexToHsva",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HexColor)",
+      "New": "",
+      "Message": "The method 'HexToHsva' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HexToRgba",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HexColor)",
+      "New": "",
+      "Message": "The method 'HexToRgba' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HlsaToCmyka",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HlsaColor)",
+      "New": "",
+      "Message": "The method 'HlsaToCmyka' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HlsaToHex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HlsaColor)",
+      "New": "",
+      "Message": "The method 'HlsaToHex' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HlsaToHsva",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HlsaColor)",
+      "New": "",
+      "Message": "The method 'HlsaToHsva' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HlsaToRgba",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HlsaColor)",
+      "New": "",
+      "Message": "The method 'HlsaToRgba' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HsvaToCmyka",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HsvaColor)",
+      "New": "",
+      "Message": "The method 'HsvaToCmyka' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HsvaToHex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HsvaColor)",
+      "New": "",
+      "Message": "The method 'HsvaToHex' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HsvaToHlsa",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HsvaColor)",
+      "New": "",
+      "Message": "The method 'HsvaToHlsa' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "HsvaToRgba",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HsvaColor)",
+      "New": "",
+      "Message": "The method 'HsvaToRgba' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "KnownColors",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'KnownColors' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "RgbaToCmyka",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RgbaColor)",
+      "New": "",
+      "Message": "The method 'RgbaToCmyka' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "RgbaToHex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RgbaColor)",
+      "New": "",
+      "Message": "The method 'RgbaToHex' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "RgbaToHlsa",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RgbaColor)",
+      "New": "",
+      "Message": "The method 'RgbaToHlsa' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "ColorConverter",
+      "Member": "RgbaToHsva",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RgbaColor)",
+      "New": "",
+      "Message": "The method 'RgbaToHsva' removed from 'ColorConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'KnownColors' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'KnownColors' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "AliceBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AliceBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "AntiqueWhite",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AntiqueWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Aqua",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Aqua' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Aquamarine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Aquamarine' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Azure",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Azure' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Beige",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Beige' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Bisque",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Bisque' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Black",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Black' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "BlanchedAlmond",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BlanchedAlmond' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Blue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Blue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "BlueViolet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BlueViolet' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Brown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Brown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "BurlyWood",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BurlyWood' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "CadetBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CadetBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Chartreuse",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Chartreuse' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Chocolate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Chocolate' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Coral",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Coral' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "CornflowerBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CornflowerBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Cornsilk",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Cornsilk' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Crimson",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Crimson' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Cyan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Cyan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkCyan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkCyan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkGoldenrod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkGoldenrod' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkGray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkKhaki",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkKhaki' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkMagenta",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkMagenta' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkOliveGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkOliveGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkOrange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkOrange' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkOrchid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkOrchid' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkRed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSalmon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkSalmon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSeaGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkSeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSlateBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkSlateBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSlateGray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkSlateGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkTurquoise",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkTurquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DarkViolet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DarkViolet' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DeepPink",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DeepPink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DeepSkyBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DeepSkyBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DimGray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DimGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "DodgerBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DodgerBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Firebrick",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Firebrick' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "FloralWhite",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FloralWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "ForestGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ForestGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Fuchsia",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Fuchsia' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Gainsboro",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Gainsboro' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "GhostWhite",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GhostWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Gold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Gold' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Goldenrod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Goldenrod' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Gray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Gray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Green",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Green' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "GreenYellow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'GreenYellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Honeydew",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Honeydew' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "HotPink",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HotPink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "IndianRed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IndianRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Indigo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Indigo' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Ivory",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Ivory' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Khaki",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Khaki' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Lavender",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Lavender' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LavenderBlush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LavenderBlush' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LawnGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LawnGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LemonChiffon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LemonChiffon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightCoral",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightCoral' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightCyan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightCyan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightGoldenrodYellow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightGoldenrodYellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightGray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightPink",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightPink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightSalmon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightSalmon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightSeaGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightSeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightSkyBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightSkyBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightSlateGray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightSlateGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightSteelBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightSteelBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LightYellow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LightYellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Lime",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Lime' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "LimeGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LimeGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Linen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Linen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Magenta",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Magenta' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Maroon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Maroon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumAquamarine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumAquamarine' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumOrchid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumOrchid' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumPurple",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumPurple' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumSeaGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumSeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumSlateBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumSlateBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumSpringGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumSpringGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumTurquoise",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumTurquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MediumVioletRed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MediumVioletRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MidnightBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MidnightBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MintCream",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MintCream' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "MistyRose",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MistyRose' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Moccasin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Moccasin' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "NavajoWhite",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'NavajoWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Navy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Navy' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "OldLace",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OldLace' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Olive",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Olive' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "OliveDrab",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OliveDrab' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Orange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Orange' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "OrangeRed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OrangeRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Orchid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Orchid' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PaleGoldenrod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PaleGoldenrod' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PaleGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PaleGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PaleTurquoise",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PaleTurquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PaleVioletRed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PaleVioletRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PapayaWhip",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PapayaWhip' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PeachPuff",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PeachPuff' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Peru",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Peru' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Pink",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Pink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Plum",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Plum' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "PowderBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PowderBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Purple",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Purple' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Red",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Red' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "RosyBrown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RosyBrown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "RoyalBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RoyalBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SaddleBrown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SaddleBrown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Salmon",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Salmon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SandyBrown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SandyBrown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SeaGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SeaShell",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SeaShell' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Sienna",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Sienna' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Silver",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Silver' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SkyBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SkyBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SlateBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SlateBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SlateGray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SlateGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Snow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Snow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SpringGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SpringGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "SteelBlue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SteelBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Tan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Tan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Teal",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Teal' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Thistle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Thistle' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Tomato",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Tomato' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Transparent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Transparent' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Turquoise",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Turquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Violet",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Violet' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Wheat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Wheat' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "White",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'White' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "WhiteSmoke",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'WhiteSmoke' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "Yellow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Yellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "KnownColors",
+      "Member": "YellowGreen",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'YellowGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "MathHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'MathHelper' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "MathHelper",
+      "Member": "Coerce",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Double, Int32)",
+      "New": "",
+      "Message": "The method 'Coerce' removed from 'MathHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Input.dll",
+      "Type": "MathHelper",
+      "Member": "Coerce",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Double, Int32)",
+      "New": "",
+      "Message": "The method 'Coerce' removed from 'MathHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonContextualGroup",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ResetTheme' removed from 'RadRibbonContextualGroup'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "TableProperties",
+      "Member": "context",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'context' removed from 'TableProperties'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "IsCaseSensitive",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsCaseSensitive' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "IsCaseSensitiveProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsCaseSensitiveProperty' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "Operator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Operator' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "OperatorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OperatorProperty' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "UnsetValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UnsetValue' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Value' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "FilterDescriptor",
+      "Member": "ValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ValueProperty' removed from 'FilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "ChangePageSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SizeF)",
+      "New": "",
+      "Message": "The method 'ChangePageSize' removed from 'RadRichTextBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "ChangeSectionMargin",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Padding)",
+      "New": "",
+      "Message": "The method 'ChangeSectionMargin' removed from 'RadRichTextBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "HeaderFooterUIContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HeaderFooterUIContext' removed from 'RadRichTextBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadRichTextBox",
+      "Member": "SetActiveDocumentEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentEditor)",
+      "New": "",
+      "Message": "The method 'SetActiveDocumentEditor' removed from 'RadRichTextBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ChangeTableColumnsLayoutModeCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ChangeTableColumnsLayoutModeCommand' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ChangeTableColumnsLayoutModeCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ChangeTableColumnsLayoutModeCommand' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ChangeTableColumnsLayoutModeCommand",
+      "Member": "ExecuteCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'ExecuteCore' removed from 'ChangeTableColumnsLayoutModeCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ChangeTableColumnsLayoutModeCommand",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ChangeTableColumnsLayoutModeCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ChangeTableColumnsLayoutModeCommand",
+      "Member": "UndoCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'UndoCore' removed from 'ChangeTableColumnsLayoutModeCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand",
+      "Member": "ExecuteCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'ExecuteCore' removed from 'SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand",
+      "Member": "UndoCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'UndoCore' removed from 'SectionChangeDifferentEvenAndOddPagesHeaderFooterCommand'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "GetAvailableSizeByLayoutMode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SizeF)",
+      "New": "",
+      "Message": "The method 'GetAvailableSizeByLayoutMode' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "GetSectionAvailableSizeByLayoutMode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SizeF)",
+      "New": "",
+      "Message": "The method 'GetSectionAvailableSizeByLayoutMode' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HeadersFootersBase<T>",
+      "Member": "CopyPropertiesFromOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(HeadersFootersBase`1)",
+      "New": "",
+      "Message": "The method 'CopyPropertiesFromOverride' removed from 'HeadersFootersBase<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "PageLayoutSettings",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' removed from 'PageLayoutSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "AcceptsReturn",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AcceptsReturn' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "AcceptsTab",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AcceptsTab' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "AllowScaling",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AllowScaling' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "CommentPaneMinWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CommentPaneMinWidth' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "CommentTemplateContentMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CommentTemplateContentMargin' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "CurrentEditingStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentEditingStyle' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "GetApperanceSettingsForComment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Comment)",
+      "New": "",
+      "Message": "The method 'GetApperanceSettingsForComment' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "GetUIProviderRegistry",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIProviderRegistry' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "HeaderFooterUIContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HeaderFooterUIContext' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "IgnoredWords",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IgnoredWords' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "InvalidateEditorArrange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvalidateEditorArrange' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "InvalidateEditorMeasure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvalidateEditorMeasure' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "IsFocusable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsFocusable' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "IsInHeaderFooterEditMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsInHeaderFooterEditMode' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "IsReadOnly",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsReadOnly' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "IsSpellCheckingEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsSpellCheckingEnabled' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "ProtectionStateChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ProtectionStateChanged' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "ScaleFactor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ScaleFactor' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "ScaleFactorChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ScaleFactorChanged' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "SelectedComment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectedComment' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "SelectionFill",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectionFill' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "SelectionStroke",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectionStroke' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "SetActiveDocumentEditor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentEditor)",
+      "New": "",
+      "Message": "The method 'SetActiveDocumentEditor' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "SetSelectedCommentFromUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Comment)",
+      "New": "",
+      "Message": "The method 'SetSelectedCommentFromUI' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "ShowComments",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShowComments' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "ShowFormattingSymbols",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShowFormattingSymbols' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "SpellChecker",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SpellChecker' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "TrackCurrentEditingStyles",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'TrackCurrentEditingStyles' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "UILayersBuilder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UILayersBuilder' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "UpdateCurrentEditingStyle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateCurrentEditingStyle' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "UpdateCurrentVisiblePage",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The method 'UpdateCurrentVisiblePage' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "UpdateEditorLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateEditorLayout' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.FormatProviders.Html.dll",
+      "Type": "FatalError",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FatalError' has been removed. Remove all usages and check release notes for a replacement."
+    }
+  ]
+}

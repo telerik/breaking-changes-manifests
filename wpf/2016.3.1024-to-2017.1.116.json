@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2016.3.1024",
+  "toVersion": "2017.1.116",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "VEMapProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "VEMapProvider is deleted from RadMap. It is obsolete since 2011. Please use BingRestMapProvider instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "VEMapProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(MapMode, Boolean, String)",
+      "New": "",
+      "Message": "VEMapProvider is deleted from RadMap. It is obsolete since 2011. Please use BingRestMapProvider instead."
+    }
+  ]
+}

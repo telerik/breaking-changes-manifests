@@ -1,0 +1,266 @@
+{
+  "fromVersion": "2011.3.1116",
+  "toVersion": "2011.3.1220",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "IChartElementPresenter",
+      "Member": "RefreshPalette",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RefreshPalette' removed from 'IChartElementPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "LineIndicatorBase",
+      "Member": "CategoryBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CategoryBinding' removed from 'LineIndicatorBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "LineIndicatorBase",
+      "Member": "CategoryBindingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CategoryBindingProperty' removed from 'LineIndicatorBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "MacdIndicator",
+      "Member": "LongPeriod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LongPeriod' removed from 'MacdIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "MacdIndicator",
+      "Member": "LongPeriodProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LongPeriodProperty' removed from 'MacdIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "MacdIndicator",
+      "Member": "ShortPeriod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShortPeriod' removed from 'MacdIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "MacdIndicator",
+      "Member": "ShortPeriodProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ShortPeriodProperty' removed from 'MacdIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "OscillatorIndicator",
+      "Member": "LongPeriod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LongPeriod' removed from 'OscillatorIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "OscillatorIndicator",
+      "Member": "LongPeriodProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LongPeriodProperty' removed from 'OscillatorIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "OscillatorIndicator",
+      "Member": "ShortPeriod",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShortPeriod' removed from 'OscillatorIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "OscillatorIndicator",
+      "Member": "ShortPeriodProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ShortPeriodProperty' removed from 'OscillatorIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "PresenterBase",
+      "Member": "RefreshPalette",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RefreshPalette' removed from 'PresenterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RadChartBase",
+      "Member": "RefreshPalette",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RefreshPalette' removed from 'RadChartBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GraphicIndicator",
+      "Member": "OffPostion",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OffPostion' removed from 'GraphicIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GraphicIndicator",
+      "Member": "OffPostionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OffPostionProperty' removed from 'GraphicIndicator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InvertedBooleanConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'InvertedBooleanConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'Convert' removed from 'InvertedBooleanConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'ConvertBack' removed from 'InvertedBooleanConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "SpanProperties",
+      "Member": "context",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'context' removed from 'SpanProperties'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "bottleNRelease",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'bottleNRelease' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentProtectionSettings",
+      "Member": "CopyPropertiesFrom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentProtectionSettings)",
+      "New": "",
+      "Message": "The method 'CopyPropertiesFrom' removed from 'DocumentProtectionSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleDefinition",
+      "Member": "SetNameFromDisplayName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetNameFromDisplayName' removed from 'StyleDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TProperties>",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Override 'Equals' removed from 'StylePropertyDefinition<TValue, TProperties>'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StylePropertyDefinition<TValue, TProperties>",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'GetHashCode' removed from 'StylePropertyDefinition<TValue, TProperties>'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StyleFormattingPropertiesDialogContext",
+      "Member": "StyleDefinition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'StyleDefinition' removed from 'StyleFormattingPropertiesDialogContext'. Check the updated API for a replacement."
+    }
+  ]
+}

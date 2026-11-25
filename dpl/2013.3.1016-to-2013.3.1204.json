@@ -1,0 +1,3516 @@
+{
+  "fromVersion": "2013.3.1016",
+  "toVersion": "2013.3.1204",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitAnd",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitLShift",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitOr",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitRShift",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitXor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Complex",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImAbs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImArgument",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImArgument' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImConjugate",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImConjugate' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCos",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImCos' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCosh",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImCosh' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCot",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImCot' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsc",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImCsc' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsch",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImCsch' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImDiv",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImDiv' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImExp",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImExp' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLn",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImLn' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog10",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImLog10' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog2",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImLog2' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImPower' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImProduct' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImReal",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ImReal' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSec",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSech",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSin",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSinh",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSqrt",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSub",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImTan",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Imaginary",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselI",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselJ",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselK",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BesselY",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Dec",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Hex",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Bin2Oct",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitAnd",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitAnd",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitAnd",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitAnd",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitAnd",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitLShift",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitLShift",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitLShift",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitLShift",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitLShift",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitOr",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitOr",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitOr",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitOr",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitOr",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitRShift",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitRShift",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitRShift",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitRShift",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitRShift",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitXor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitXor",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitXor",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitXor",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "BitXor",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Complex",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Complex",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Complex",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Complex",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Complex",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Convert",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Bin",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Hex",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Dec2Oct",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Delta",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Erf",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfC",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfCPrecise",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ErfPrecise",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "GEStep",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Bin",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Dec",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Hex2Oct",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImAbs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImAbs",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImAbs",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImAbs",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImAbs",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Imaginary",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Imaginary",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Imaginary",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'Imaginary'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Imaginary",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'Imaginary'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Imaginary",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'Imaginary'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImArgument",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImArgument' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImArgument",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImArgument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImArgument",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImArgument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImArgument",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImArgument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImArgument",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImArgument'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImConjugate",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImConjugate' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImConjugate",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImConjugate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImConjugate",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImConjugate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImConjugate",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImConjugate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImConjugate",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImConjugate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCos",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImCos' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCos",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImCos'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCos",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImCos'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCos",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImCos'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCos",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImCos'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCosh",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImCosh' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCosh",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImCosh'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCosh",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImCosh'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCosh",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImCosh'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCosh",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImCosh'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCot",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImCot' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCot",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImCot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCot",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImCot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCot",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImCot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCot",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImCot'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsc",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImCsc' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsc",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImCsc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsc",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImCsc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsc",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImCsc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsc",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImCsc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsch",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImCsch' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsch",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImCsch'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsch",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImCsch'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsch",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImCsch'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImCsch",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImCsch'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImDiv",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImDiv' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImDiv",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImDiv'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImDiv",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImDiv'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImDiv",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImDiv'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImDiv",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImDiv'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImExp",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImExp' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImExp",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImExp'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImExp",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImExp'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImExp",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImExp'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImExp",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImExp'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLn",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImLn' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLn",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImLn'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLn",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImLn'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLn",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImLn'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLn",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImLn'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog10",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImLog10' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog10",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImLog10'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog10",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImLog10'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog10",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImLog10'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog10",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImLog10'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImLog2' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog2",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImLog2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog2",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImLog2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog2",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImLog2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImLog2",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImLog2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImPower' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ArgumentConversionRules' removed from 'ImPower'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImPower'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImPower'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImPower'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImPower",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImPower'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImProduct' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ArgumentConversionRules' removed from 'ImProduct'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImProduct'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImProduct'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImProduct'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImProduct",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ImProduct'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImReal",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ImReal' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImReal",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The method 'EvaluateOverride' removed from 'ImReal'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImReal",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FunctionInfo' removed from 'ImReal'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImReal",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FunctionName' removed from 'ImReal'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImReal",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSec",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSec",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSec",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSec",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSec",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSech",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSech",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSech",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSech",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSech",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSin",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSin",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSin",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSin",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSin",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSinh",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSinh",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSinh",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSinh",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSinh",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSqrt",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSqrt",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSqrt",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSqrt",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSqrt",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSub",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSub",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSub",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSub",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSub",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImSum",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImTan",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImTan",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImTan",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImTan",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "ImTan",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Bin",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Dec",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": "ArgumentConversionRules",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": "EvaluateOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double[])",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": "FunctionInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": "FunctionName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "Oct2Hex",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The class is moved to Telerik.Windows.Documents.Spreadsheet.Expressions.Functions namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.OpenXml.dll",
+      "Type": "GradientInfoType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GradientInfoType' has been removed. Remove all usages and check release notes for a replacement."
+    }
+  ]
+}

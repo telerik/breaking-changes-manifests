@@ -1,0 +1,716 @@
+{
+  "fromVersion": "2014.2.729",
+  "toVersion": "2014.3.1021",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ImageSourceExtensions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of ImageSourceExtensions.cs is changed to Telerik.Windows.Documents.Fixed.Model.Extensions."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Gradient",
+      "Member": "EndColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "Gradient",
+      "Member": "StartColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TilingBase",
+      "Member": "Position",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "BeginText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed with Q3 2014 to BeginBlock."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "EndText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Renamed with Q3 2014 to EndBlock."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "GraphicProperties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, GraphicProperties is moved to Telerik.Windows.Documents.Fixed.Editing.Block.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "MeasureText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "MoveTextPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "MoveToNextLine",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "RestoreGraphicProperties",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, RestoreGraphicProperties is moved to Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditorBase.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "RestoreTextProperties",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, RestoreTextProperties is moved to Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditorBase.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "SaveGraphicProperties",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, SaveGraphicProperties is moved to Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditorBase.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "SaveTextProperties",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, SaveTextProperties is moved to Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditorBase.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "FixedContentEditor",
+      "Member": "TextProperties",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2014, TextProperties is moved to Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditorBase.cs"
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "HorizontalTextAlignment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "HorizontalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "LineHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "TextBlockHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "TextBlockWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "TextDecoration",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "TextRise",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextProperties",
+      "Member": "VerticalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014 SP1. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "VerticalTextAlignment",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ImageSource",
+      "Member": "Data",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "ImageSourceExtensions",
+      "Member": "ToImageSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(BitmapSource)",
+      "New": "",
+      "Message": "With Q3 2014, the namespace of ImageSourceExtensions.cs is changed to Telerik.Windows.Documents.Fixed.Model.Extensions."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "TextDecorations",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableBorders",
+      "Member": "SetBottom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableBorders",
+      "Member": "SetInsideHorizontal",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableBorders",
+      "Member": "SetInsideVertical",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableBorders",
+      "Member": "SetLeft",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableBorders",
+      "Member": "SetRight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableBorders",
+      "Member": "SetTop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetBottom",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetDiagonalDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetDiagonalUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetInsideHorizontal",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetInsideVertical",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetLeft",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetRight",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "TableCellBorders",
+      "Member": "SetTop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Border)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "CalculateAutoColumnWidth",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Worksheet, Int32)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "CalculateCellContentSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Worksheet, CellLayoutBox, Boolean, Nullable`1, Func`4)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "CalculateIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadHorizontalAlignment, Int32)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "DefaultTextMeasuringMethod",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, FontProperties, Nullable`1)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "GetResultValueStringIncludingInvisibleSymbols",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ICellValue, CellValueFormat)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "GetWrappingWidth",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "LayoutHelper",
+      "Member": "ShouldRespectIndent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RadHorizontalAlignment)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "ClearFormulaValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "CultureInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "GetDefaultAccountingFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "GetDefaultCurrencyFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "GetDefaultLongDateFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "GetDefaultNumberFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "GetDefaultShortDateFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "GetDefaultTimeFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "IsCharEqualTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char, String[])",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "IsDecimalSeparator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "IsExponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "IsLiteral",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String[])",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "PrepareFormulaValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseCurrency",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseDateTime",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, DateTime&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseDouble",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseGeneral",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseNumber",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParsePercent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseScientific",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureInfo",
+      "Member": "TryParseTimeSpan",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, TimeSpan&)",
+      "New": "",
+      "Message": "Deleted with Q3 2014. Contact Telerik support if its usage is critical for your development."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2021.1.322",
+  "toVersion": "2021.2.507",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Flow.dll",
+      "Type": "RadFlowDocumentEditor",
+      "Member": "ReplaceText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String)",
+      "New": "",
+      "Message": "Use ReplaceText(string oldText, string newText, bool matchCase = true, bool matchWholeWord = false) method instead."
+    }
+  ]
+}

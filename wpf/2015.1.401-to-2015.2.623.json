@@ -1,0 +1,1966 @@
+{
+  "fromVersion": "2015.1.401",
+  "toVersion": "2015.2.623",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "DataFormValidationSummary",
+      "Member": "Errors",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "In Q2 2015 DataFormValidationSummary was extracted as a separate stand-alone control. The instance used by RadDataForm can be accessed through RadDataForm.ValidationSummary"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "DataFormValidationSummary",
+      "Member": "HasErrors",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "In Q2 2015 DataFormValidationSummary was extracted as a separate stand-alone control. The instance used by RadDataForm can be accessed through RadDataForm.ValidationSummary"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernColors' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ModernColors' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": "ColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ColorProperty' removed from 'ModernColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": "GetColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetColor' removed from 'ModernColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": "Palette",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Palette' removed from 'ModernColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": "PaletteInstance",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PaletteInstance' removed from 'ModernColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColors",
+      "Member": "SetColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, ModernColorType)",
+      "New": "",
+      "Message": "The method 'SetColor' removed from 'ModernColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernColorType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernColorType' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernPalette' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "AccentColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AccentColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "AccentColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AccentColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "AlternativeColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AlternativeColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "AlternativeColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AlternativeColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "BasicColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BasicColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "BasicColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BasicColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "GetIsFreezable",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetIsFreezable' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "IsFreezableProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsFreezableProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "MainColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MainColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "MainColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MainColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "MarkerColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MarkerColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "MarkerColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MarkerColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "Palette",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Palette' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "SelectionForegroundColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectionForegroundColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "SelectionForegroundColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SelectionForegroundColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "SetIsFreezable",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsFreezable' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "StrongColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'StrongColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "StrongColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StrongColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "ValidationColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ValidationColor' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernPalette",
+      "Member": "ValidationColorProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ValidationColorProperty' removed from 'ModernPalette'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceDictionary",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernResourceDictionary' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceDictionary",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ModernResourceDictionary' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceExtension",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernResourceExtension' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceExtension",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ModernResourceExtension' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernResourceKey' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "AccentBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AccentBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "AlternativeBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AlternativeBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "Assembly",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Assembly' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "BasicBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BasicBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "MainBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MainBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "MarkerBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MarkerBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "SelectionForegroundBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SelectionForegroundBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "StrongBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StrongBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ToString' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKey",
+      "Member": "ValidationBrush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ValidationBrush' removed from 'ModernResourceKey'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKeyTypeConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernResourceKeyTypeConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKeyTypeConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ModernResourceKeyTypeConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKeyTypeConverter",
+      "Member": "GetStandardValues",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext)",
+      "New": "",
+      "Message": "The method 'GetStandardValues' removed from 'ModernResourceKeyTypeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernResourceKeyTypeConverter",
+      "Member": "GetStandardValuesSupported",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITypeDescriptorContext)",
+      "New": "",
+      "Message": "The method 'GetStandardValuesSupported' removed from 'ModernResourceKeyTypeConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernTheme",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ModernTheme' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ModernTheme",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ModernTheme' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PinchDirection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchHitTestInvisibleTypesCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchHitTestInvisibleTypesCollection",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchHitTestInvisibleTypesCollection",
+      "Member": "RegisterType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchHitTestInvisibleTypesCollection",
+      "Member": "RegisterType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchHitTestInvisibleTypesCollection",
+      "Member": "UnregisterType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchHitTestInvisibleTypesCollection",
+      "Member": "UnregisterType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddPinchEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, PinchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddPinchFinishedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, PinchFinishedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddPinchStartedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, PinchStartedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddSwipeEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeEventHandler, Boolean)",
+      "New": "",
+      "Message": "The method 'AddSwipeEventHandler' removed from 'TouchManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddSwipeFinishedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeFinishedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddSwipeInertiaEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeInertiaEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddSwipeStartedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeStartedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddTapAndHoldEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TapAndHoldEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddTapEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TapEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddTouchDownEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TouchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddTouchMoveEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TouchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "AddTouchUpEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TouchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use an optional boolean parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemovePinchEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, PinchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemovePinchFinishedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, PinchFinishedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemovePinchStartedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, PinchStartedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveSwipeEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveSwipeFinishedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeFinishedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveSwipeInertiaEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeInertiaEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveSwipeStartedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, SwipeStartedEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveTapAndHoldStartedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TapAndHoldEventHandler)",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveTapStartedEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TapEventHandler)",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveTouchDownEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TouchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveTouchMoveEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TouchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "RemoveTouchUpEventHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, TouchEventHandler)",
+      "New": "",
+      "Message": "Method signature updated to use UIElement as a first parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TapAndHoldEvent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TapAndHoldTimeDelay",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TapEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TouchDownEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TouchHitTestInvisibleTypes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TouchMoveEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManager",
+      "Member": "TouchUpEvent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManagerOld",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Input.Touch",
+      "Type": "<>c__DisplayClass1",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Input.Touch",
+      "Type": "<>c__DisplayClass1",
+      "Member": "<GetTouchableElement>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITouchableElement)",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Input.Touch",
+      "Type": "<>c__DisplayClass1",
+      "Member": "owner",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchManagerOld",
+      "Member": "TouchMoveThreshold",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TouchPointCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Obsoleted 2016 Q1. Use TouchManager instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PinchFinishedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PinchFinishedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PinchStartedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PinchStartedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SwipeEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SwipeFinishedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SwipeFinishedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SwipeInertiaEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SwipeStartedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SwipeStartedEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TapAndHoldEventHandler",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted. Introduced new TouchManager API since Q1 2016."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedDocumentViewerBase",
+      "Member": "PagesCountProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PagesCountProperty' removed from 'FixedDocumentViewerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "ChangeIconsSet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IconsSet)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "GetIconPropertyName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "GetIconSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "IconPropertyNameProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "IconSourceProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "Instance",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "Item",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "OnSelfReferencePropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "SetIconPropertyName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, String)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IconManager",
+      "Member": "SetIconSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, String)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use IconResource MarkupExtension instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadSheetEditor",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhat",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Controls.PrintWhatDropDownItemModel::ExportWhat type instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PrintWhat, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use PrintWhatSettings(ExportWhat exportWhat, bool ignorePrintArea) constructor instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": "PrintWhat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use ExportWhat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadSheetEditorBase",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.RadSheetEditorBase::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "UIUpdateContext",
+      "Member": "Translate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Translate(Point point, ViewportPaneType viewportPaneType) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "UIUpdateContext",
+      "Member": "Translate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Translate(Point point, ViewportPaneType viewportPaneType) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "UIUpdateContext",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.UIUpdateContext::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action`1, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand<T>",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand<T>",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand<T>",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ContextMenuCommand<T>",
+      "Member": "OnCanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ImageManagerToImageSourceConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ImageManagerToImageSourceConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ImageManagerToImageSourceConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Deleted with Q2 2015."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ImageManagerToImageSourceConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "Deleted with Q2 2015."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintWhatDropDownItemModel",
+      "Member": "PrintWhat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the ExportWhat property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action`1, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action`1, Boolean)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": "CanExecute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": "CanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "StyleGalleryContextMenuCommand<T>",
+      "Member": "OnCanExecuteChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use DelegateCommand instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameManagerDialogViewModel",
+      "Member": "SelectedSpreadsheetName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the SelectedSpreadsheetNameView property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NameManagerDialogViewModel",
+      "Member": "SpreadsheetNames",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the SpreadsheetNameViews property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "UILayer",
+      "Member": "Container",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the ContainerManager property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.IRadWorksheetEditorPresenter::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "ViewportChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use SheetViewportChanged property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "VisibleCellRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.IRadWorksheetEditorPresenter::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "NormalWorksheetEditorPresenter",
+      "Member": "VisibleCellRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditorPresenterBase::SheetViewportChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.IRadSheetEditor::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorHistoryState",
+      "Member": "SelectionState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditorHistoryState::SheetViewState property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.IRadWorksheetEditorPresenter::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "ViewportChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditorPresenterBase::SheetViewportChanged event instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "VisibleCellRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.IRadWorksheetEditorPresenter::SheetViewport property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ActiveCellDependentCommandDescriptor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ActiveCellDependentCommandDescriptor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadWorksheetEditor, ICommand, IPropertyDefinition, Action)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.Descriptors",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.Descriptors",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<.ctor>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.Descriptors",
+      "Type": "<>c__DisplayClass2",
+      "Member": "updateStateAction",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "HistoryDependentCommandDescriptor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "HistoryDependentCommandDescriptor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadWorksheetEditor, ICommand, Action)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionDependentCommandDescriptor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionDependentCommandDescriptor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadWorksheetEditor, ICommand, Action, Object)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.Descriptors",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.Descriptors",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<.ctor>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.Descriptors",
+      "Type": "<>c__DisplayClass2",
+      "Member": "updateStateAction",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionDependentCommandDescriptor",
+      "Member": "Owner",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionDependentCommandDescriptor",
+      "Member": "UpdateStateAction",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SheetCollectionDependentCommandDescriptor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SheetCollectionDependentCommandDescriptor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadWorksheetEditor, ICommand, Action)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Commands.Descriptors.CommandDescriptor class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "AdornerUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "BoxBasedUILayer<T>",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellBordersUILayerBase",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellFillUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellInputUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "FilteringUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "GridlinesUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PageBreaksUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PaneSeparatorsUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "PrintAreaUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ResizeDecorationUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "SelectionUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ShapesUILayer",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUILayerBase",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(WorksheetUIUpdateContext)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Layers.WorksheetUILayerBase::UpdateUIOverride(WorksheetUIUpdateContextBase updateContext) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "FirstVisibleColumnIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use SheetViewPort property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "FirstVisibleRowIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use SheetViewPort property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "LastVisibleColumnIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use SheetViewPort property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "LastVisibleRowIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use SheetViewPort property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "VisibleCellBoxes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use VisibleCellLayoutBoxes instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContext",
+      "Member": "VisibleCellRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use SheetViewPort property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "ViewportPaneTypeToVisibleCellBoxes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Documents.Spreadsheet.Layout.Layers.WorksheetRenderUpdateContext::VisibleCellLayoutBoxes property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRowColumnHeadingMargin",
+      "Member": "Container",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Controls.Spreadsheet.Worksheets.Margins.IRowColumnHeadingMargin::ContainerManager property instead."
+    }
+  ]
+}

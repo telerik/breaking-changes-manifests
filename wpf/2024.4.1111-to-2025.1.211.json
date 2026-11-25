@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2024.4.1111",
+  "toVersion": "2025.1.211",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadLinkedListNode<T>",
+      "Member": "Next",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the public property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadLinkedListNode<T>",
+      "Member": "Previous",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the public property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadLinkedListNode<T>",
+      "Member": "Value",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the public property instead."
+    }
+  ]
+}

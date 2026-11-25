@@ -1,0 +1,136 @@
+{
+  "fromVersion": "2020.1.218",
+  "toVersion": "2020.2.513",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ExpanderExpandCollapseAnimation",
+      "Member": "CreateAnimation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ExpanderExpandCollapseAnimation",
+      "Member": "Direction",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ExpanderExpandCollapseAnimation",
+      "Member": "TargetElementName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ExpanderExpandCollapseAnimation",
+      "Member": "UpdateAnimation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, Storyboard, Object[])",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "MaterialControl",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The FluentControl and MaterialControl, used for both themes did not reset their theme properly. They no longer implement IThemable's ResetTheme method as they are used only in the scope of the corresponding theme and do not need to do so."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Docking.dll",
+      "Type": "RadPaneGroup",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Removed unnecessary ResetTheme method which used to hide the ResetTheme from parent class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "CurrentTimeIndicator",
+      "Member": "AllowCustomSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "CurrentTimeIndicator",
+      "Member": "AllowCustomSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "CurrentTimeIndicator",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "CurrentTimeIndicator",
+      "Member": "Orientation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "CurrentTimeIndicator",
+      "Member": "OrientationProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DropDownListProperties",
+      "Member": "Items",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DropDownListProperties",
+      "Member": "LastValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to base class."
+    }
+  ]
+}

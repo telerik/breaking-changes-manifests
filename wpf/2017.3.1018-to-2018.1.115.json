@@ -1,0 +1,166 @@
+{
+  "fromVersion": "2017.3.1018",
+  "toVersion": "2018.1.115",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "Folder",
+      "Member": "GetDetailsOf",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Int32)",
+      "New": "",
+      "Message": "Method was not used internally and is not meant to be used by users."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "DialogViewModel",
+      "Member": "GetChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DirectoryInfoWrapper, String)",
+      "New": "",
+      "Message": "Method was not used internally and is not meant to be used by users."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "DirectoryInfoWrapper",
+      "Member": "TypeText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property declaration is moved to the base class FileSystemInfoWrapper."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "FileInfoWrapper",
+      "Member": "TypeText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Property declaration is moved to the base class FileSystemInfoWrapper."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "FileSystemInfoWrapperFactoryBase",
+      "Member": "GetConcreteFileSystemInfoWrapper",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FileSystemInfo)",
+      "New": "",
+      "Message": "Method is not used anymore. You can now use TryGetConcreteFileSystemInfoWrapper method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "FileSystemInfoWrapperFactoryBase",
+      "Member": "GetDirectoryInfoWrapper",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DirectoryInfo)",
+      "New": "",
+      "Message": "Method is not used anymore. You can now use TryGetDirectoryInfoWrapper method."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "FileSystemInfoWrapperFactoryBase",
+      "Member": "ReportError",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Exception)",
+      "New": "",
+      "Message": "ReportError method is not used anymore. FileSystemInfoWrapperFactoryBase now throws ExceptionRaised event which is also raised by DialogWindowBase."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FileDialogs.dll",
+      "Type": "IDialogViewModel",
+      "Member": "GetChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DirectoryInfoWrapper, String)",
+      "New": "",
+      "Message": "Method was not used internally and is not meant to be used by users."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "SortingState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The enumeration is moved to Telerik.Windows.Controls namespace"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FrozenColumnsSplitter",
+      "Member": "HorizontalOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FrozenColumnsSplitter",
+      "Member": "HorizontalOffsetProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member move to based class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FrozenColumnsSplitter",
+      "Member": "ParentGrid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FrozenColumnsSplitter",
+      "Member": "ParentGridProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member move to based class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FrozenColumnsSplitter",
+      "Member": "ParentRow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member moved to base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FrozenColumnsSplitter",
+      "Member": "ParentRowProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Member move to based class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.VirtualGrid.dll",
+      "Type": "SortingState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The enumeration is moved to Telerik.Windows.Controls namespace"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2017.1.117",
+  "toVersion": "2017.1.221",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ObservableTableStyleCollection",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The Clean() method of ObservableTableStyleCollection is removed, use the Release() method instead of it."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ObservableTableStyleCollection",
+      "Member": "DetachEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The DetachEvents() method of ObservableTableStyleCollection is removed, use the Release() method instead of it."
+    },
+    {
+      "Assembly": "TelerikData.dll",
+      "Type": "CellElement",
+      "Member": "ExcapeHTMLChars",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ExcapeHTMLChars property is deleted, use the EscapeHTMLChars instead."
+    }
+  ]
+}

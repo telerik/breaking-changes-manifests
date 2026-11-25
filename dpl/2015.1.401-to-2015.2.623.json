@@ -1,0 +1,76 @@
+{
+  "fromVersion": "2015.1.401",
+  "toVersion": "2015.2.623",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FontManager",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use Telerik.Windows.Documents.Core.Fonts.SystemFontsManager class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FontManager",
+      "Member": "GetAvailableFonts",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the GetAvailableFonts method of the Telerik.Windows.Documents.Core.Fonts.SystemFontsManager class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FontManager",
+      "Member": "HasKerning",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the HasKerning method of the Telerik.Windows.Documents.Core.Fonts.SystemFontsManager class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "FontManager",
+      "Member": "IsMonospaced",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the IsMonospaced method of the Telerik.Windows.Documents.Core.Fonts.SystemFontsManager class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SelectionState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1, CellIndex)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the constructor that takes a parameter of type ViewportPaneType instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetNameCollectionScope",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use the ScopeName property of the Telerik.Windows.Controls.Spreadsheet.Dialogs.SpreadsheetNameView class instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "UnitHelper",
+      "Member": "EMUsToDIP",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Deleted with Q2 2015. Use EmuToDip(double value) method instead."
+    }
+  ]
+}

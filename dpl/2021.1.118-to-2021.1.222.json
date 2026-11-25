@@ -1,0 +1,346 @@
+{
+  "fromVersion": "2021.1.118",
+  "toVersion": "2021.1.222",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "ActualDateSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "ArrayListSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "ArrayRowSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "ClearFormulaValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "CurrencyDecimalSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "CurrencyGroupSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "DateSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "GetDefaultAccountingFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "GetDefaultCurrencyFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "GetDefaultLongDateFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "GetDefaultNumberFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "GetDefaultShortDateFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "GetDefaultTimeFormatString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "IsCharEqualTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char, String[])",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "IsDecimalSeparator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "IsExponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "IsLiteral",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, String[])",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "IsNumberGroupSeparator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Char)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "ListSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "NumberDecimalSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "NumberGroupSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "PrepareFormulaValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TextQualifier",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TimeSeparator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseCurrency",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseDateTime",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, DateTime&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseDouble",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseGeneral",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseNumber",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParsePercent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseScientific",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, Double&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Spreadsheet.dll",
+      "Type": "SpreadsheetCultureHelper",
+      "Member": "TryParseTimeSpan",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, TimeSpan&)",
+      "New": "",
+      "Message": "Changed the access identifier of the SpreadsheetCultureHelper class from internal to public."
+    }
+  ]
+}

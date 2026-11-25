@@ -1,0 +1,3316 @@
+{
+  "fromVersion": "2026.2.702",
+  "toVersion": "2026.3.812",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "GetLocationFromViewPoint",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetLocationFromViewPoint' has been removed from 'IFixedDocumentPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "IFixedDocumentPresenter",
+      "Member": "GoToDestination",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GoToDestination' has been removed from 'IFixedDocumentPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "PdfItemScroller",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.ItemScroller<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>",
+      "New": "Telerik.WinControls.UI.ItemScroller<Telerik.Documents.Fixed.Model.RadFixedPage>",
+      "Message": "Base type of 'PdfItemScroller' changed from 'Telerik.WinControls.UI.ItemScroller<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>' to 'Telerik.WinControls.UI.ItemScroller<Telerik.Documents.Fixed.Model.RadFixedPage>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "PdfViewerStackContainer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.VirtualizedStackContainer<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>",
+      "New": "Telerik.WinControls.UI.VirtualizedStackContainer<Telerik.Documents.Fixed.Model.RadFixedPage>",
+      "Message": "Base type of 'PdfViewerStackContainer' changed from 'Telerik.WinControls.UI.VirtualizedStackContainer<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>' to 'Telerik.WinControls.UI.VirtualizedStackContainer<Telerik.Documents.Fixed.Model.RadFixedPage>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "BaseSummaryProvider",
+      "Member": "GetSummary",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetSummary' has been removed from 'BaseSummaryProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "BaseSummaryProvider",
+      "Member": "AskQuestion",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AskQuestion' has been removed from 'BaseSummaryProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "ISummaryProvider",
+      "Member": "GetSummary",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetSummary' has been removed from 'ISummaryProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "ISummaryProvider",
+      "Member": "AskQuestion",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AskQuestion' has been removed from 'ISummaryProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "AISummaryModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'AISummaryModel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "CurrentPageChangedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'CurrentPageChangedEventArgs' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "EditingFields",
+      "Member": "ProcessAnnotation",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ProcessAnnotation' has been removed from 'EditingFields'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "FixedPageElementProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.BaseVirtualizedElementProvider<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>",
+      "New": "Telerik.WinControls.UI.BaseVirtualizedElementProvider<Telerik.Documents.Fixed.Model.RadFixedPage>",
+      "Message": "Base type of 'FixedPageElementProvider' changed from 'Telerik.WinControls.UI.BaseVirtualizedElementProvider<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>' to 'Telerik.WinControls.UI.BaseVirtualizedElementProvider<Telerik.Documents.Fixed.Model.RadFixedPage>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "FixedPageElementProvider",
+      "Member": "CreateElement",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CreateElement' has been removed from 'FixedPageElementProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "FixedPageElementProvider",
+      "Member": "GetElementSize",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetElementSize' has been removed from 'FixedPageElementProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "IPdfNavigationBehavior",
+      "Member": "SetCurrentAnnotation",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SetCurrentAnnotation' has been removed from 'IPdfNavigationBehavior'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "PdfNavigationBehavior",
+      "Member": "SetCurrentAnnotation",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SetCurrentAnnotation' has been removed from 'PdfNavigationBehavior'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "PdfExceptionEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Model.DocumentUnhandledExceptionEventArgs",
+      "New": "Telerik.Documents.Fixed.Model.DocumentUnhandledExceptionEventArgs",
+      "Message": "Base type of 'PdfExceptionEventArgs' changed from 'Telerik.Windows.Documents.Fixed.Model.DocumentUnhandledExceptionEventArgs' to 'Telerik.Documents.Fixed.Model.DocumentUnhandledExceptionEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "PdfSignatureElement",
+      "Member": "HasSignatures",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'HasSignatures' has been removed from 'PdfSignatureElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadFixedPageElement",
+      "Member": "Telerik.WinControls.UI.IVirtualizedElement<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>",
+      "MemberKind": "Interface",
+      "ChangeKind": "InterfaceRemoved",
+      "Old": "Telerik.WinControls.UI.IVirtualizedElement<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>",
+      "New": "",
+      "Message": "Interface 'Telerik.WinControls.UI.IVirtualizedElement<Telerik.Windows.Documents.Fixed.Model.RadFixedPage>' removed from 'RadFixedPageElement'. Update code that casts to this interface."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadFixedPageElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'RadFixedPageElement' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadFixedPageElement",
+      "Member": "Attach",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Attach' has been removed from 'RadFixedPageElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadFixedPageElement",
+      "Member": "IsCompatible",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'IsCompatible' has been removed from 'RadFixedPageElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "Find",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Find' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "Find",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Find' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "Find",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Find' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "FindPrevious",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindPrevious' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "FindPrevious",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindPrevious' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "FindPrevious",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindPrevious' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "FindAll",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindAll' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "FindAll",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindAll' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewer",
+      "Member": "FindAll",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindAll' has been removed from 'RadPdfViewer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinControls.UI.VirtualizedScrollPanel<Telerik.Windows.Documents.Fixed.Model.RadFixedPage, Telerik.WinControls.UI.RadFixedPageElement>",
+      "New": "Telerik.WinControls.UI.VirtualizedScrollPanel<Telerik.Documents.Fixed.Model.RadFixedPage, Telerik.WinControls.UI.RadFixedPageElement>",
+      "Message": "Base type of 'RadPdfViewerElement' changed from 'Telerik.WinControls.UI.VirtualizedScrollPanel<Telerik.Windows.Documents.Fixed.Model.RadFixedPage, Telerik.WinControls.UI.RadFixedPageElement>' to 'Telerik.WinControls.UI.VirtualizedScrollPanel<Telerik.Documents.Fixed.Model.RadFixedPage, Telerik.WinControls.UI.RadFixedPageElement>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "GetPageElement",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetPageElement' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "LoadDocument",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'LoadDocument' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "GetPageVerticalOffset",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetPageVerticalOffset' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "InvalidatePage",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'InvalidatePage' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "BringIntoView",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'BringIntoView' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "GetViewPointFromTextPosition",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetViewPointFromTextPosition' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "GetLocationFromViewPoint",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetLocationFromViewPoint' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "GoToDestination",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GoToDestination' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "CreatePageElement",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CreatePageElement' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "Find",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Find' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "Find",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Find' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "Find",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Find' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "FindPrevious",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindPrevious' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "FindPrevious",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindPrevious' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "FindPrevious",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindPrevious' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "FindAll",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindAll' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "FindAll",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindAll' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "RadPdfViewerElement",
+      "Member": "FindAll",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FindAll' has been removed from 'RadPdfViewerElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "SignSignatureDialog",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SignSignatureDialog' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "SignSignatureDialogBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SignSignatureDialogBase' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "SignatureValidationDialog",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SignatureValidationDialog' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PdfViewer.dll",
+      "Type": "SignatureValidationDialogBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SignatureValidationDialogBase' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "BingRestMapProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.BingRestMapProvider",
+      "New": "",
+      "Message": "Type 'BingRestMapProvider' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "DistanceUnit",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.DistanceUnit",
+      "New": "",
+      "Message": "Type 'DistanceUnit' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ElevationCompletedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.ElevationCompletedEventArgs",
+      "New": "",
+      "Message": "Type 'ElevationCompletedEventArgs' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "IMapElevationProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.IMapElevationProvider",
+      "New": "",
+      "Message": "Type 'IMapElevationProvider' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "IMapRouteProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.IMapRouteProvider",
+      "New": "",
+      "Message": "Type 'IMapRouteProvider' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "IMapSearchProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.IMapSearchProvider",
+      "New": "",
+      "Message": "Type 'IMapSearchProvider' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "IMapTruckRouteProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.IMapTruckRouteProvider",
+      "New": "",
+      "Message": "Type 'IMapTruckRouteProvider' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Address",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Address",
+      "New": "",
+      "Message": "Type 'Address' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "BingPointG",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.BingPointG",
+      "New": "",
+      "Message": "Type 'BingPointG' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "BingSession",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.BingSession",
+      "New": "",
+      "Message": "Type 'BingSession' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "BingWaypoint",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.BingWaypoint",
+      "New": "",
+      "Message": "Type 'BingWaypoint' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "BirdseyeMetadata",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.BirdseyeMetadata",
+      "New": "",
+      "Message": "Type 'BirdseyeMetadata' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "BoundingBox",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.BoundingBox",
+      "New": "",
+      "Message": "Type 'BoundingBox' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "CompressedPointList",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.CompressedPointList",
+      "New": "",
+      "Message": "Type 'CompressedPointList' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "CoverageArea",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.CoverageArea",
+      "New": "",
+      "Message": "Type 'CoverageArea' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Detail",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Detail",
+      "New": "",
+      "Message": "Type 'Detail' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "DimensionUnit",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.DimensionUnit",
+      "New": "",
+      "Message": "Type 'DimensionUnit' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ElevationData",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ElevationData",
+      "New": "",
+      "Message": "Type 'ElevationData' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ElevationHeights",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ElevationHeights",
+      "New": "",
+      "Message": "Type 'ElevationHeights' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ElevationOptions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ElevationOptions",
+      "New": "",
+      "Message": "Type 'ElevationOptions' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ElevationRequest",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ElevationRequest",
+      "New": "",
+      "Message": "Type 'ElevationRequest' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ElevationType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ElevationType",
+      "New": "",
+      "Message": "Type 'ElevationType' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Generalization",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Generalization",
+      "New": "",
+      "Message": "Type 'Generalization' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "HazardousMaterial",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.HazardousMaterial",
+      "New": "",
+      "Message": "Type 'HazardousMaterial' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "HazardousPermit",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.HazardousPermit",
+      "New": "",
+      "Message": "Type 'HazardousPermit' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Hint",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Hint",
+      "New": "",
+      "Message": "Type 'Hint' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ImageryMetadata",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ImageryMetadata",
+      "New": "",
+      "Message": "Type 'ImageryMetadata' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ImageryMetadataResourceSet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ImageryMetadataResourceSet",
+      "New": "",
+      "Message": "Type 'ImageryMetadataResourceSet' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ImageryMetadataResponse",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ImageryMetadataResponse",
+      "New": "",
+      "Message": "Type 'ImageryMetadataResponse' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ImageryProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ImageryProvider",
+      "New": "",
+      "Message": "Type 'ImageryProvider' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ImagerySet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ImagerySet",
+      "New": "",
+      "Message": "Type 'ImagerySet' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Instruction",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Instruction",
+      "New": "",
+      "Message": "Type 'Instruction' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ItineraryItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ItineraryItem",
+      "New": "",
+      "Message": "Type 'ItineraryItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Line",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Line",
+      "New": "",
+      "Message": "Type 'Line' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Location",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Location",
+      "New": "",
+      "Message": "Type 'Location' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "PinInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.PinInfo",
+      "New": "",
+      "Message": "Type 'PinInfo' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Pixel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Pixel",
+      "New": "",
+      "Message": "Type 'Pixel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "QueryParseValue",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.QueryParseValue",
+      "New": "",
+      "Message": "Type 'QueryParseValue' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Resource",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Resource",
+      "New": "",
+      "Message": "Type 'Resource' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ResourceSet",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.ResourceSet",
+      "New": "",
+      "Message": "Type 'ResourceSet' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Response",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Response",
+      "New": "",
+      "Message": "Type 'Response' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RoadShield",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RoadShield",
+      "New": "",
+      "Message": "Type 'RoadShield' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Route",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Route",
+      "New": "",
+      "Message": "Type 'Route' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteAttributes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteAttributes",
+      "New": "",
+      "Message": "Type 'RouteAttributes' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteAvoidance",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteAvoidance",
+      "New": "",
+      "Message": "Type 'RouteAvoidance' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteLeg",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteLeg",
+      "New": "",
+      "Message": "Type 'RouteLeg' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteOptimization",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteOptimization",
+      "New": "",
+      "Message": "Type 'RouteOptimization' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteOptions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteOptions",
+      "New": "",
+      "Message": "Type 'RouteOptions' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RoutePath",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RoutePath",
+      "New": "",
+      "Message": "Type 'RoutePath' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteRequest",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteRequest",
+      "New": "",
+      "Message": "Type 'RouteRequest' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RouteSubLeg",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.RouteSubLeg",
+      "New": "",
+      "Message": "Type 'RouteSubLeg' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "SeaLevelData",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.SeaLevelData",
+      "New": "",
+      "Message": "Type 'SeaLevelData' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "SearchRequest",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.SearchRequest",
+      "New": "",
+      "Message": "Type 'SearchRequest' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Shape",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Shape",
+      "New": "",
+      "Message": "Type 'Shape' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Shield",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Shield",
+      "New": "",
+      "Message": "Type 'Shield' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "StaticMapMetadata",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.StaticMapMetadata",
+      "New": "",
+      "Message": "Type 'StaticMapMetadata' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TrafficIncident",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TrafficIncident",
+      "New": "",
+      "Message": "Type 'TrafficIncident' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TransitLine",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TransitLine",
+      "New": "",
+      "Message": "Type 'TransitLine' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TravelMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TravelMode",
+      "New": "",
+      "Message": "Type 'TravelMode' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteAttributes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteAttributes",
+      "New": "",
+      "Message": "Type 'TruckRouteAttributes' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteAvoidance",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteAvoidance",
+      "New": "",
+      "Message": "Type 'TruckRouteAvoidance' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteBorderRestrictionType",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteBorderRestrictionType",
+      "New": "",
+      "Message": "Type 'TruckRouteBorderRestrictionType' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteBorderRestrictions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteBorderRestrictions",
+      "New": "",
+      "Message": "Type 'TruckRouteBorderRestrictions' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteOptimization",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteOptimization",
+      "New": "",
+      "Message": "Type 'TruckRouteOptimization' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteOptions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteOptions",
+      "New": "",
+      "Message": "Type 'TruckRouteOptions' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckRouteRequest",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckRouteRequest",
+      "New": "",
+      "Message": "Type 'TruckRouteRequest' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "TruckWaypoint",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.TruckWaypoint",
+      "New": "",
+      "Message": "Type 'TruckWaypoint' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "VehicleSpec",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.VehicleSpec",
+      "New": "",
+      "Message": "Type 'VehicleSpec' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Warning",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.Warning",
+      "New": "",
+      "Message": "Type 'Warning' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "WeightUnit",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Map.Bing.WeightUnit",
+      "New": "",
+      "Message": "Type 'WeightUnit' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RequestBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.RequestBase",
+      "New": "",
+      "Message": "Type 'RequestBase' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "RoutingCompletedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.RoutingCompletedEventArgs",
+      "New": "",
+      "Message": "Type 'RoutingCompletedEventArgs' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "SearchCompletedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SearchCompletedEventArgs",
+      "New": "",
+      "Message": "Type 'SearchCompletedEventArgs' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "SearchOptions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.SearchOptions",
+      "New": "",
+      "Message": "Type 'SearchOptions' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "ViaWaypoint",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.ViaWaypoint",
+      "New": "",
+      "Message": "Type 'ViaWaypoint' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadMap.dll",
+      "Type": "Waypoint",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.WinControls.UI.Waypoint",
+      "New": "",
+      "Message": "Type 'Waypoint' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HyperlinkEmailCategoryContent",
+      "Member": "AssignProperties",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AssignProperties' has been removed from 'HyperlinkEmailCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HyperlinkInDocumentCategoryContent",
+      "Member": "AssignProperties",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AssignProperties' has been removed from 'HyperlinkInDocumentCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HyperlinkWebPageCategoryContent",
+      "Member": "AssignProperties",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AssignProperties' has been removed from 'HyperlinkWebPageCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HyperlinkDialogCategoryContentBase",
+      "Member": "AssignProperties",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AssignProperties' has been removed from 'HyperlinkDialogCategoryContentBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HyperlinkDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'HyperlinkDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FillRenderer",
+      "Member": "RenderFill",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'RenderFill' has been removed from 'FillRenderer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FillRenderer",
+      "Member": "RenderFill",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'RenderFill' has been removed from 'FillRenderer'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NameBoxViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'NameBoxViewModel' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SheetSelectorTabItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SheetSelectorTabItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ColorHelper",
+      "Member": "ThemableToDrawingColor",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ThemableToDrawingColor' has been removed from 'ColorHelper'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UICommandExecutingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "New": "Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "Message": "Base type of 'UICommandExecutingEventArgs' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs' to 'Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CustomFilterDialogCommandParameter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'CustomFilterDialogCommandParameter' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FilteringPopupControl",
+      "Member": "SetDataContext",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SetDataContext' has been removed from 'FilteringPopupControl'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FilteringPopupConverterParameter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'FilteringPopupConverterParameter' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FilteringPopupTreeViewViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'FilteringPopupTreeViewViewModel' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FilteringPopupTreeViewViewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FilteringPopupTreeViewViewModel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FilteringPopupViewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FilteringPopupViewModel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NoteControlViewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'NoteControlViewModel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintPreviewViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'PrintPreviewViewModel' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectAllItem",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'SelectAllItem' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetColorPalette",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SpreadsheetColorPalette' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetColorPalette",
+      "Member": "GetColorFromThemableColor",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetColorFromThemableColor' has been removed from 'SpreadsheetColorPalette'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetStylesGalleryElement",
+      "Member": "AddGroupItem",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AddGroupItem' has been removed from 'SpreadsheetStylesGalleryElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleGalleryContentItem",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'StyleGalleryContentItem' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetText2",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetText2' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetBackground2",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetBackground2' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetAccent1",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetAccent1' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetAccent2",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetAccent2' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetAccent3",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetAccent3' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetAccent4",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetAccent4' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetAccent5",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetAccent5' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeColorSchemeColors",
+      "Member": "GetAccent6",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetAccent6' has been removed from 'ThemeColorSchemeColors'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeFontSchemeFonts",
+      "Member": "GetNameFromScheme",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetNameFromScheme' has been removed from 'ThemeFontSchemeFonts'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeFontSchemeFonts",
+      "Member": "GetMajorFromScheme",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetMajorFromScheme' has been removed from 'ThemeFontSchemeFonts'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ThemeFontSchemeFonts",
+      "Member": "GetMinorFromScheme",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetMinorFromScheme' has been removed from 'ThemeFontSchemeFonts'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CustomSortList",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'CustomSortList' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "AccountingCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'AccountingCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "AlignmentTabContextForStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'AlignmentTabContextForStyle' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "BorderSelector",
+      "Member": "ToggleBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ToggleBorder' has been removed from 'BorderSelector'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "BorderStyleSelector",
+      "Member": "CellBorderStyleToLine",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CellBorderStyleToLine' has been removed from 'BorderStyleSelector'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "BorderTabContextForStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'BorderTabContextForStyle' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CategoryContentBase",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'CategoryContentBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CreateNewThemeColorsDialogContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Windows.Documents.Spreadsheet.Theming.ThemeColorScheme>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Documents.Spreadsheet.Theming.ThemeColorScheme>",
+      "Message": "Base type of 'CreateNewThemeColorsDialogContext' changed from 'Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Windows.Documents.Spreadsheet.Theming.ThemeColorScheme>' to 'Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Documents.Spreadsheet.Theming.ThemeColorScheme>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CreateNewThemeColorsDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'CreateNewThemeColorsDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CreateNewThemeFontsDialogContext",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Windows.Documents.Spreadsheet.Theming.ThemeFontScheme>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Documents.Spreadsheet.Theming.ThemeFontScheme>",
+      "Message": "Base type of 'CreateNewThemeFontsDialogContext' changed from 'Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Windows.Documents.Spreadsheet.Theming.ThemeFontScheme>' to 'Telerik.WinForms.Controls.Spreadsheet.Dialogs.CreateNewThemeItemDialogContextBase<Telerik.Documents.Spreadsheet.Theming.ThemeFontScheme>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CreateNewThemeFontsDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'CreateNewThemeFontsDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CreateNewThemeItemDialogContextBase&lt;T&gt;",
+      "Member": "T",
+      "MemberKind": "TypeParameter",
+      "ChangeKind": "TypeParameterConstraintTightened",
+      "Old": "",
+      "New": "Telerik.Documents.Spreadsheet.Core.NamedObjectBase",
+      "Message": "A 'TypeParameterConstraintTightened' change was detected for 'T' on 'CreateNewThemeItemDialogContextBase&lt;T&gt;'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CreateUpdateSpreadsheetNameDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'CreateUpdateSpreadsheetNameDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CurrencyCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'CurrencyCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CustomCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'CustomCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "DataValidationDialogContext",
+      "Member": "CopyPropertiesToContext",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CopyPropertiesToContext' has been removed from 'DataValidationDialogContext'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "DateCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'DateCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "DialogViewModelBase&lt;T&gt;",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'DialogViewModelBase&lt;T&gt;' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FillEffectsDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FillEffectsDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FillTabContextForStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FillTabContextForStyle' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FontTabContextForStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FontTabContextForStyle' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FormatCellsDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FormatCellsDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FormatFontDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FormatFontDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FractionCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'FractionCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "GeneralCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'GeneralCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HeaderFooterDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'HeaderFooterDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HeaderFooterDialogTabContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'HeaderFooterDialogTabContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HeaderFooterDialogTabViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'HeaderFooterDialogTabViewModel' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HeaderFooterDialogTabViewModel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'HeaderFooterDialogTabViewModel' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "HeaderFooterTemplate",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'HeaderFooterTemplate' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IFontPropertiesEditor",
+      "Member": "TryGetFontFamily",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryGetFontFamily' has been removed from 'IFontPropertiesEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IFontPropertiesEditor",
+      "Member": "TryGetForeColor",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryGetForeColor' has been removed from 'IFontPropertiesEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IFontPropertiesEditor",
+      "Member": "TryGetUnderlineType",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryGetUnderlineType' has been removed from 'IFontPropertiesEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IFontPropertiesEditor",
+      "Member": "ApplyFontFamily",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ApplyFontFamily' has been removed from 'IFontPropertiesEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IFontPropertiesEditor",
+      "Member": "ApplyForeColor",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ApplyForeColor' has been removed from 'IFontPropertiesEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IFontPropertiesEditor",
+      "Member": "ApplyUnderlineType",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ApplyUnderlineType' has been removed from 'IFontPropertiesEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "Line",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'Line' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NumberCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'NumberCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NumberTabContextForStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'NumberTabContextForStyle' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PageSetupDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'PageSetupDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PercentageCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'PercentageCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ProtectDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ProtectDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ProtectDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ProtectDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ProtectDialogOption",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'ProtectDialogOption' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ProtectionTabContextForStyle",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'ProtectionTabContextForStyle' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ScientificCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'ScientificCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SearchLocationName&lt;T&gt;",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'SearchLocationName&lt;T&gt;' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SortConditionViewModel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'SortConditionViewModel' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SortingDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SortingDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SortingDialogContext",
+      "Member": "ApplySortConditions",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ApplySortConditions' has been removed from 'SortingDialogContext'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpecialCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'SpecialCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetNameView",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SpreadsheetNameView' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'StyleDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "StyleDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'StyleDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "TextCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'TextCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "TimeCategoryContent",
+      "Member": "TryApplyFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TryApplyFormat' has been removed from 'TimeCategoryContent'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "TopFilterDialogContext",
+      "Member": "ApplyFilter",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ApplyFilter' has been removed from 'TopFilterDialogContext'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UnprotectDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'UnprotectDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UnprotectDialogContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'UnprotectDialogContext' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FontFamilyInfo",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'FontFamilyInfo' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FontFamilyInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'FontFamilyInfo' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FontsProvider",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'FontsProvider' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "FontsProvider",
+      "Member": "CreateFontFamilyInfo",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CreateFontFamilyInfo' has been removed from 'FontsProvider'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IRadSheetEditor",
+      "Member": "Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor",
+      "MemberKind": "Interface",
+      "ChangeKind": "InterfaceRemoved",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor",
+      "New": "",
+      "Message": "Interface 'Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor' removed from 'IRadSheetEditor'. Update code that casts to this interface."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ChartModelToImageConverter",
+      "Member": "GetImageFromFloatingChartShape",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetImageFromFloatingChartShape' has been removed from 'ChartModelToImageConverter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UILayer",
+      "Member": "Telerik.Windows.Documents.Spreadsheet.Core.INamedObject",
+      "MemberKind": "Interface",
+      "ChangeKind": "InterfaceRemoved",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.INamedObject",
+      "New": "",
+      "Message": "Interface 'Telerik.Windows.Documents.Spreadsheet.Core.INamedObject' removed from 'UILayer'. Update code that casts to this interface."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UILayerContainerManager",
+      "Member": "GetUIElementsForViewportPane",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetUIElementsForViewportPane' has been removed from 'UILayerContainerManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UILayerContainerManager",
+      "Member": "Add",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Add' has been removed from 'UILayerContainerManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UILayerContainerManager",
+      "Member": "Update",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Update' has been removed from 'UILayerContainerManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UILayerStack&lt;T&gt;",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NamedObjectList<T0>",
+      "New": "Telerik.Documents.Spreadsheet.Core.NamedObjectList<T0>",
+      "Message": "Base type of 'UILayerStack&lt;T&gt;' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NamedObjectList<T0>' to 'Telerik.Documents.Spreadsheet.Core.NamedObjectList<T0>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintManager",
+      "Member": "Print",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Print' has been removed from 'PrintManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintManager",
+      "Member": "Print",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Print' has been removed from 'PrintManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintManager",
+      "Member": "Print",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Print' has been removed from 'PrintManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintManager",
+      "Member": "Print",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Print' has been removed from 'PrintManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintManager",
+      "Member": "Print",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Print' has been removed from 'PrintManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintManager",
+      "Member": "Print",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Print' has been removed from 'PrintManager'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.FormatProviders.ExportWhatSettings",
+      "New": "Telerik.Documents.Spreadsheet.FormatProviders.ExportWhatSettings",
+      "Message": "Base type of 'PrintWhatSettings' changed from 'Telerik.Windows.Documents.Spreadsheet.FormatProviders.ExportWhatSettings' to 'Telerik.Documents.Spreadsheet.FormatProviders.ExportWhatSettings'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PrintWhatSettings",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'PrintWhatSettings' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadSheetEditorBase",
+      "Member": "Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor",
+      "MemberKind": "Interface",
+      "ChangeKind": "InterfaceRemoved",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor",
+      "New": "",
+      "Message": "Interface 'Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor' removed from 'RadSheetEditorBase'. Update code that casts to this interface."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadSheetEditorBase",
+      "Member": "Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor.get_Sheet",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor.get_Sheet' has been removed from 'RadSheetEditorBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadSheetEditorBase",
+      "Member": "Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor.set_Sheet",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Telerik.Windows.Documents.Spreadsheet.Model.ISheetEditor.set_Sheet' has been removed from 'RadSheetEditorBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadSheetEditorBase&lt;T&gt;",
+      "Member": "T",
+      "MemberKind": "TypeParameter",
+      "ChangeKind": "TypeParameterConstraintTightened",
+      "Old": "",
+      "New": "Telerik.Documents.Spreadsheet.Model.Sheet",
+      "Message": "A 'TypeParameterConstraintTightened' change was detected for 'T' on 'RadSheetEditorBase&lt;T&gt;'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UIUpdateContext",
+      "Member": "Translate",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Translate' has been removed from 'UIUpdateContext'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "UIUpdateContext",
+      "Member": "Translate",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Translate' has been removed from 'UIUpdateContext'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellPosition",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Model.CellIndexBase",
+      "New": "Telerik.Documents.Spreadsheet.Model.CellIndexBase",
+      "Message": "Base type of 'CellPosition' changed from 'Telerik.Windows.Documents.Spreadsheet.Model.CellIndexBase' to 'Telerik.Documents.Spreadsheet.Model.CellIndexBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellPosition",
+      "Member": "MoveToIndex",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MoveToIndex' has been removed from 'CellPosition'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellPositionValidator",
+      "Member": "EnsureValidCellPosition",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'EnsureValidCellPosition' has been removed from 'CellPositionValidator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellPositionValidator",
+      "Member": "ExpandRangeRespectingMergedCells",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ExpandRangeRespectingMergedCells' has been removed from 'CellPositionValidator'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellValueInputManager",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "New": "Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase",
+      "Message": "Base type of 'CellValueInputManager' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.NotifyPropertyChangedBase' to 'Telerik.Documents.Spreadsheet.Core.NotifyPropertyChangedBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "UpdateToViewWithTopLeftCellIndex",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'UpdateToViewWithTopLeftCellIndex' has been removed from 'IRadWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "BringIntoView",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'BringIntoView' has been removed from 'IRadWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "ShowDropMarker",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ShowDropMarker' has been removed from 'IRadWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "IRadWorksheetEditorPresenter",
+      "Member": "MoveDropMarker",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MoveDropMarker' has been removed from 'IRadWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "BoxBasedUILayer&lt;T&gt;",
+      "Member": "T",
+      "MemberKind": "TypeParameter",
+      "ChangeKind": "TypeParameterConstraintTightened",
+      "Old": "",
+      "New": "Telerik.Documents.Spreadsheet.Layout.LayoutBox",
+      "Message": "A 'TypeParameterConstraintTightened' change was detected for 'T' on 'BoxBasedUILayer&lt;T&gt;'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "CellBasedUILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Windows.Documents.Spreadsheet.Layout.CellLayoutBox>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Documents.Spreadsheet.Layout.CellLayoutBox>",
+      "Message": "Base type of 'CellBasedUILayer' changed from 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Windows.Documents.Spreadsheet.Layout.CellLayoutBox>' to 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Documents.Spreadsheet.Layout.CellLayoutBox>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ColumnBasedUILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Windows.Documents.Spreadsheet.Layout.ColumnLayoutBox>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Documents.Spreadsheet.Layout.ColumnLayoutBox>",
+      "Message": "Base type of 'ColumnBasedUILayer' changed from 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Windows.Documents.Spreadsheet.Layout.ColumnLayoutBox>' to 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Documents.Spreadsheet.Layout.ColumnLayoutBox>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RowBasedUILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Windows.Documents.Spreadsheet.Layout.RowLayoutBox>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Documents.Spreadsheet.Layout.RowLayoutBox>",
+      "Message": "Base type of 'RowBasedUILayer' changed from 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Windows.Documents.Spreadsheet.Layout.RowLayoutBox>' to 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.BoxBasedUILayer<Telerik.Documents.Spreadsheet.Layout.RowLayoutBox>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "ShapesUILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.ShapesUILayerBase<System.Collections.Generic.IEnumerable<Telerik.Windows.Documents.Spreadsheet.Model.Shapes.FloatingShapeBase>>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.ShapesUILayerBase<System.Collections.Generic.IEnumerable<Telerik.Documents.Spreadsheet.Model.Shapes.FloatingShapeBase>>",
+      "Message": "Base type of 'ShapesUILayer' changed from 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.ShapesUILayerBase<System.Collections.Generic.IEnumerable<Telerik.Windows.Documents.Spreadsheet.Model.Shapes.FloatingShapeBase>>' to 'Telerik.WinForms.Controls.Spreadsheet.Worksheets.Layers.ShapesUILayerBase<System.Collections.Generic.IEnumerable<Telerik.Documents.Spreadsheet.Model.Shapes.FloatingShapeBase>>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetVisibleCellBox",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetVisibleCellBox' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetActualBoundingRectangleByContentAlignment",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetActualBoundingRectangleByContentAlignment' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetHyperlinkInfo",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetHyperlinkInfo' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetHyperlinkArea",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetHyperlinkArea' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "AddHyperlinkArea",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'AddHyperlinkArea' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetCellClipping",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetCellClipping' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetCellContentSize",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetCellContentSize' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "CalculateIndent",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CalculateIndent' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetHorizontalAlignment",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetHorizontalAlignment' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetVerticalAlignment",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetVerticalAlignment' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetFill",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetFill' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetLeftBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetLeftBorder' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetTopBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetTopBorder' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetRightBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetRightBorder' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetBottomBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetBottomBorder' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetDiagonalUpBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetDiagonalUpBorder' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetDiagonalDownBorder",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetDiagonalDownBorder' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetCellValue",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetCellValue' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetCellFormat",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetCellFormat' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetFontProperties",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetFontProperties' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetIsWrapped",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetIsWrapped' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetIndentPropertyValue",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetIndentPropertyValue' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetPreviousNextNonEmptyNonMergedCells",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetPreviousNextNonEmptyNonMergedCells' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "WorksheetUIUpdateContextBase",
+      "Member": "GetDataValidationRule",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetDataValidationRule' has been removed from 'WorksheetUIUpdateContextBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PointerHandlersController",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Core.Input.PointerHandlers.PointerHandlersControllerBase",
+      "New": "Telerik.Documents.Core.Input.PointerHandlers.PointerHandlersControllerBase",
+      "Message": "Base type of 'PointerHandlersController' changed from 'Telerik.Windows.Documents.Core.Input.PointerHandlers.PointerHandlersControllerBase' to 'Telerik.Documents.Core.Input.PointerHandlers.PointerHandlersControllerBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SpreadsheetHyperlinkClickedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'SpreadsheetHyperlinkClickedEventArgs' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NormalWorksheetEditorPresenter",
+      "Member": "ShowDropMarker",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ShowDropMarker' has been removed from 'NormalWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NormalWorksheetEditorPresenter",
+      "Member": "MoveDropMarker",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MoveDropMarker' has been removed from 'NormalWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NormalWorksheetEditorPresenter",
+      "Member": "BringIntoView",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'BringIntoView' has been removed from 'NormalWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "NormalWorksheetEditorPresenter",
+      "Member": "UpdateToViewWithTopLeftCellIndex",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'UpdateToViewWithTopLeftCellIndex' has been removed from 'NormalWorksheetEditorPresenter'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "PositionChangingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "New": "Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "Message": "Base type of 'PositionChangingEventArgs' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs' to 'Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.WinForms.Controls.Spreadsheet.RadSheetEditorBase<Telerik.Windows.Documents.Spreadsheet.Model.Worksheet>",
+      "New": "Telerik.WinForms.Controls.Spreadsheet.RadSheetEditorBase<Telerik.Documents.Spreadsheet.Model.Worksheet>",
+      "Message": "Base type of 'RadWorksheetEditor' changed from 'Telerik.WinForms.Controls.Spreadsheet.RadSheetEditorBase<Telerik.Windows.Documents.Spreadsheet.Model.Worksheet>' to 'Telerik.WinForms.Controls.Spreadsheet.RadSheetEditorBase<Telerik.Documents.Spreadsheet.Model.Worksheet>'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'RadWorksheetEditor' has been removed."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "BringIntoView",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'BringIntoView' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "UpdateToViewWithTopLeftCellIndex",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'UpdateToViewWithTopLeftCellIndex' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "FreezePanes",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'FreezePanes' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "OpenHyperlink",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'OpenHyperlink' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "Paste",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Paste' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "Clear",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Clear' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditor",
+      "Member": "GetCellLayoutBox",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'GetCellLayoutBox' has been removed from 'RadWorksheetEditor'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "BringIntoView",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'BringIntoView' has been removed from 'RadWorksheetEditorPresenterBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "UpdateToViewWithTopLeftCellIndex",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'UpdateToViewWithTopLeftCellIndex' has been removed from 'RadWorksheetEditorPresenterBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "ShowDropMarker",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ShowDropMarker' has been removed from 'RadWorksheetEditorPresenterBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "RadWorksheetEditorPresenterBase",
+      "Member": "MoveDropMarker",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MoveDropMarker' has been removed from 'RadWorksheetEditorPresenterBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'Selection'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'Selection'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "Selection",
+      "Member": "RestoreSelectionState",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'RestoreSelectionState' has been removed from 'Selection'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionBase",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'SelectionBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionBase",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'SelectionBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionBase",
+      "Member": "Select",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Select' has been removed from 'SelectionBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionBase",
+      "Member": "ContainsIndex",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ContainsIndex' has been removed from 'SelectionBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionBase",
+      "Member": "ContainsRange",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ContainsRange' has been removed from 'SelectionBase'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionChangingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "New": "Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "Message": "Base type of 'SelectionChangingEventArgs' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs' to 'Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RadSpreadsheet.dll",
+      "Type": "SelectionRangeChangingEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "New": "Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs",
+      "Message": "Base type of 'SelectionRangeChangingEventArgs' changed from 'Telerik.Windows.Documents.Spreadsheet.Core.RadCancelEventArgs' to 'Telerik.Documents.Spreadsheet.Core.RadCancelEventArgs'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatMessageStatusElement",
+      "Member": "ReplyButton",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ReplyButton' has been removed from 'ChatMessageStatusElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatMessageStatusElement",
+      "Member": "CopyButton",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CopyButton' has been removed from 'ChatMessageStatusElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatMessageStatusElement",
+      "Member": "ReplyClicked",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ReplyClicked' has been removed from 'ChatMessageStatusElement'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "ChatMessageStatusElement",
+      "Member": "CopyClicked",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'CopyClicked' has been removed from 'ChatMessageStatusElement'."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'CellStyleInfo' has been removed."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "CellStyleInfo",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'CellStyleInfo' has been removed."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PageExportedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'PageExportedEventArgs' has been removed."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PdfEditor",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "BaseTypeChanged",
+      "Old": "Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditor",
+      "New": "Telerik.Documents.Fixed.Model.Editing.FixedContentEditor",
+      "Message": "Base type of 'PdfEditor' changed from 'Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditor' to 'Telerik.Documents.Fixed.Model.Editing.FixedContentEditor'."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PdfEditor",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'PdfEditor' has been removed."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "PdfExportingEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'PdfExportingEventArgs' has been removed."
+    },
+    {
+      "Assembly": "TelerikExport.dll",
+      "Type": "WorkbookCreatedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "A constructor of 'WorkbookCreatedEventArgs' has been removed."
+    }
+  ]
+}

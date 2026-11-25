@@ -1,0 +1,566 @@
+{
+  "fromVersion": "2018.1.220",
+  "toVersion": "2018.2.515",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AxisModel",
+      "Member": "FirstTick",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the BottomOrLeftTick property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "AxisModel",
+      "Member": "LastTick",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the TopOrRightTick property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "PieDataPoint",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Label and LegendTitle properties instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "FunnelRenderer",
+      "Member": "View",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Area property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.ChartView.dll",
+      "Type": "PieRenderer",
+      "Member": "View",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Area property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(string, Rectangle, Font, Color, ContentAlignment, StringFormat, Orientation, bool)",
+      "New": "",
+      "Message": "Use the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(string, RectangleF, Font, Color, ContentAlignment, StringFormat, Orientation, bool)",
+      "New": "",
+      "Message": "Use the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(string, Rectangle, Font, Color, ContentAlignment, StringFormat, Orientation, bool, CharacterRange[], Color)",
+      "New": "",
+      "Message": "Use the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(string, RectangleF, Font, Color, ContentAlignment, StringFormat, Orientation, bool, CharacterRange[], Color)",
+      "New": "",
+      "Message": "Use the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(string, Rectangle, Font, Color, ContentAlignment, StringFormat, ShadowSettings, TextRenderingHint, Orientation, bool, CharacterRange[], Color)",
+      "New": "",
+      "Message": "Use the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.dll",
+      "Type": "RadGdiGraphics",
+      "Member": "DrawString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(string, RectangleF, Font, Color, ContentAlignment, StringFormat, ShadowSettings, TextRenderingHint, Orientation, bool, CharacterRange[], Color)",
+      "New": "",
+      "Message": "Use the overload without ContentAlignment parameter. ContentAlignment should be provided through the StringFormat parameter."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridBrowseEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBrowseEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridBrowseEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBrowseEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridBrowseEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadBrowseEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridColorPickerElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadColorPickerEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridColorPickerElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadColorPickerEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridColorPickerElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadColorPickerEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridSpinEditorElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadSpinEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridSpinEditorElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadSpinEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridSpinEditorElement",
+      "Member": "ThemeEffectiveType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use RadSpinEditorElement instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridTableElement",
+      "Member": "ShowTranslucentSelectionRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadGridView no longer shows a selection rectangle. Instead the selection is performed directly on rows/cells."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridTableElement",
+      "Member": "ShowTranslucentSelectionRectangleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadGridView no longer shows a selection rectangle. Instead the selection is performed directly on rows/cells."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "GridViewColumnGroupRow",
+      "Member": "Columns",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ColumnNames collection instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "RadGridViewElement",
+      "Member": "SelectionRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "RadGridView no longer shows a selection rectangle. Instead the selection is performed directly on rows/cells."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "AdomdDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "AdomdDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "DataProviderBase",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "DataProviderBase",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "IDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "IDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "LocalDataSourceProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "LocalDataSourceProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "StringFormatSelector",
+      "Member": "SelectStringFormat",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, PropertyAggregateDescriptionBase)",
+      "New": "",
+      "Message": "Use SelectStringFormat method."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "GenericDescriptionCollection<T>",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use Collection<T> instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "GenericDescriptionCollection<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use Collection<T> instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "QueryableDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "QueryableDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "XmlaDataProvider",
+      "Member": "GetAggregateFunctionsForAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "XmlaDataProvider",
+      "Member": "SetAggregateFunctionToAggregateDescription",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Not used."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "RadPivotGrid",
+      "Member": "TableLayoutState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the LayoutState property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "RadPivotGridElement",
+      "Member": "TableLayoutState",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the LayoutState property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "PivotTableLayoutState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use the PivotLayoutState type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "PivotTableLayoutState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the PivotLayoutState type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "PivotTableLayoutState",
+      "Member": "Collapsed",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the PivotLayoutState type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "PivotTableLayoutState",
+      "Member": "RowHeaderSizes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the PivotLayoutState type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.PivotGrid.dll",
+      "Type": "PivotTableLayoutState",
+      "Member": "Sizes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the PivotLayoutState type instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "CalendarStatusElement",
+      "Member": "LableFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the LabelFormat property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "CalendarView",
+      "Member": "AllowToolTips",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ShowItemToolTips property instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "PrintDialogsStringId",
+      "Member": "GridSettingsButtonFont",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "All font buttons on the PrintSettingsDialog are replaced by browse editors."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "PrintDialogsStringId",
+      "Member": "SchedulerSettingsButtonFont",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "All font buttons on the PrintSettingsDialog are replaced by browse editors."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "PrintDialogsStringId",
+      "Member": "SettingDialogButtonFont",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "All font buttons on the PrintSettingsDialog are replaced by browse editors."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadCalendar",
+      "Member": "AllowToolTips",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the ShowItemToolTips property instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadMaskedEditBox",
+      "Member": "PlaceHolder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use PromptChar instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadWaitingBar",
+      "Member": "Indicators",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use WaitingIndicators instead. "
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadWaitingBarElement",
+      "Member": "Indicators",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use WaitingIndicators instead. "
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "WaitingBarContentElement",
+      "Member": "Indicators",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use WaitingIndicators instead. "
+    }
+  ]
+}

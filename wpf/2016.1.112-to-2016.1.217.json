@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2016.1.112",
+  "toVersion": "2016.1.217",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "FixedPagePresenter",
+      "Member": "IsLayerSupported",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'IsLayerSupported' removed from 'FixedPagePresenter'. Check the updated API for a replacement."
+    }
+  ]
+}

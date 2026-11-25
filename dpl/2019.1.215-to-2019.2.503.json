@@ -1,0 +1,146 @@
+{
+  "fromVersion": "2019.1.215",
+  "toVersion": "2019.2.503",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "AreaSeries",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "AreaSeriesGroup",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesGroup class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BarSeries",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "BarSeriesGroup",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesGroup class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "CategoryAxis",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent Axis class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "DateAxis",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent Axis class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "LineSeries",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "LineSeriesGroup",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesGroup class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "PieSeries",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "PieSeriesGroup",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent SeriesGroup class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "SeriesBase",
+      "Member": "Categories",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Categories property of the CategorySeriesBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "SeriesBase",
+      "Member": "Values",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Values property of the CategorySeriesBase class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "ValueAxis",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the Clone() method in the parent Axis class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.dll",
+      "Type": "PageLayoutHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IFixedPage)",
+      "New": "",
+      "Message": "The PageLayoutHelper class is now static."
+    }
+  ]
+}

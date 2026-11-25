@@ -1,0 +1,5356 @@
+{
+  "fromVersion": "2011.2.712",
+  "toVersion": "2011.2.920",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTreeMap",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadTreeMap'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadTreeMap",
+      "Member": "Rebind",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Rebind' removed from 'RadTreeMap'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GroupDefinition",
+      "Member": "LayoutStrategy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LayoutStrategy' removed from 'GroupDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GroupDefinition",
+      "Member": "LayoutStrategyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LayoutStrategyProperty' removed from 'GroupDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GroupDefinition",
+      "Member": "Mappings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Mappings' removed from 'GroupDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GroupDefinition",
+      "Member": "MappingsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MappingsProperty' removed from 'GroupDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "GroupDefinition",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' removed from 'GroupDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TypeDefinition",
+      "Member": "LayoutStrategy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LayoutStrategy' removed from 'TypeDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TypeDefinition",
+      "Member": "LayoutStrategyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LayoutStrategyProperty' removed from 'TypeDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TypeDefinition",
+      "Member": "Mappings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Mappings' removed from 'TypeDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TypeDefinition",
+      "Member": "MappingsProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MappingsProperty' removed from 'TypeDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "TypeDefinition",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' removed from 'TypeDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "FindChildByType<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'FindChildByType<T>' removed from 'DependencyObjectExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "DependencyObjectExtensions",
+      "Member": "GetVisualParent<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The method 'GetVisualParent<T>' removed from 'DependencyObjectExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "UIElementExtensions",
+      "Member": "ChildrenOfType<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ChildrenOfType<T>' removed from 'UIElementExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "UIElementExtensions",
+      "Member": "IsAncestorOf",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, DependencyObject)",
+      "New": "",
+      "Message": "The method 'IsAncestorOf' removed from 'UIElementExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "UIElementExtensions",
+      "Member": "ParentOfType<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ParentOfType<T>' removed from 'UIElementExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FilterEditorFactory",
+      "Member": "IsCoreFrameworkElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'IsCoreFrameworkElement' removed from 'FilterEditorFactory'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "DialogParameters",
+      "Member": "Equals",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "Override 'Equals' removed from 'DialogParameters'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "DialogParameters",
+      "Member": "GetHashCode",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Override 'GetHashCode' removed from 'DialogParameters'. Default base-class implementation will be used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadConfirm",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadConfirm'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadPrompt",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadPrompt'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindow",
+      "Member": "IsActiveWindow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsActiveWindow' removed from 'RadWindow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Navigation.dll",
+      "Type": "RadWindow",
+      "Member": "IsActiveWindowProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsActiveWindowProperty' removed from 'RadWindow'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RibbonView.dll",
+      "Type": "RadRibbonView",
+      "Member": "PropagateItemDataContextToContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PropagateItemDataContextToContent' removed from 'RadRibbonView'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "BottomPageMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BottomPageMargin' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "BottomPageMarginBackgroundName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BottomPageMarginBackgroundName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "BottomSectionMarginThumbName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BottomSectionMarginThumbName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "HorizontalColumnResizeThumbsContainerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalColumnResizeThumbsContainerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "HorizontalMarksContainerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalMarksContainerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "HorizontalRulerBackgroundName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalRulerBackgroundName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "HorizontalRulerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalRulerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "HorizontalRulerTranslateName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalRulerTranslateName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "LeftPageMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftPageMargin' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "LeftPageMarginBackgroundName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LeftPageMarginBackgroundName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "LeftParagraphIndentMarkerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LeftParagraphIndentMarkerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "LeftParagraphIndentThumbName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LeftParagraphIndentThumbName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "LeftSectionMarginThumbName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LeftSectionMarginThumbName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "MainGridName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MainGridName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "MarkLineName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MarkLineName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "MeasurementUnit",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MeasurementUnit' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "RightPageMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RightPageMargin' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "RightPagrMarginBackgroundName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RightPagrMarginBackgroundName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "RightParagraphIndentMarkerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RightParagraphIndentMarkerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "RightParagraphIndentThumbName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RightParagraphIndentThumbName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "RightSectionMarginThumbName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RightSectionMarginThumbName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "TopLeftCornerRectangle",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TopLeftCornerRectangle' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "TopPageMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TopPageMargin' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "TopPageMarginBackgroundName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TopPageMarginBackgroundName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "TopSectionMarginThumbName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TopSectionMarginThumbName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "VerticalMarksContainerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalMarksContainerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "VerticalRowResizeThumbsContainerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalRowResizeThumbsContainerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "VerticalRulerBackgroundName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalRulerBackgroundName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "VerticalRulerHidden",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VerticalRulerHidden' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "VerticalRulerName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalRulerName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "DocumentRuler",
+      "Member": "VerticalRulerTranslateName",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalRulerTranslateName' removed from 'DocumentRuler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.RichTextBoxUI.dll",
+      "Type": "ImageMiniToolBar",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'ImageMiniToolBar'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InvertedBooleanConverter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'InvertedBooleanConverter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": "Convert",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'Convert' removed from 'InvertedBooleanConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Scheduler.dll",
+      "Type": "InvertedBooleanConverter",
+      "Member": "ConvertBack",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Type, Object, CultureInfo)",
+      "New": "",
+      "Message": "The method 'ConvertBack' removed from 'InvertedBooleanConverter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ICategory",
+      "Member": "CategoryBrush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CategoryBrush' removed from 'ICategory'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "Close",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Close' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "Closed",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Closed' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "Content",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Content' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "DataContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataContext' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "ScheduleView",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ScheduleView' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "Show",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean)",
+      "New": "",
+      "Message": "The method 'Show' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHost",
+      "Member": "Style",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Style' removed from 'ISchedulerDialogHost'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ISchedulerDialogHostFactory",
+      "Member": "CreateNew",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ScheduleViewBase, DialogType)",
+      "New": "",
+      "Message": "The method 'CreateNew' removed from 'ISchedulerDialogHostFactory'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ITimeMarker",
+      "Member": "TimeMarkerBrush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TimeMarkerBrush' removed from 'ITimeMarker'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'OccurrencesIterator' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "Current",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Current' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "CurrentIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentIndex' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "Dispose",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Dispose' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "MaxIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MaxIndex' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "MinIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinIndex' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "MoveNext",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MoveNext' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "MovePrev",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MovePrev' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "MoveToFirstOccurrence",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MoveToFirstOccurrence' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "MoveToLastOfOccurrence",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MoveToLastOfOccurrence' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "OccurrencesIterator",
+      "Member": "Reset",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Reset' removed from 'OccurrencesIterator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentViewManager",
+      "Member": "ElementPool",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ElementPool' removed from 'DocumentViewManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditorPresenter",
+      "Member": "RecreatePagesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RecreatePagesUI' removed from 'IDocumentEditorPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnnotationMarkerLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'AnnotationMarkerLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnnotationMarkerLayoutBox",
+      "Member": "CurrentUIElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentUIElement' removed from 'AnnotationMarkerLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnnotationMarkerLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'AnnotationMarkerLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnnotationMarkerLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'AnnotationMarkerLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "InvalidateContentFragmentation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvalidateContentFragmentation' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'DocumentLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "GetAssociatedPooledUIElementProvider",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'GetAssociatedPooledUIElementProvider' removed from 'ExtensionMethods'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "GetIsAddedToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'GetIsAddedToUI' removed from 'ExtensionMethods'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "GetIsUIElementRemoved",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'GetIsUIElementRemoved' removed from 'ExtensionMethods'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "SetAssociatedPooledUIElementProvider",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, IPooledUIElementProvider)",
+      "New": "",
+      "Message": "The method 'SetAssociatedPooledUIElementProvider' removed from 'ExtensionMethods'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "SetIsAddedToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsAddedToUI' removed from 'ExtensionMethods'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ExtensionMethods",
+      "Member": "SetIsUIElementRemoved",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsUIElementRemoved' removed from 'ExtensionMethods'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBlockLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'FloatingBlockLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBlockLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'FloatingBlockLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBlockLayoutBox",
+      "Member": "GetUIElementRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElementRectangle' removed from 'FloatingBlockLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBlockLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'FloatingBlockLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutHandler",
+      "Member": "InvokeLayoutCallback",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutCallback)",
+      "New": "",
+      "Message": "The method 'InvokeLayoutCallback' removed from 'ILayoutHandler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutHandler",
+      "Member": "LayoutManager",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LayoutManager' removed from 'ILayoutHandler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "AddToSizeChangedChain",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SizeChangedInfo)",
+      "New": "",
+      "Message": "The method 'AddToSizeChangedChain' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "ArrangeQueue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ArrangeQueue' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "ClearAllLayoutRequests",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearAllLayoutRequests' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "DecrementLayoutCalls",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DecrementLayoutCalls' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "EnterArrange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'EnterArrange' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "EnterMeasure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'EnterMeasure' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "ExitArrange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ExitArrange' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "ExitMeasure",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ExitMeasure' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "IncrementLayoutCalls",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'IncrementLayoutCalls' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "InvokeUpdateLayoutAsync",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InvokeUpdateLayoutAsync' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "IsUpdating",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUpdating' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "LayoutEvents",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LayoutEvents' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "MeasureQueue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MeasureQueue' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "RemoveElementFromQueues",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutElement)",
+      "New": "",
+      "Message": "The method 'RemoveElementFromQueues' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ILayoutManager",
+      "Member": "UpdateLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateLayout' removed from 'ILayoutManager'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'ImageLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "CurrentUIElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentUIElement' removed from 'ImageLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'ImageLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "GetUIElementRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElementRectangle' removed from 'ImageLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'ImageLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "InlineLayoutBox",
+      "Member": "CurrentUIElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentUIElement' removed from 'InlineLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "AssociatedPooledUIElementProviderProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AssociatedPooledUIElementProviderProperty' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "GetAssociatedPooledUIElementProvider",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'GetAssociatedPooledUIElementProvider' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "GetIsAddedToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'GetIsAddedToUI' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "GetIsUIElementRemoved",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'GetIsUIElementRemoved' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "GetUIElementRectangle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElementRectangle' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "IsAddedToUI",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsAddedToUI' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "IsUIElementCreated",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUIElementCreated' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "IsUIElementRemovedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsUIElementRemovedProperty' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "IsUIElementVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUIElementVisible' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "MarkAsRemovedFromLayoutTree",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'MarkAsRemovedFromLayoutTree' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "ReleaseUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'ReleaseUIElement' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "SetAssociatedPooledUIElementProvider",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, IPooledUIElementProvider)",
+      "New": "",
+      "Message": "The method 'SetAssociatedPooledUIElementProvider' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "SetIsAddedToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsAddedToUI' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "SetIsUIElementRemoved",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Boolean)",
+      "New": "",
+      "Message": "The method 'SetIsUIElementRemoved' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "SetupUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'SetupUIElement' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutBox",
+      "Member": "UpdateUIViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPort' removed from 'LayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutCallback",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LayoutCallback' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutCallback",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "Constructor of 'LayoutCallback' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutCallback",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ILayoutManager, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The method 'BeginInvoke' removed from 'LayoutCallback'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutCallback",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The method 'EndInvoke' removed from 'LayoutCallback'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutCallback",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ILayoutManager)",
+      "New": "",
+      "Message": "The method 'Invoke' removed from 'LayoutCallback'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "AlignmentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AlignmentProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "BorderThickness",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BorderThickness' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "BorderThicknessProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BorderThicknessProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "DesiredContentSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DesiredContentSize' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "FitToSizeMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FitToSizeMode' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "FitToSizeModeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FitToSizeModeProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "IsLayoutSuspended",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsLayoutSuspended' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "Margin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Margin' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "MarginProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MarginProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "MaxSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MaxSize' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "MaxSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MaxSizeProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "MinSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinSize' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "MinSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MinSizeProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "Padding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Padding' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "PaddingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PaddingProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "RightToLeft",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RightToLeft' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "RightToLeftProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RightToLeftProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "StretchHorizontally",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'StretchHorizontally' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "StretchHorizontallyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StretchHorizontallyProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "StretchVertically",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'StretchVertically' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "StretchVerticallyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StretchVerticallyProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "UpdateLayout",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateLayout' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "Visibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Visibility' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LayoutElement",
+      "Member": "VisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VisibilityProperty' removed from 'LayoutElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'ParagraphLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'ParagraphLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'ParagraphLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "RadFitToSizeMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadFitToSizeMode' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'SectionLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'SectionLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'SectionLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionLayoutBox",
+      "Member": "wordMeasureCounter",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'wordMeasureCounter' removed from 'SectionLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SpanLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'SpanLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SpanLayoutBox",
+      "Member": "CurrentUIElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentUIElement' removed from 'SpanLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SpanLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'SpanLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SpanLayoutBox",
+      "Member": "IsUIElementVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUIElementVisible' removed from 'SpanLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SpanLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'SpanLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'TableCellLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'TableCellLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'TableCellLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'TableLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'TableLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'TableLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'TableRowLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowLayoutBox",
+      "Member": "GetUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElement' removed from 'TableRowLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'TableRowLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementLayoutBox",
+      "Member": "CreateUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'CreateUIElement' removed from 'UIElementLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementLayoutBox",
+      "Member": "CurrentUIElement",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentUIElement' removed from 'UIElementLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementLayoutBox",
+      "Member": "ReleaseUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ReleaseUIElementOverride' removed from 'UIElementLayoutBox'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentElement",
+      "Member": "DefaultStyleSettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DefaultStyleSettings' removed from 'DocumentElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'BoxDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'BoxDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "AddDecorationElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'AddDecorationElement' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "AddPooledDecorationElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'AddPooledDecorationElement' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "AddPooledDecorationElements",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IEnumerable`1)",
+      "New": "",
+      "Message": "The method 'AddPooledDecorationElements' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "AddVisibleBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'AddVisibleBox' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "BoundingRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BoundingRectangle' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Clear' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "Document",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Document' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "ElementPool",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ElementPool' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "GetVisibleLayoutBoxes",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetVisibleLayoutBoxes' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "IsElementAddedToUI",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsElementAddedToUI' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "IsUIElementVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUIElementVisible' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "ReleasePooledUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ReleasePooledUIElementOverride' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "ReleaseUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'ReleaseUIElement' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "SetupUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'SetupUIElement' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "UpdateUIViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPort' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "ViewOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffset' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "BoxDecorationBase",
+      "Member": "ViewPort",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewPort' removed from 'BoxDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPresenterBase",
+      "Member": "RecreatePagesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RecreatePagesUI' removed from 'DocumentPresenterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPrintLayoutPresenter",
+      "Member": "PresentersLeftMargin",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'PresentersLeftMargin' removed from 'DocumentPrintLayoutPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPrintLayoutPresenter",
+      "Member": "RecreatePagesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RecreatePagesUI' removed from 'DocumentPrintLayoutPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPrintPresenter",
+      "Member": "RecreatePagesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RecreatePagesUI' removed from 'DocumentPrintPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentWebLayoutPresenter",
+      "Member": "RecreatePagesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RecreatePagesUI' removed from 'DocumentWebLayoutPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "EnumerateProvidersDelegate",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'EnumerateProvidersDelegate' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "EnumerateProvidersDelegate",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "Constructor of 'EnumerateProvidersDelegate' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "EnumerateProvidersDelegate",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Func`2, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The method 'BeginInvoke' removed from 'EnumerateProvidersDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "EnumerateProvidersDelegate",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The method 'EndInvoke' removed from 'EnumerateProvidersDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "EnumerateProvidersDelegate",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Func`2)",
+      "New": "",
+      "Message": "The method 'Invoke' removed from 'EnumerateProvidersDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditor",
+      "Member": "GetUIElementPool",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetUIElementPool' removed from 'IDocumentEditor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentPagePresenter",
+      "Member": "DesiredSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DesiredSize' removed from 'IDocumentPagePresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentPagePresenter",
+      "Member": "Owner",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Owner' removed from 'IDocumentPagePresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IPooledUIElementProvider",
+      "Member": "BoundingRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BoundingRectangle' removed from 'IPooledUIElementProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IPooledUIElementProvider",
+      "Member": "IsElementAddedToUI",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsElementAddedToUI' removed from 'IPooledUIElementProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IPooledUIElementProvider",
+      "Member": "IsUIElementVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUIElementVisible' removed from 'IPooledUIElementProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IPooledUIElementProvider",
+      "Member": "ReleaseUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'ReleaseUIElement' removed from 'IPooledUIElementProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IPooledUIElementProvider",
+      "Member": "SetupUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'SetupUIElement' removed from 'IPooledUIElementProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IPooledUIElementProvider",
+      "Member": "UpdateUIViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPort' removed from 'IPooledUIElementProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "ArrangeChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ArrangeChildren' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "ClearChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearChildren' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "DoOnPresentationChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DoOnPresentationChanged' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "GetLayerUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetLayerUIElement' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "IsHitTestVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsHitTestVisible' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IUILayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'IUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SelectionUI' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentEditor)",
+      "New": "",
+      "Message": "Constructor of 'SelectionUI' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "BoundingRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BoundingRectangle' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "CurrentSectionLayoutBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentSectionLayoutBox' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "IsElementAddedToUI",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsElementAddedToUI' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "IsUIElementVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsUIElementVisible' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "RegisterInlineSelectionHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type, IInlineSelectionHandler)",
+      "New": "",
+      "Message": "The method 'RegisterInlineSelectionHandler' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "ReleaseUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'ReleaseUIElement' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "SetupUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'SetupUIElement' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "UnregisterInlineSelectionHandler",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "The method 'UnregisterInlineSelectionHandler' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionUI",
+      "Member": "UpdateUIViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPort' removed from 'SelectionUI'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UIBordersLayer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(EnumerateBorderBoxesDelegate)",
+      "New": "",
+      "Message": "Constructor of 'UIBordersLayer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "AddChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableBorderUIElement)",
+      "New": "",
+      "Message": "The method 'AddChild' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "AddChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableBorderUIElement)",
+      "New": "",
+      "Message": "The method 'AddChild' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "AddChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableBorderUIElement)",
+      "New": "",
+      "Message": "The method 'AddChild' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ArrangeChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ArrangeChildren' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ClearChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearChildren' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "container",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'container' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI",
+      "Type": "EnumerateBorderBoxesDelegate",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'EnumerateBorderBoxesDelegate' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI",
+      "Type": "EnumerateBorderBoxesDelegate",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, IntPtr)",
+      "New": "",
+      "Message": "Constructor of 'EnumerateBorderBoxesDelegate' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI",
+      "Type": "EnumerateBorderBoxesDelegate",
+      "Member": "BeginInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Func`2, AsyncCallback, Object)",
+      "New": "",
+      "Message": "The method 'BeginInvoke' removed from 'EnumerateBorderBoxesDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI",
+      "Type": "EnumerateBorderBoxesDelegate",
+      "Member": "EndInvoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IAsyncResult)",
+      "New": "",
+      "Message": "The method 'EndInvoke' removed from 'EnumerateBorderBoxesDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI",
+      "Type": "EnumerateBorderBoxesDelegate",
+      "Member": "Invoke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Func`2)",
+      "New": "",
+      "Message": "The method 'Invoke' removed from 'EnumerateBorderBoxesDelegate'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ProvidersEnumerable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ProvidersEnumerable' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "RemoveChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableBorderUIElement)",
+      "New": "",
+      "Message": "The method 'RemoveChild' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "UiElementPool",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UiElementPool' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "UpdateUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUI' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ViewOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffset' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ViewOffsetChanged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffsetChanged' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ViewPort",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewPort' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIBordersLayer",
+      "Member": "ViewportChanged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewportChanged' removed from 'UIBordersLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementPool",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UIElementPool' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementPool",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'UIElementPool' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementPool",
+      "Member": "CreateUIElement<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateUIElement<T>' removed from 'UIElementPool'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIElementPool",
+      "Member": "ReleaseUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ReleaseUIElement' removed from 'UIElementPool'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIInlinesLayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UIInlinesLayer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIInlinesLayer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(EnumerateProvidersDelegate)",
+      "New": "",
+      "Message": "Constructor of 'UIInlinesLayer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIInlinesLayer",
+      "Member": "ProvidersEnumerable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ProvidersEnumerable' removed from 'UIInlinesLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIInlinesLayer",
+      "Member": "UpdateUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUI' removed from 'UIInlinesLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UILayer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'UILayer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "AddChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'AddChild' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "AddChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'AddChild' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "AddProviderToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPooledUIElementProvider, UIElement)",
+      "New": "",
+      "Message": "The method 'AddProviderToUI' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ArrangeChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ArrangeChildren' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ClearChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearChildren' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ClearProvidersAddedToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearProvidersAddedToUI' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "container",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'container' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "DoOnPresentationChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DoOnPresentationChanged' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "GetUIElementRectangleFromBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'GetUIElementRectangleFromBox' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "IsProviderAddedToUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPooledUIElementProvider, UIElement&)",
+      "New": "",
+      "Message": "The method 'IsProviderAddedToUI' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ProvidersEnumerable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ProvidersEnumerable' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ReleaseProviders",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'ReleaseProviders' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ReleaseProviders",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElementPool)",
+      "New": "",
+      "Message": "The method 'ReleaseProviders' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "RemoveChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPooledUIElementProvider)",
+      "New": "",
+      "Message": "The method 'RemoveChild' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "RemoveProviderFromUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IPooledUIElementProvider)",
+      "New": "",
+      "Message": "The method 'RemoveProviderFromUI' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "UiElementPool",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UiElementPool' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "UpdateUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUI' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ViewOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffset' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ViewOffsetChanged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffsetChanged' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ViewPort",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewPort' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UILayer",
+      "Member": "ViewportChanged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewportChanged' removed from 'UILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIPagesLayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UIPagesLayer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIPagesLayer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentPagePresenter, EnumerateProvidersDelegate)",
+      "New": "",
+      "Message": "Constructor of 'UIPagesLayer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UIPagesLayer",
+      "Member": "GetUIElementRectangleFromBox",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'GetUIElementRectangleFromBox' removed from 'UIPagesLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "VirtualizedUILayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'VirtualizedUILayer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "VirtualizedUILayer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(EnumerateProvidersDelegate)",
+      "New": "",
+      "Message": "Constructor of 'VirtualizedUILayer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "VirtualizedUILayer",
+      "Member": "ProvidersEnumerable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ProvidersEnumerable' removed from 'VirtualizedUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "VirtualizedUILayer",
+      "Member": "UpdateUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUI' removed from 'VirtualizedUILayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UICommentsLayer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentPagePresenter, EnumerateProvidersDelegate, Func`1)",
+      "New": "",
+      "Message": "Constructor of 'UICommentsLayer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Constructor of '<EnumerateAnnotationMarkerBoxes>d__2' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "<>3__topBox",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>3__topBox' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>4__this' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "<>7__wrap5",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>7__wrap5' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "<>7__wrap7",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>7__wrap7' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "<box>5__3",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<box>5__3' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "<childBox>5__4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<childBox>5__4' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.Annotations",
+      "Type": "<EnumerateAnnotationMarkerBoxes>d__2",
+      "Member": "topBox",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'topBox' removed from '<EnumerateAnnotationMarkerBoxes>d__2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "AddChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'AddChild' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ArrangeChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ArrangeChildren' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ClearChildren",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ClearChildren' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "container",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'container' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "DoOnPresentationChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DoOnPresentationChanged' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ProvidersEnumerable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ProvidersEnumerable' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "RemoveChild",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'RemoveChild' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "UiElementPool",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UiElementPool' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "UnregisterChildUIElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'UnregisterChildUIElement' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "UpdateUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUI' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "UpdateViewPort",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF, UIElementPool)",
+      "New": "",
+      "Message": "The method 'UpdateViewPort' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ViewOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffset' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ViewOffsetChanged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewOffsetChanged' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ViewPort",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewPort' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UICommentsLayer",
+      "Member": "ViewportChanged",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ViewportChanged' removed from 'UICommentsLayer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentListDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DocumentListDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentListDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'DocumentListDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentListDecoration",
+      "Member": "CreateNewBullet",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ParagraphLayoutBox)",
+      "New": "",
+      "Message": "The method 'CreateNewBullet' removed from 'DocumentListDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentListDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'DocumentListDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBackgroundDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ParagraphBackgroundDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBackgroundDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'ParagraphBackgroundDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBackgroundDecoration",
+      "Member": "CreateBoundariesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ParagraphLayoutBox)",
+      "New": "",
+      "Message": "The method 'CreateBoundariesUI' removed from 'ParagraphBackgroundDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBackgroundDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'ParagraphBackgroundDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBorderDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ParagraphBorderDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBorderDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'ParagraphBorderDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBorderDecoration",
+      "Member": "CreateBoundariesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ParagraphLayoutBox)",
+      "New": "",
+      "Message": "The method 'CreateBoundariesUI' removed from 'ParagraphBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphBorderDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'ParagraphBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ParagraphDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'ParagraphDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ParagraphDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'ParagraphDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SectionDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'SectionDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SectionDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'SectionDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextBoundariesDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TextBoundariesDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextBoundariesDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TextBoundariesDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextBoundariesDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'TextBoundariesDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ResizeThumb' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ResizeThumb' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "AccumulatedDelta",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AccumulatedDelta' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "CellBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellBox' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "CursorType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CursorType' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "DragCompleted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DragCompleted' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "DragDelta",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DragDelta' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "DragStarted",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DragStarted' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "IsLeftBorder",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsLeftBorder' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "LeftColumnIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftColumnIndex' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "LeftColumnWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftColumnWidth' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "MaxCanvasLeft",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MaxCanvasLeft' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "MinCanvasLeft",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinCanvasLeft' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "MinCanvasTop",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinCanvasTop' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "PropertyChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'PropertyChanged' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "ResizeThumbDrag",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ResizeThumbDrag' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "RightColumnWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RightColumnWidth' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ResizeThumb",
+      "Member": "StartDragValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'StartDragValue' removed from 'ResizeThumb'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableBorderDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TableBorderDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderDecoration",
+      "Member": "CreateBoundariesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableLayoutBox)",
+      "New": "",
+      "Message": "The method 'CreateBoundariesUI' removed from 'TableBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'TableBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBorderDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableCellBorderDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBorderDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TableCellBorderDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBorderDecoration",
+      "Member": "CreateBoundariesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableCellLayoutBox)",
+      "New": "",
+      "Message": "The method 'CreateBoundariesUI' removed from 'TableCellBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBorderDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'TableCellBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBordersResizeDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableCellBordersResizeDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBordersResizeDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentEditor, Action`5, Action`2, UIElementPool)",
+      "New": "",
+      "Message": "Constructor of 'TableCellBordersResizeDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBordersResizeDecoration",
+      "Member": "ReleasePooledUIElementOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement)",
+      "New": "",
+      "Message": "The method 'ReleasePooledUIElementOverride' removed from 'TableCellBordersResizeDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellBordersResizeDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'TableCellBordersResizeDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableCellDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TableCellDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableCellDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'TableCellDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TableDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'TableDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowBorderDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableRowBorderDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowBorderDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TableRowBorderDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowBorderDecoration",
+      "Member": "CreateBoundariesUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TableRowLayoutBox)",
+      "New": "",
+      "Message": "The method 'CreateBoundariesUI' removed from 'TableRowBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowBorderDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'TableRowBorderDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableRowDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TableRowDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableRowDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'TableRowDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CrossTableBorderUIElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'CrossTableBorderUIElement' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CrossTableBorderUIElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'CrossTableBorderUIElement' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugSingleCrossBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DebugSingleCrossBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugSingleCrossBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DebugSingleCrossBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugSingleCrossBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'DebugSingleCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugSingleCrossBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'DebugSingleCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HorizontalTableBorderUIElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'HorizontalTableBorderUIElement' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HorizontalTableBorderUIElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'HorizontalTableBorderUIElement' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SentinelTableBorderUIElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SentinelTableBorderUIElement' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SentinelTableBorderUIElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SentinelTableBorderUIElement' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SentinelTableBorderUIElement",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'SentinelTableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TableBorderUIElement' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'TableBorderUIElement' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "CrossBorderZIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CrossBorderZIndex' removed from 'TableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "HorizontalBorderZIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalBorderZIndex' removed from 'TableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "IsValid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsValid' removed from 'TableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "UpdateSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Single, Single)",
+      "New": "",
+      "Message": "The method 'UpdateSize' removed from 'TableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'TableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TableBorderUIElement",
+      "Member": "VerticalBorderZIndex",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalBorderZIndex' removed from 'TableBorderUIElement'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "VerticalTableBorderUIElement",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'VerticalTableBorderUIElement' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "VerticalTableBorderUIElement",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'VerticalTableBorderUIElement' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineHorizontalBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LineHorizontalBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineHorizontalBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'LineHorizontalBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineHorizontalBorder",
+      "Member": "DashArray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DashArray' removed from 'LineHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineHorizontalBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'LineHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineHorizontalBorder",
+      "Member": "UpdateSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Single, Single)",
+      "New": "",
+      "Message": "The method 'UpdateSize' removed from 'LineHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineHorizontalBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'LineHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineVerticalBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LineVerticalBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineVerticalBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'LineVerticalBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineVerticalBorder",
+      "Member": "DashArray",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DashArray' removed from 'LineVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineVerticalBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'LineVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineVerticalBorder",
+      "Member": "UpdateSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Single, Single)",
+      "New": "",
+      "Message": "The method 'UpdateSize' removed from 'LineVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "LineVerticalBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'LineVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleCrossBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SingleCrossBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleCrossBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SingleCrossBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleCrossBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'SingleCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleCrossBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'SingleCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleHorizontalBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SingleHorizontalBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleHorizontalBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SingleHorizontalBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleHorizontalBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'SingleHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleHorizontalBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'SingleHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleVerticalBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SingleVerticalBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleVerticalBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SingleVerticalBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleVerticalBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'SingleVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SingleVerticalBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'SingleVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDColorHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ThreeDColorHelper' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDColorHelper",
+      "Member": "GetBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color, Boolean)",
+      "New": "",
+      "Message": "The method 'GetBrush' removed from 'ThreeDColorHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDColorHelper",
+      "Member": "GetColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color, Boolean)",
+      "New": "",
+      "Message": "The method 'GetColor' removed from 'ThreeDColorHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDCrossBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ThreeDCrossBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDCrossBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ThreeDCrossBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDCrossBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'ThreeDCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDCrossBorder",
+      "Member": "IsEngraved",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsEngraved' removed from 'ThreeDCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDCrossBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'ThreeDCrossBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDHorizontalBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ThreeDHorizontalBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDHorizontalBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ThreeDHorizontalBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDHorizontalBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'ThreeDHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDHorizontalBorder",
+      "Member": "IsEngraved",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsEngraved' removed from 'ThreeDHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDHorizontalBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'ThreeDHorizontalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDVerticalBorder",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ThreeDVerticalBorder' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDVerticalBorder",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ThreeDVerticalBorder' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDVerticalBorder",
+      "Member": "InitializeComponent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitializeComponent' removed from 'ThreeDVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDVerticalBorder",
+      "Member": "IsEngraved",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsEngraved' removed from 'ThreeDVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ThreeDVerticalBorder",
+      "Member": "UpdateUIOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UpdateUIOverride' removed from 'ThreeDVerticalBorder'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnchorFloatingBlockDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'AnchorFloatingBlockDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnchorFloatingBlockDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'AnchorFloatingBlockDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnchorFloatingBlockDecoration",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'AnchorFloatingBlockDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "AnchorFloatingBlockDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'AnchorFloatingBlockDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugTextDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DebugTextDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugTextDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'DebugTextDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DebugTextDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'DebugTextDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBoxDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FloatingBoxDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBoxDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'FloatingBoxDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBoxDecoration",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'FloatingBoxDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FloatingBoxDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'FloatingBoxDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HighlightingTextDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'HighlightingTextDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HighlightingTextDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentEditor, RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'HighlightingTextDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HighlightingTextDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'HighlightingTextDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "InlineDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'InlineDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "InlineDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'InlineDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "InlineDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'InlineDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ProofingErrorsDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ProofingErrorsDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ProofingErrorsDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDocumentEditor)",
+      "New": "",
+      "Message": "Constructor of 'ProofingErrorsDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass7' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>4__this' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClass9",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass9' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClass9",
+      "Member": "<MarkBoxesWithSpellingErrorsAsynch>b__6",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<MarkBoxesWithSpellingErrorsAsynch>b__6' removed from '<>c__DisplayClass9'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClass9",
+      "Member": "CS$<>8__locals8",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CS$<>8__locals8' removed from '<>c__DisplayClass9'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClass9",
+      "Member": "incorrectWords",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'incorrectWords' removed from '<>c__DisplayClass9'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClassc",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClassc' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClassc",
+      "Member": "<MarkBoxesWithSpellingErrorsAsynch>b__5",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<MarkBoxesWithSpellingErrorsAsynch>b__5' removed from '<>c__DisplayClassc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClassc",
+      "Member": "CS$<>8__locals8",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CS$<>8__locals8' removed from '<>c__DisplayClassc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClassc",
+      "Member": "CS$<>8__localsa",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CS$<>8__localsa' removed from '<>c__DisplayClassc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "ProofingErrorsDecoration",
+      "Type": "<>c__DisplayClassc",
+      "Member": "i",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'i' removed from '<>c__DisplayClassc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "<MarkBoxesWithSpellingErrorsAsynch>b__3",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<MarkBoxesWithSpellingErrorsAsynch>b__3' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "<MarkBoxesWithSpellingErrorsAsynch>b__4",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<MarkBoxesWithSpellingErrorsAsynch>b__4' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "currentCulture",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'currentCulture' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "endPosition",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'endPosition' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "handler",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'handler' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "lastIsSubscript",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'lastIsSubscript' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "lineInfo",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'lineInfo' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "proofingManager",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'proofingManager' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<>c__DisplayClass7",
+      "Member": "startPosition",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'startPosition' removed from '<>c__DisplayClass7'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Constructor of '<GetSpanBoxesBetween>d__e' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "<>3__pos1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>3__pos1' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "<>3__pos2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>3__pos2' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "<current>5__11",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<current>5__11' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "<endBox>5__10",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<endBox>5__10' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "<startBox>5__f",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<startBox>5__f' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "pos1",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'pos1' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.UI.TextDecorations",
+      "Type": "<GetSpanBoxesBetween>d__e",
+      "Member": "pos2",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'pos2' removed from '<GetSpanBoxesBetween>d__e'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ProofingErrorsDecoration",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Clear' removed from 'ProofingErrorsDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ProofingErrorsDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'ProofingErrorsDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StrikethroughTextDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'StrikethroughTextDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StrikethroughTextDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'StrikethroughTextDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "StrikethroughTextDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'StrikethroughTextDecoration'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextDecorationBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TextDecorationBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextDecorationBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'TextDecorationBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextDecorationBase",
+      "Member": "IsOfProperType",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(LayoutBox)",
+      "New": "",
+      "Message": "The method 'IsOfProperType' removed from 'TextDecorationBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UnderlineTextDecoration",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UnderlineTextDecoration' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UnderlineTextDecoration",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Constructor of 'UnderlineTextDecoration' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "UnderlineTextDecoration",
+      "Member": "UpdateUIViewPortOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PointF, RectangleF)",
+      "New": "",
+      "Message": "The method 'UpdateUIViewPortOverride' removed from 'UnderlineTextDecoration'. Check the updated API for a replacement."
+    }
+  ]
+}

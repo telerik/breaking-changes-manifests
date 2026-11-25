@@ -1,0 +1,296 @@
+{
+  "fromVersion": "2020.1.113",
+  "toVersion": "2020.1.218",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "PerformCloseFileDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "PerformCodeCompletion",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "PerformCopyOperation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "PerformOpenFileDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "PerformSelectAllOperation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessBackKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessDeleteKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessDownKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessEndKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessEscKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessF3Key",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessHomeKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessInsertKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessKeyDown",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessKeyPress",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessKeyUp",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessLeftKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessPageDownKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessPageUpKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessRightKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessTabKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessUpKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessVKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessXKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessYKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "ProcessZKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    },
+    {
+      "Assembly": "Telerik.WinControls.SyntaxEditor.dll",
+      "Type": "SyntexEditorInputBehavior",
+      "Member": "SyntaxEditor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Type renamed due to typo in the name. Use SyntaxEditorInputBehavior class instead."
+    }
+  ]
+}

@@ -1,0 +1,2686 @@
+{
+  "fromVersion": "2012.2.725",
+  "toVersion": "2012.2.912",
+  "changes": [
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "AggregateFunctions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'AggregateFunctions' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "ComparisonConditions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ComparisonConditions' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IDataProvider",
+      "Member": "GetState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetState' removed from 'IDataProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IGroup",
+      "Member": "GetLevel",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetLevel' removed from 'IGroup'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IntervalConditions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'IntervalConditions' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetAggregateDescriptionCount",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetAggregateDescriptionCount' removed from 'IPivotSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetColumnGroupDescriptionCount",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetColumnGroupDescriptionCount' removed from 'IPivotSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetFilterDescriptionCount",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetFilterDescriptionCount' removed from 'IPivotSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IPivotSettings",
+      "Member": "GetRowGroupDescriptionCount",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRowGroupDescriptionCount' removed from 'IPivotSettings'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "SetCondition",
+      "Member": "Condition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Condition' removed from 'SetCondition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "SetConditions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SetConditions' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TextComparison' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'TextComparison' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": "CloneCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Cloneable)",
+      "New": "",
+      "Message": "The method 'CloneCore' removed from 'TextComparison'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": "Condition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Condition' removed from 'TextComparison'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": "CreateInstanceCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'CreateInstanceCore' removed from 'TextComparison'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": "PassesFilter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'PassesFilter' removed from 'TextComparison'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparison",
+      "Member": "Pattern",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Pattern' removed from 'TextComparison'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "TextComparisons",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'TextComparisons' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataRowFieldDescription' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(DataColumn)",
+      "New": "",
+      "Message": "Constructor of 'DataRowFieldDescription' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "DataType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataType' removed from 'DataRowFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'DataRowFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'DataRowFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'DataRowFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "Role",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Role' removed from 'DataRowFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataRowFieldDescription",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "The method 'SetValue' removed from 'DataRowFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionNode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FieldDescriptionNode' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionNode",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IFieldDescription, String, FieldInfoNodeRole)",
+      "New": "",
+      "Message": "Constructor of 'FieldDescriptionNode' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionNode",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'FieldDescriptionNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionRole",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FieldDescriptionRole' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionsData",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FieldDescriptionsData' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionsData",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IFieldInfoNode)",
+      "New": "",
+      "Message": "Constructor of 'FieldDescriptionsData' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionsData",
+      "Member": "GetFieldDescriptionByMember",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'GetFieldDescriptionByMember' removed from 'FieldDescriptionsData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldDescriptionsData",
+      "Member": "RootFieldInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RootFieldInfo' removed from 'FieldDescriptionsData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldInfoNode",
+      "Member": "Children",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Children' removed from 'FieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldInfoNode",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'FieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldInfoNode",
+      "Member": "HasChildren",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HasChildren' removed from 'FieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldInfoNode",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'FieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldInfoNode",
+      "Member": "Role",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Role' removed from 'FieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "FieldInfoNodeRole",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'FieldInfoNodeRole' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescription",
+      "Member": "DataType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataType' removed from 'IFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescription",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'IFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescription",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'IFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescription",
+      "Member": "Role",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Role' removed from 'IFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionInfoNode",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'IFieldDescriptionInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionsData",
+      "Member": "GetFieldDescriptionByMember",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'GetFieldDescriptionByMember' removed from 'IFieldDescriptionsData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionsData",
+      "Member": "RootFieldInfo",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RootFieldInfo' removed from 'IFieldDescriptionsData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldDescriptionsExtractor",
+      "Member": "GetDescriptions",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetDescriptions' removed from 'IFieldDescriptionsExtractor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldInfoNode",
+      "Member": "Children",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Children' removed from 'IFieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldInfoNode",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'IFieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldInfoNode",
+      "Member": "HasChildren",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HasChildren' removed from 'IFieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldInfoNode",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'IFieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "IFieldInfoNode",
+      "Member": "Role",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Role' removed from 'IFieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "KeyedFieldInfoNode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'KeyedFieldInfoNode' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "KeyedFieldInfoNode",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, String, FieldInfoNodeRole)",
+      "New": "",
+      "Message": "Constructor of 'KeyedFieldInfoNode' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "KeyedFieldInfoNode",
+      "Member": "Key",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Key' removed from 'KeyedFieldInfoNode'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PropertyDescriptorFieldDescription' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PropertyDescriptor)",
+      "New": "",
+      "Message": "Constructor of 'PropertyDescriptorFieldDescription' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "DataType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataType' removed from 'PropertyDescriptorFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'PropertyDescriptorFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'PropertyDescriptorFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'PropertyDescriptorFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "Role",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Role' removed from 'PropertyDescriptorFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyDescriptorFieldDescription",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "The method 'SetValue' removed from 'PropertyDescriptorFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'PropertyInfoFieldDescription' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(PropertyInfo)",
+      "New": "",
+      "Message": "Constructor of 'PropertyInfoFieldDescription' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "DataType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataType' removed from 'PropertyInfoFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'PropertyInfoFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "GetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'GetValue' removed from 'PropertyInfoFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'PropertyInfoFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "Role",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Role' removed from 'PropertyInfoFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "PropertyInfoFieldDescription",
+      "Member": "SetValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, Object)",
+      "New": "",
+      "Message": "The method 'SetValue' removed from 'PropertyInfoFieldDescription'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "SiblingTotalsFormat",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SiblingTotalsFormat' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "SingleTotalFormat",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'SingleTotalFormat' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "DataProviderBase",
+      "Member": "GetState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetState' removed from 'DataProviderBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Pivot.Core.dll",
+      "Type": "LocalDataSourceProvider",
+      "Member": "GetState",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetState' removed from 'LocalDataSourceProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ChartSeries",
+      "Member": "ClipTopPlotAreaProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ClipTopPlotAreaProperty' removed from 'ChartSeries'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RadChartBase",
+      "Member": "ClipToBounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ClipToBounds' removed from 'RadChartBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "PropertyDefinition",
+      "Member": "HasSearchedChildren",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HasSearchedChildren' removed from 'PropertyDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "ColorScaleMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ColorScaleMode' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "LabelLayoutMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LabelLayoutMode' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "LabelLocationMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LabelLocationMode' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "CalculatedLabelInfos",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CalculatedLabelInfos' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "CalculatedLabelInfosProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CalculatedLabelInfosProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "CalculatedMajorTicks",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CalculatedMajorTicks' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "CalculatedMajorTicksProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CalculatedMajorTicksProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "CalculatedMinorTicks",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CalculatedMinorTicks' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "CalculatedMinorTicksProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CalculatedMinorTicksProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "IsZeroAligned",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsZeroAligned' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "IsZeroAlignedProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IsZeroAlignedProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelFormat",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelFormat' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelFormatProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelFormatProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelStep",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelStep' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelStepProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelStepProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelStyle' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelStyleProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelsVisibility",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelsVisibility' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "LabelsVisibilityProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelsVisibilityProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "MajorTickLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MajorTickLength' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "MajorTickLengthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MajorTickLengthProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "Maximum",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Maximum' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "MaximumProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MaximumProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "Minimum",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Minimum' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "MinimumProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MinimumProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "MinorTickLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MinorTickLength' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "MinorTickLengthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MinorTickLengthProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "OriginValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OriginValue' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "OriginValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OriginValueProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "Step",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Step' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "StepProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StepProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "Stroke",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Stroke' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "StrokeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StrokeProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "TicksDistance",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TicksDistance' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "RadDataAxis",
+      "Member": "TicksDistanceProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TicksDistanceProperty' removed from 'RadDataAxis'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisItemsPanelBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisItemsPanelBase' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisItemsPanelBase",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisItemsPanelBase' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisItemsPanelBase",
+      "Member": "ArrangeOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "The method 'ArrangeOverride' removed from 'DataAxisItemsPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisItemsPanelBase",
+      "Member": "CalculateLeftPixels",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Double)",
+      "New": "",
+      "Message": "The method 'CalculateLeftPixels' removed from 'DataAxisItemsPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisItemsPanelBase",
+      "Member": "MeasureOverride",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Size)",
+      "New": "",
+      "Message": "The method 'MeasureOverride' removed from 'DataAxisItemsPanelBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisLabel' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisLabel' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "LabelStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelStyle' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "LabelStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelStyleProperty' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "LabelText",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelText' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "LabelTextProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelTextProperty' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "LeftPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftPercent' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "LeftPercentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LeftPercentProperty' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabel",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "The method 'OnInitialized' removed from 'DataAxisLabel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelInfo",
+      "Member": "LeftPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftPercent' removed from 'DataAxisLabelInfo'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsItemsControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisLabelsItemsControl' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsItemsControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisLabelsItemsControl' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsItemsControl",
+      "Member": "LabelStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LabelStyle' removed from 'DataAxisLabelsItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsItemsControl",
+      "Member": "LabelStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelStyleProperty' removed from 'DataAxisLabelsItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsItemsControl",
+      "Member": "OnItemsChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnItemsChanged' removed from 'DataAxisLabelsItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsPanel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisLabelsPanel' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsPanel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisLabelsPanel' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisLabelsPanel",
+      "Member": "CalculateLeftPixels",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Double)",
+      "New": "",
+      "Message": "The method 'CalculateLeftPixels' removed from 'DataAxisLabelsPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisTick' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisTick' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "LeftPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LeftPercent' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "LeftPercentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LeftPercentProperty' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "The method 'OnInitialized' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "Stroke",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Stroke' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "StrokeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StrokeProperty' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "TickLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TickLength' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTick",
+      "Member": "TickLengthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TickLengthProperty' removed from 'DataAxisTick'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisTicksItemsControl' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisTicksItemsControl' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": "OnItemsChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnItemsChanged' removed from 'DataAxisTicksItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": "Stroke",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Stroke' removed from 'DataAxisTicksItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": "StrokeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StrokeProperty' removed from 'DataAxisTicksItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": "TickLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TickLength' removed from 'DataAxisTicksItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksItemsControl",
+      "Member": "TickLengthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'TickLengthProperty' removed from 'DataAxisTicksItemsControl'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksPanel",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DataAxisTicksPanel' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksPanel",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'DataAxisTicksPanel' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "DataAxisTicksPanel",
+      "Member": "CalculateLeftPixels",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UIElement, Double)",
+      "New": "",
+      "Message": "The method 'CalculateLeftPixels' removed from 'DataAxisTicksPanel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDrop",
+      "Member": "SetDragVisualPlaceholder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, ContentPresenter)",
+      "New": "",
+      "Message": "The method 'SetDragVisualPlaceholder' removed from 'RadListBoxDragDrop'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "SetDragVisualPlaceholder",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ContentPresenter)",
+      "New": "",
+      "Message": "The method 'SetDragVisualPlaceholder' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadListBoxAutomationPeer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadListBox)",
+      "New": "",
+      "Message": "Constructor of 'RadListBoxAutomationPeer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "CanSelectMultiple",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CanSelectMultiple' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "CreateItemAutomationPeer",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'CreateItemAutomationPeer' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetAutomationControlTypeCore' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetClassNameCore' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "GetOrientationCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetOrientationCore' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "The method 'GetPattern' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "GetSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetSelection' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "HorizontallyScrollable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HorizontallyScrollable' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "HorizontalScrollPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HorizontalScrollPercent' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "HorizontalViewSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HorizontalViewSize' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "IsSelectionRequired",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsSelectionRequired' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "Scroll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ScrollAmount, ScrollAmount)",
+      "New": "",
+      "Message": "The method 'Scroll' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "SetScrollPercent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double)",
+      "New": "",
+      "Message": "The method 'SetScrollPercent' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "VerticallyScrollable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VerticallyScrollable' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "VerticalScrollPercent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VerticalScrollPercent' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxAutomationPeer",
+      "Member": "VerticalViewSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VerticalViewSize' removed from 'RadListBoxAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadListBoxItemAutomationPeer' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Object, RadListBoxAutomationPeer)",
+      "New": "",
+      "Message": "Constructor of 'RadListBoxItemAutomationPeer' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "AddToSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'AddToSelection' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "GetAutomationControlTypeCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetAutomationControlTypeCore' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "GetClassNameCore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetClassNameCore' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "GetPattern",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(PatternInterface)",
+      "New": "",
+      "Message": "The method 'GetPattern' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "IsSelected",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsSelected' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "RemoveFromSelection",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'RemoveFromSelection' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "ScrollIntoView",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ScrollIntoView' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Select' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadListBoxItemAutomationPeer",
+      "Member": "SelectionContainer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectionContainer' removed from 'RadListBoxItemAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTextAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellTextAlignment' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTextAlignmentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CellTextAlignmentProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTextPadding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellTextPadding' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTextPaddingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CellTextPaddingProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTextVerticalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellTextVerticalAlignment' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTextVerticalAlignmentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CellTextVerticalAlignmentProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTooltipStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellTooltipStyle' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "CellTooltipStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CellTooltipStyleProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnGrandTotalsPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColumnGrandTotalsPosition' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnGrandTotalsPositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ColumnGrandTotalsPositionProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnGroupTooltipStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColumnGroupTooltipStyle' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnGroupTooltipStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ColumnGroupTooltipStyleProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnSubTotalsPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColumnSubTotalsPosition' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnSubTotalsPositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ColumnSubTotalsPositionProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnWidth",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColumnWidth' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "ColumnWidthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ColumnWidthProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "HorizontalLayout",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HorizontalLayout' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "HorizontalLayoutProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HorizontalLayoutProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "QuickStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'QuickStyle' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "QuickStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'QuickStyleProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "Refresh",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Refresh' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowGrandTotalsPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowGrandTotalsPosition' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowGrandTotalsPositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RowGrandTotalsPositionProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowGroupTooltipStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowGroupTooltipStyle' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowGroupTooltipStyleProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RowGroupTooltipStyleProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowHeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowHeight' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowHeightProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RowHeightProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowSubTotalsPosition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowSubTotalsPosition' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "RowSubTotalsPositionProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RowSubTotalsPositionProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "VerticalLayout",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VerticalLayout' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "RadPivotGrid",
+      "Member": "VerticalLayoutProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'VerticalLayoutProperty' removed from 'RadPivotGrid'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "CellData",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Value' removed from 'CellData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "CellData",
+      "Member": "ValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ValueProperty' removed from 'CellData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "GroupData",
+      "Member": "Group",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Group' removed from 'GroupData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "GroupData",
+      "Member": "GroupProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'GroupProperty' removed from 'GroupData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "GroupData",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Value' removed from 'GroupData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Pivot.dll",
+      "Type": "GroupData",
+      "Member": "ValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ValueProperty' removed from 'GroupData'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "RadPivotFieldList",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'RadPivotFieldList'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Field",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'Field'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Field",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'Field'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "FieldListViewModel",
+      "Member": "ReportFilter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ReportFilter' removed from 'FieldListViewModel'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "IField",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'IField'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "IField",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'IField'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Label",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'Label'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Label",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'Label'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ReportFilter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ReportFilter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ReportFilter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ReportFilter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ReportFilter",
+      "Member": "DisplayName",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DisplayName' removed from 'ReportFilter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ReportFilter",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'ReportFilter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ReportFilter",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ReportFilter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ReportFilter",
+      "Member": "ParentList",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ParentList' removed from 'ReportFilter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Value",
+      "Member": "FieldDescription",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FieldDescription' removed from 'Value'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "Value",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'Value'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.PivotFieldList.dll",
+      "Type": "ValuesPositionField",
+      "Member": "Name",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Name' removed from 'ValuesPositionField'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "Column",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Column' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "ColumnSpan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColumnSpan' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "ContainingGrid",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ContainingGrid' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "GetColumnHeaderItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetColumnHeaderItems' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "GetRowHeaderItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRowHeaderItems' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "Row",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Row' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "GroupHeaderAutomationPeer",
+      "Member": "RowSpan",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowSpan' removed from 'GroupHeaderAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "ColumnCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ColumnCount' removed from 'RadScheduleViewAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "RowCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowCount' removed from 'RadScheduleViewAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "RadScheduleViewAutomationPeer",
+      "Member": "RowOrColumnMajor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RowOrColumnMajor' removed from 'RadScheduleViewAutomationPeer'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "SelectionRange",
+      "Member": "ConatinsPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DocumentPosition)",
+      "New": "",
+      "Message": "The method 'ConatinsPosition' removed from 'SelectionRange'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "HeaderFooterPresenterBase",
+      "Member": "HasFadeInReadOnlyMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HasFadeInReadOnlyMode' removed from 'HeaderFooterPresenterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "BoundingRectangle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'BoundingRectangle' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "ContainingLayer",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ContainingLayer' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "CurrentUpdateContext",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentUpdateContext' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "FormattingSymbolBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'FormattingSymbolBox' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "IsRemoved",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsRemoved' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "ShowFormattingSymbolsLastEvaluatedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ShowFormattingSymbolsLastEvaluatedValue' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "TabStopLeaderLastEvaluatedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TabStopLeaderLastEvaluatedValue' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "TabStopPositionLastEvaluatedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TabStopPositionLastEvaluatedValue' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "TabStopWidthLastEvaluatedValue",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TabStopWidthLastEvaluatedValue' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "TabSymbolTextBlock",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'TabSymbolTextBlock' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "FormattingSymbolUIProvider",
+      "Member": "UpdateUI",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(UILayerUpdateContext)",
+      "New": "",
+      "Message": "The method 'UpdateUI' removed from 'FormattingSymbolUIProvider'. Check the updated API for a replacement."
+    }
+  ]
+}

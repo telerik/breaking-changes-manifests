@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2022.3.906",
+  "toVersion": "2022.3.1108",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.Core.dll",
+      "Type": "SeriesCollection<T>",
+      "Member": "Add",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "Use the other overrides instead."
+    }
+  ]
+}

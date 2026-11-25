@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2018.1.122",
+  "toVersion": "2018.1.221",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "RadTreeListView",
+      "Member": "IsExpandableBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsExpandableBinding' removed from 'RadTreeListView'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "RadTreeListView",
+      "Member": "IsExpandedBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsExpandedBinding' removed from 'RadTreeListView'. Check the updated API for a replacement."
+    }
+  ]
+}

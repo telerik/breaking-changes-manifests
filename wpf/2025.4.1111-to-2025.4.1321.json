@@ -1,0 +1,86 @@
+{
+  "fromVersion": "2025.4.1111",
+  "toVersion": "2025.4.1321",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "EncodingMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "PDF417ClassLibrary.EncodingMode",
+      "New": "",
+      "Message": "Internal barcode type 'EncodingMode' (namespace 'PDF417ClassLibrary.EncodingMode') removed. Use the RadBarcode public API instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "ECIBase",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "QRClassLibrary.ECIBase",
+      "New": "",
+      "Message": "Internal barcode type 'ECIBase' (namespace 'QRClassLibrary.ECIBase') removed. Use the RadBarcode public API instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "KanjiMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "QRClassLibrary.KanjiMode",
+      "New": "",
+      "Message": "Internal barcode type 'KanjiMode' (namespace 'QRClassLibrary.KanjiMode') removed. Use the RadBarcode public API instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "BarcodeResources",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "QRCodePortable.ISO.BarcodeResources",
+      "New": "",
+      "Message": "Internal barcode type 'BarcodeResources' (namespace 'QRCodePortable.ISO.BarcodeResources') removed. Use the RadBarcode public API instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "CheckMSI",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.Barcode.CheckMSI",
+      "New": "",
+      "Message": "Internal barcode type 'CheckMSI' (namespace 'Telerik.Windows.Controls.Barcode.CheckMSI') removed. Use the RadBarcode public API instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "ExpandDownLeft",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ExpandDownLeft' removed from 'KeyboardSelectionHandler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "ExpandTopRight",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ExpandTopRight' removed from 'KeyboardSelectionHandler'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "KeyboardSelectionHandler",
+      "Member": "UpdateSelection",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'UpdateSelection' removed from 'KeyboardSelectionHandler'. Check the updated API for a replacement."
+    }
+  ]
+}

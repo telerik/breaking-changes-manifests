@@ -1,0 +1,366 @@
+{
+  "fromVersion": "2020.2.617",
+  "toVersion": "2020.3.915",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "CellSizeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "GetCellSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "GetLineStroke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "GetLineStrokeDashArray",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "GetLineThickness",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "LineStrokeDashArrayProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "LineStrokeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "LineThicknessProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "SetCellSize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Size)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "SetLineStroke",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Brush)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "SetLineStrokeDashArray",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, DoubleCollection)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "GraphPaper",
+      "Member": "SetLineThickness",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Double)",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "FluentPalette",
+      "Member": "ScrollBarMode",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "FluentPalette",
+      "Member": "ScrollBarModeProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "ScrollViewerScrollBarsMode",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "FluentResourceKey",
+      "Member": "ScrollBarMode",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "FluentControl",
+      "Member": "GetScrollBarModeResourceKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "FluentControl",
+      "Member": "ScrollBarModeResourceKeyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "FluentControl",
+      "Member": "SetScrollBarModeResourceKey",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, String)",
+      "New": "",
+      "Message": "The ScrollBarMode property and the ScrollViewerScrollBarsMode enumeration of the FluentPalette, introduced with the 2019.1.121 version of our dlls, are obsolete and replaced by the ScrollBarsMode property of the palette and the ScrollViewerScrollBarsMode enum under the Telerik.Windows.Controls.Theming namespace."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationConstants",
+      "Member": "GraphPaperCellSize",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationConstants",
+      "Member": "GraphPaperLineStroke",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationConstants",
+      "Member": "GraphPaperLineStrokeDashArray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationConstants",
+      "Member": "GraphPaperLineStrokeThickness",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "GraphPaper class was obsolete and is now removed since it does not participate in the UI. Users should use BackgroundGrid instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "CreateLayoutElement",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "CreateNewFragment",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Single, Boolean)",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "HasWidthAtTheEndOfLine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "IsReadonly",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "IsSplittable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "PositionsCountInBox",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "ImageLayoutBox",
+      "Member": "Text",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Moved to a base class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "CheckBoxProperties",
+      "Member": "checkedValue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'checkedValue' removed from 'CheckBoxProperties'. Check the updated API for a replacement."
+    }
+  ]
+}

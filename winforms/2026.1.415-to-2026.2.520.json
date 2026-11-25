@@ -1,0 +1,16 @@
+{
+  "fromVersion": "2026.1.415",
+  "toVersion": "2026.2.520",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "RadTextBoxItem",
+      "Member": "PreferedHeght",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'PreferedHeght' has been removed from 'RadTextBoxItem'."
+    }
+  ]
+}

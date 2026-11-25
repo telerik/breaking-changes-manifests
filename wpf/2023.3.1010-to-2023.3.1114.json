@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2023.3.1010",
+  "toVersion": "2023.3.1114",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "DataRowViewExtensions",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class was intended for internal usage only and is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Data.dll",
+      "Type": "DataRowViewExtensions",
+      "Member": "Field<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DataRowView, String)",
+      "New": "",
+      "Message": "This method was intended for internal usage only and is no longer used."
+    }
+  ]
+}

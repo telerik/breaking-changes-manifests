@@ -1,0 +1,176 @@
+{
+  "fromVersion": "2025.1.211",
+  "toVersion": "2025.2.521",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "ConnectorCenterPointProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "GetConnectorCenterPoint",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject)",
+      "New": "",
+      "Message": "This method is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "RadDiagramConnection",
+      "Member": "SetConnectorCenterPoint",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(DependencyObject, Point)",
+      "New": "",
+      "Message": "This method is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "AllowedTypesExtensions",
+      "Member": "AllowAllTypesUnsafe<T>",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(T)",
+      "New": "",
+      "Message": "Use the separate AllowAssemblyNameControls methods for each assembly."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "IsFullTrustExtension",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "IsFullTrustExtension",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "IsFullTrustExtension",
+      "Member": "Content",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This class is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "IsFullTrustExtension",
+      "Member": "ProvideValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IServiceProvider)",
+      "New": "",
+      "Message": "This class is no longer used."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ValueProviderAttribute",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ValueProviderAttribute",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Type)",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "ValueProviderAttribute",
+      "Member": "ValueProviderType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use ServiceProvider.RegisterPersistenceProvider method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentSpellChecker",
+      "Member": "RemoveCustomDictionary",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ICustomWordDictionary, CultureInfo)",
+      "New": "",
+      "Message": "Use RemoveCustomDictionary(CultureInfo) instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "MouseSelectionHandler",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(RadDocument)",
+      "New": "",
+      "Message": "Use the constructor with IDocumentEditorPresenter parameter instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextInsertedEventArgs",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(String, Boolean, Boolean)",
+      "New": "",
+      "Message": "Use the constructor with the 'currentEvent' parameter."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextInsertedEventArgs",
+      "Member": "ShouldPersist",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the 'CurrentEvent' property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "TextInsertedEventArgs",
+      "Member": "ShouldStartNewComposition",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the 'CurrentEvent' property instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.PersistenceFramework.dll",
+      "Type": "IsolatedStorageProvider",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use the constructor accepting a PersistenceManager object."
+    }
+  ]
+}

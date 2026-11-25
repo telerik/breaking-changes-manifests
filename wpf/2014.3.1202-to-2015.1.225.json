@@ -1,0 +1,926 @@
+{
+  "fromVersion": "2014.3.1202",
+  "toVersion": "2015.1.225",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "CategoricalSeries",
+      "Member": "CategoryBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "CategoricalSeries",
+      "Member": "CategoryBindingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "OhlcSeriesBase",
+      "Member": "CategoryBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "OhlcSeriesBase",
+      "Member": "CategoryBindingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RangeSeriesBase",
+      "Member": "CategoryBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "RangeSeriesBase",
+      "Member": "CategoryBindingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "XValueBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "XValueBindingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "YValueBinding",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Chart.dll",
+      "Type": "ScatterPointSeries",
+      "Member": "YValueBindingProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q1 2015 version  Implemented CategoricalSeriesBase class  is implemented to avoid CategoryBinding dp declarations everywhere. No additional action needed to compile"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "BezierTension",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "Bounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "BridgeType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "ConnectionType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "Crossings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "EndPoint",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "Points",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "RoundedCorners",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "PolylineSpecification",
+      "Member": "StartPoint",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is moved to the base class LineSpecification. No addition action is needed. Should not be considered as a breaking change"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerTextBox",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerTextBox",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerTextBox",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "PickerTextBox",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "BackgroundContent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "BackgroundContentProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "OnInitialized",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(EventArgs)",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "OnOrientationChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "OnSelectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "SelectionLength",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "RadRangeControl",
+      "Member": "SelectionLengthProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "As of Q1 2015 the PickerTexBox class is deleted. Contact Telerik Support if its usage is critical for your  application"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "Attributes",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).Attributes instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "Background",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).Background instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "FontFamily",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).FontFamily instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).FontSize instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "FontWeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).FontWeight instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "Foreground",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).Foreground instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "Height",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).Height instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "Styles",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).Styles instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "TextAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use (VisualParameters as GridViewHtmlVisualExportParameters).TextAlignment instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "VerticalAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use  (VisualParameters as GridViewHtmlVisualExportParameters).VerticalAlignment instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewElementExportingEventArgs",
+      "Member": "Width",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs and properties from GridViewElementExportingEventArgs class. Use  (VisualParameters as GridViewHtmlVisualExportParameters).Width instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewExportEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Remove obsoleted class GridViewExportEventArgs class. Use  GridViewElementExportingEventArgs class instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "FilterOperatorsLoadingEventArgs",
+      "Member": "DefaultOperator",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted obsoleted property DefaultOperator of FilterOperatorsLoadingEventArgss class. Use DefaultOperator1 and DefaultOperator2 instead"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "ShowInsertRow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted obsoleted ShowInsertRow property of RadGridView  class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewDataControl",
+      "Member": "ShowInsertRowProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted obsoleted ShowInsertRow property of RadGridView  class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "GridViewGroupFooterRow",
+      "Member": "ParentGroupRow",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Deleted obsoleted ParentGroupRow property of GridViewGroupFooterRow  class."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "EffectToolBase",
+      "Member": "GetCommand",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "EffectToolBase",
+      "Member": "GetContext",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ImageEditor.dll",
+      "Type": "EffectToolBase",
+      "Member": "IsDirty",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. No additional actions needed"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "Background",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "ClearContent",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "FontFamily",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "FontSize",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "FontStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "FontWeight",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "ForegroundColor",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "InsertText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this method is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "SetText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this method is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "SetText",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this method is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditor",
+      "Member": "TextAlignment",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellEditorBase",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this method is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "ICellEditor",
+      "Member": "CaretIndex",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "ActiveRange",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "BeginUpdate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Cells",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Columns",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "ContainsColumn",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "ContainsIndex",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellIndex)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "ContainsPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellPosition)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "ContainsRange",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(CellRange)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "ContainsRow",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "EndUpdate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "IsColumnSelection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "IsRowSelection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "IsSelectionInProgress",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Rows",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32, Int32, Boolean)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32, Int32, Boolean)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32, Int32, Boolean)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "Select",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32, Int32, Int32, Int32, Boolean)",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectAll",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectedRanges",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectedRangesCount",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectionChanged",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectionChanging",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectionChangingCanceled",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "Selection",
+      "Member": "SelectionUpdate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Base class is changed.This class now inherits SelectionBase class. Proprty/method is moved to the base class"
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "CellInputUILayer",
+      "Member": "Initialize",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IRadWorksheetEditorPresenter)",
+      "New": "",
+      "Message": "Internal change in the class implementation. Contact Telerik support if this property is critical for your development"
+    }
+  ]
+}

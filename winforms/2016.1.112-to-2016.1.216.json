@@ -1,0 +1,56 @@
+{
+  "fromVersion": "2016.1.112",
+  "toVersion": "2016.1.216",
+  "changes": [
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGridIndentCellElement",
+      "Member": "WaitingImage",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridTableElement.RowWaitingImage instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGridIndentCellElement",
+      "Member": "WaitingImageProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use VirtualGridTableElement.RowWaitingImageProperty instead"
+    },
+    {
+      "Assembly": "Telerik.WinControls.GridView.dll",
+      "Type": "VirtualGridTableElement",
+      "Member": "ParentRowOffset",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is now internal. It should not be part of the public API."
+    },
+    {
+      "Assembly": "Telerik.WinControls.RichTextEditor.dll",
+      "Type": "ObservableStyleCollection",
+      "Member": "DetachEvents",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'DetachEvents' has been removed from 'ObservableStyleCollection'."
+    },
+    {
+      "Assembly": "Telerik.WinControls.UI.dll",
+      "Type": "CardViewItem",
+      "Member": "Column",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Use CardField instead."
+    }
+  ]
+}

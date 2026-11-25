@@ -1,0 +1,26 @@
+{
+  "fromVersion": "2013.3.1204",
+  "toVersion": "2013.3.1316",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadSpreadsheetDialog",
+      "Member": "DialogResult",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "With Q3 2013 the IRadSpreadsheetDialog interface is replaced with IRadSpreadsheetDialogContent."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Spreadsheet.dll",
+      "Type": "IRadSpreadsheetDialog<TContext>",
+      "Member": "ShowDialog",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TContext)",
+      "New": "",
+      "Message": "With Q3 2013 the IRadSpreadsheetDialog<TContext> interface is replaced with IRadSpreadsheetDialogContent."
+    }
+  ]
+}

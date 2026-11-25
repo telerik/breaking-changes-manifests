@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2021.3.914",
+  "toVersion": "2021.3.1109",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "IDocumentEditorPresenter",
+      "Member": "IsFocusable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is only used in the Silverlight version of RadRichTextBox. For WPF use System.Windows.UIElement.Focusable. The property will be removed from the WPF code base with R1 2023."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentPrintLayoutPresenter",
+      "Member": "IsFocusable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is only used in the Silverlight version of RadRichTextBox. For WPF use System.Windows.UIElement.Focusable. The property will be removed from the WPF code base with R1 2023."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DocumentWebLayoutPresenter",
+      "Member": "IsFocusable",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "This property is only used in the Silverlight version of RadRichTextBox. For WPF use System.Windows.UIElement.Focusable. The property will be removed from the WPF code base with R1 2023."
+    }
+  ]
+}

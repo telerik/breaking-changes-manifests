@@ -1,0 +1,4146 @@
+{
+  "fromVersion": "2012.2.607",
+  "toVersion": "2012.2.725",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.Data.dll",
+      "Type": "RadDataForm",
+      "Member": "LabelStylePropertyProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LabelStylePropertyProperty' removed from 'RadDataForm'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.DataVisualization.dll",
+      "Type": "MiniMap",
+      "Member": "OnApplyTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'OnApplyTemplate' removed from 'MiniMap'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "AlignmentAdorner",
+      "Member": "Diagram",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Diagram' removed from 'AlignmentAdorner'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "AlignmentAdorner",
+      "Member": "DiagramProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DiagramProperty' removed from 'AlignmentAdorner'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "AlignmentAdorner",
+      "Member": "ResetTheme",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ResetTheme' removed from 'AlignmentAdorner'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.Diagrams.dll",
+      "Type": "DiagramAdornerBase",
+      "Member": "DiagramHost",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DiagramHost' removed from 'DiagramAdornerBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RadListBoxDragDropHelper' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'RadListBoxDragDropHelper' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "Drop",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, FrameworkElement, Object, Type)",
+      "New": "",
+      "Message": "The method 'Drop' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "FindDraggedItem",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'FindDraggedItem' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "FindDragSource",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'FindDragSource' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "FindDropItemsControl",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement, Object)",
+      "New": "",
+      "Message": "The method 'FindDropItemsControl' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "FindDropTarget",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'FindDropTarget' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls",
+      "Type": "RadListBoxDragDropHelper",
+      "Member": "GetDraggedItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(FrameworkElement)",
+      "New": "",
+      "Message": "The method 'GetDraggedItems' removed from 'RadListBoxDragDropHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerInitializeContext",
+      "Member": "Page",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Page' removed from 'UILayerInitializeContext'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerInitializeContext",
+      "Member": "Resources",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Resources' removed from 'UILayerInitializeContext'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerInitializeContext",
+      "Member": "UIHelper",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'UIHelper' removed from 'UILayerInitializeContext'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "AddAfter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, IUILayer)",
+      "New": "",
+      "Message": "The method 'AddAfter' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "AddBefore",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String, IUILayer)",
+      "New": "",
+      "Message": "The method 'AddBefore' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "AddFirst",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'AddFirst' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "AddLast",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'AddLast' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "Clear",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Clear' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "Contains",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'Contains' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "Contains",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'Contains' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "CopyTo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer[], Int32)",
+      "New": "",
+      "Message": "The method 'CopyTo' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "Count",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Count' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "GetEnumerator",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetEnumerator' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "GetLayerByName",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'GetLayerByName' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "IsReadOnly",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsReadOnly' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "Remove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'Remove' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerStack",
+      "Member": "Remove",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IUILayer)",
+      "New": "",
+      "Message": "The method 'Remove' removed from 'UILayerStack'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerUpdateContext",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Rect)",
+      "New": "",
+      "Message": "Constructor of 'UILayerUpdateContext' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.FixedDocumentViewers.dll",
+      "Type": "UILayerUpdateContext",
+      "Member": "Viewport",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Viewport' removed from 'UILayerUpdateContext'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "CellProxy",
+      "Member": "Value",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Value' removed from 'CellProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "CellProxy",
+      "Member": "ValueProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ValueProperty' removed from 'CellProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellEditingTemplateSelector",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'CellEditingTemplateSelector' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellEditingTemplateSelector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'CellEditingTemplateSelector' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellEditingTemplateSelector",
+      "Member": "DatePickerTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DatePickerTemplate' removed from 'CellEditingTemplateSelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellEditingTemplateSelector",
+      "Member": "SelectTemplate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, DependencyObject)",
+      "New": "",
+      "Message": "The method 'SelectTemplate' removed from 'CellEditingTemplateSelector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "CellInfo",
+      "Member": "GetFormattedValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetFormattedValue' removed from 'CellInfo'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinition",
+      "Member": "GetItemValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object)",
+      "New": "",
+      "Message": "The method 'GetItemValue' removed from 'ColumnDefinition'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinitionBase",
+      "Member": "CellEditTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellEditTemplate' removed from 'ColumnDefinitionBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinitionBase",
+      "Member": "CellEditTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CellEditTemplateProperty' removed from 'ColumnDefinitionBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinitionBase",
+      "Member": "CellTemplate",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CellTemplate' removed from 'ColumnDefinitionBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "ColumnDefinitionBase",
+      "Member": "CellTemplateProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CellTemplateProperty' removed from 'ColumnDefinitionBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'EventProxy' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'EventProxy' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "End",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'End' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "EndProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'EndProperty' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "OriginalEvent",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'OriginalEvent' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "OriginalEventProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OriginalEventProperty' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "Progress",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Progress' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "ProgressProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ProgressProperty' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "Start",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Start' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "StartProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'StartProperty' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "Subject",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Subject' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView",
+      "Type": "EventProxy",
+      "Member": "SubjectProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SubjectProperty' removed from 'EventProxy'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttDragResizeVisualState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'GanttDragResizeVisualState' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttDragResizeVisualState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Point, IEnumerable, IEnumerable`1, FrameworkElement, Object)",
+      "New": "",
+      "Message": "Constructor of 'GanttDragResizeVisualState' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttDragResizeVisualState",
+      "Member": "DraggedResizedData",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DraggedResizedData' removed from 'GanttDragResizeVisualState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttItemsPresenter",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragDropBehavior' removed from 'GanttItemsPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttItemsPresenter",
+      "Member": "DragVisualCueStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragVisualCueStyle' removed from 'GanttItemsPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttItemsPresenter",
+      "Member": "ResizeBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ResizeBehavior' removed from 'GanttItemsPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "GanttItemsPresenter",
+      "Member": "ResizeVisualCueStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ResizeVisualCueStyle' removed from 'GanttItemsPresenter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "Relation",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'Relation' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "Relation",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IDependency, IDateRange)",
+      "New": "",
+      "Message": "Constructor of 'Relation' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "Relation",
+      "Member": "From",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'From' removed from 'Relation'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "Relation",
+      "Member": "To",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'To' removed from 'Relation'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "Relation",
+      "Member": "Type",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Type' removed from 'Relation'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GanttView.dll",
+      "Type": "RelationInfo",
+      "Member": "Relation",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Relation' removed from 'RelationInfo'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "LambdaColumnFilterDescriptor",
+      "Member": "LambdaExpression",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'LambdaExpression' removed from 'LambdaColumnFilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MemberColumnFilterDescriptor",
+      "Member": "Member",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Member' removed from 'MemberColumnFilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.GridView.dll",
+      "Type": "MemberColumnFilterDescriptor",
+      "Member": "MemberType",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'MemberType' removed from 'MemberColumnFilterDescriptor'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "EnableScrollDuringDrag",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'EnableScrollDuringDrag' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ScheduleViewBase",
+      "Member": "EnableScrollDuringDragProperty",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'EnableScrollDuringDragProperty' removed from 'ScheduleViewBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ShowDialogEventArgs",
+      "Member": "DialogViewModel",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DialogViewModel' removed from 'ShowDialogEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ViewDeifinitionCollection",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ViewDeifinitionCollection' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ViewDeifinitionCollection",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ViewDeifinitionCollection' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ReadOnlyBehavior",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IReadOnlySettings)",
+      "New": "",
+      "Message": "Constructor of 'ReadOnlyBehavior' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.ScheduleView.dll",
+      "Type": "ReadOnlyBehavior",
+      "Member": "ReadOnlySettings",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ReadOnlySettings' removed from 'ReadOnlyBehavior'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "HorizontalSnappingLine",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'HorizontalSnappingLine' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1f",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass1f' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1f",
+      "Member": "<ApplySnap>b__1d",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SnapItem)",
+      "New": "",
+      "Message": "The method '<ApplySnap>b__1d' removed from '<>c__DisplayClass1f'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1f",
+      "Member": "<ApplySnap>b__1e",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SnapItem)",
+      "New": "",
+      "Message": "The method '<ApplySnap>b__1e' removed from '<>c__DisplayClass1f'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1f",
+      "Member": "left",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'left' removed from '<>c__DisplayClass1f'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1f",
+      "Member": "right",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'right' removed from '<>c__DisplayClass1f'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "HorizontalSnappingLine",
+      "Member": "End",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'End' removed from 'HorizontalSnappingLine'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "HorizontalSnappingLine",
+      "Member": "Start",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Start' removed from 'HorizontalSnappingLine'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "SnappingLinesCalculatedEventArgs",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'SnappingLinesCalculatedEventArgs' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "SnappingLinesCalculatedEventArgs",
+      "Member": "HorizontalSnappingLines",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HorizontalSnappingLines' removed from 'SnappingLinesCalculatedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "SnappingLinesCalculatedEventArgs",
+      "Member": "VerticalSnappingLines",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'VerticalSnappingLines' removed from 'SnappingLinesCalculatedEventArgs'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "AlignmentService",
+      "Member": "SnapPoint",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "The method 'SnapPoint' removed from 'AlignmentService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "VerticalSnappingLine",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'VerticalSnappingLine' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1b",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass1b' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1b",
+      "Member": "<ApplySnap>b__19",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SnapItem)",
+      "New": "",
+      "Message": "The method '<ApplySnap>b__19' removed from '<>c__DisplayClass1b'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1b",
+      "Member": "<ApplySnap>b__1a",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(SnapItem)",
+      "New": "",
+      "Message": "The method '<ApplySnap>b__1a' removed from '<>c__DisplayClass1b'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1b",
+      "Member": "bottom",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'bottom' removed from '<>c__DisplayClass1b'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "AlignmentService",
+      "Type": "<>c__DisplayClass1b",
+      "Member": "top",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'top' removed from '<>c__DisplayClass1b'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "VerticalSnappingLine",
+      "Member": "End",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'End' removed from 'VerticalSnappingLine'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "VerticalSnappingLine",
+      "Member": "Start",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Start' removed from 'VerticalSnappingLine'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ColorUtilities' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "ByteArrayToHexString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte[])",
+      "New": "",
+      "Message": "The method 'ByteArrayToHexString' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "ColorFromBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Brush, Color)",
+      "New": "",
+      "Message": "The method 'ColorFromBrush' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "ColorFromString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'ColorFromString' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "ColorToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color)",
+      "New": "",
+      "Message": "The method 'ColorToString' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "FromAngle",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double)",
+      "New": "",
+      "Message": "The method 'FromAngle' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "FromArgb",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Byte, Byte, Byte, Byte)",
+      "New": "",
+      "Message": "The method 'FromArgb' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "FromHsl",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Double, Double, Double)",
+      "New": "",
+      "Message": "The method 'FromHsl' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "HexStringFromSolidColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color)",
+      "New": "",
+      "Message": "The method 'HexStringFromSolidColor' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "HexStringToByteArray",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'HexStringToByteArray' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "Multiply",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color, Double)",
+      "New": "",
+      "Message": "The method 'Multiply' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "NamedColors",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'NamedColors' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "NamedColorsRgb",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'NamedColorsRgb' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "Parse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The method 'Parse' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "Parse",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The method 'Parse' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "ParseToBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'ParseToBrush' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "RandomBlues",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RandomBlues' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "RandomBrush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'RandomBrush' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "RgbToHsl",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color)",
+      "New": "",
+      "Message": "The method 'RgbToHsl' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "StringToColor",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'StringToColor' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "Sum",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color, Color)",
+      "New": "",
+      "Message": "The method 'Sum' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorUtilities",
+      "Member": "ToValue",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Color)",
+      "New": "",
+      "Message": "The method 'ToValue' removed from 'ColorUtilities'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ColorVector' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ColorVector' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'ColorVector' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": "A",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'A' removed from 'ColorVector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": "B",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'B' removed from 'ColorVector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": "G",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'G' removed from 'ColorVector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ColorVector",
+      "Member": "R",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'R' removed from 'ColorVector'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "CommandNames",
+      "Member": "ResizeShape",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ResizeShape' removed from 'CommandNames'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "CommandNames",
+      "Member": "ResizeShapes",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ResizeShapes' removed from 'CommandNames'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "AllowCopy",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AllowCopy' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "AllowCut",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AllowCut' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "AllowDelete",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AllowDelete' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "AllowPaste",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AllowPaste' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "IsConnectorsManipulationEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsConnectorsManipulationEnabled' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "IsDraggingEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsDraggingEnabled' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "IsManipulationAdornerVisible",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsManipulationAdornerVisible' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "IsResizingEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsResizingEnabled' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraph",
+      "Member": "IsRotationEnabled",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsRotationEnabled' removed from 'IGraph'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IGraphInternal",
+      "Member": "SelectionBounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectionBounds' removed from 'IGraphInternal'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IServiceLocator",
+      "Member": "AlignmentService",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'AlignmentService' removed from 'IServiceLocator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IServiceLocator",
+      "Member": "ManipulationService",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ManipulationService' removed from 'IServiceLocator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ITool",
+      "Member": "IsSuspended",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsSuspended' removed from 'ITool'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IToolService",
+      "Member": "SuspendAllTools",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SuspendAllTools' removed from 'IToolService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IToolService",
+      "Member": "SuspendOtherTools",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITool)",
+      "New": "",
+      "Message": "The method 'SuspendOtherTools' removed from 'IToolService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "IToolService",
+      "Member": "UnsuspendAllTools",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UnsuspendAllTools' removed from 'IToolService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'KnownBrushes' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Black",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Black' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Blue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Blue' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "BlueWhiteGradient",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BlueWhiteGradient' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Cyan",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Cyan' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "DimGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DimGray' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Gray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Gray' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Green",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Green' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "LightGoldenrodYellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightGoldenrodYellow' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "LightGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightGray' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "LightLightGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightLightGray' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "LightYellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightYellow' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Red",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Red' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "SeaGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SeaGreen' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Silver",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Silver' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "SteelBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SteelBlue' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Transparent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Transparent' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "White",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'White' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownBrushes",
+      "Member": "Yellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Yellow' removed from 'KnownBrushes'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'KnownColors' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "AliceBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AliceBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "AntiqueWhite",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'AntiqueWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Aqua",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Aqua' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Aquamarine",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Aquamarine' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Azure",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Azure' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Beige",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Beige' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Bisque",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Bisque' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Black",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Black' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "BlanchedAlmond",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BlanchedAlmond' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Blue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Blue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "BlueViolet",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BlueViolet' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Brown",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Brown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "BurlyWood",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'BurlyWood' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "CadetBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CadetBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Chartreuse",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Chartreuse' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Chocolate",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Chocolate' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Coral",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Coral' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "CornflowerBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CornflowerBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "CornSilk",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'CornSilk' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Crimson",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Crimson' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Cyan",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Cyan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkCyan",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkCyan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkGoldenrod",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkGoldenrod' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkKhaki",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkKhaki' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkMagenta",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkMagenta' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkOliveGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkOliveGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkOrange",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkOrange' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkOrchid",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkOrchid' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkRed",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSalmon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkSalmon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSeaGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkSeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSlateBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkSlateBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkSlateGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkSlateGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkTurquoise",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkTurquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DarkViolet",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DarkViolet' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DeepPink",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DeepPink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DeepSkyBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DeepSkyBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DimGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DimGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "DodgerBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'DodgerBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Firebrick",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Firebrick' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "FloralWhite",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'FloralWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "ForestGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'ForestGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Fuchsia",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Fuchsia' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Gainsboro",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Gainsboro' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "GhostWhite",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'GhostWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Gold",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Gold' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Goldenrod",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Goldenrod' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Gray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Gray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Green",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Green' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "GreenYellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'GreenYellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Honeydew",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Honeydew' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "HotPink",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'HotPink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "IndianRed",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'IndianRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Indigo",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Indigo' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Ivory",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Ivory' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Khaki",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Khaki' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Lavender",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Lavender' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LavenderBlush",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LavenderBlush' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LawnGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LawnGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LemonChiffon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LemonChiffon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightCoral",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightCoral' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightCyan",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightCyan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightGoldenrodYellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightGoldenrodYellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightLightGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightLightGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightPink",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightPink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightSalmon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightSalmon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightSeaGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightSeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightSkyBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightSkyBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightSlateGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightSlateGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightSteelBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightSteelBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LightYellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LightYellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Lime",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Lime' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "LimeGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'LimeGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Linen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Linen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Magenta",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Magenta' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Maroon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Maroon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumAquamarine",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumAquamarine' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumOrchid",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumOrchid' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumPurple",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumPurple' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumSeaGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumSeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumSlateBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumSlateBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumSpringGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumSpringGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumTurquoise",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumTurquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MediumVioletRed",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MediumVioletRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MidnightBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MidnightBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MintCream",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MintCream' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "MistyRose",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'MistyRose' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Moccasin",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Moccasin' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "NavajoWhite",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'NavajoWhite' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Navy",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Navy' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "OldLace",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OldLace' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Olive",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Olive' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "OliveDrab",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OliveDrab' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Orange",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Orange' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "OrangeRed",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'OrangeRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Orchid",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Orchid' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PaleGoldenrod",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PaleGoldenrod' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PaleGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PaleGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PaleTurquoise",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PaleTurquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PaleVioletRed",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PaleVioletRed' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PapayaWhip",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PapayaWhip' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PeachPuff",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PeachPuff' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Peru",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Peru' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Pink",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Pink' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Plum",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Plum' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "PowderBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'PowderBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Purple",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Purple' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Red",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Red' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "RosyBrown",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RosyBrown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "RoyalBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'RoyalBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SaddleBrown",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SaddleBrown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Salmon",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Salmon' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SandyBrown",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SandyBrown' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SeaGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SeaGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SeaShell",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SeaShell' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Sienna",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Sienna' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Silver",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Silver' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SkyBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SkyBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SlateBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SlateBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SlateGray",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SlateGray' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Snow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Snow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SpringGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SpringGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "SteelBlue",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'SteelBlue' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Tan",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Tan' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Teal",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Teal' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Thistle",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Thistle' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Tomato",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Tomato' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Transparent",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Transparent' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Turquoise",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Turquoise' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Violet",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Violet' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Wheat",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Wheat' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "White",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'White' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "WhiteSmoke",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'WhiteSmoke' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "Yellow",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'Yellow' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "KnownColors",
+      "Member": "YellowGreen",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'YellowGreen' removed from 'KnownColors'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationPointService",
+      "Member": "ManipulateToPosition",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "The method 'ManipulateToPosition' removed from 'ManipulationPointService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationPointService",
+      "Member": "UpdateManipulation",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Point)",
+      "New": "",
+      "Message": "The method 'UpdateManipulation' removed from 'ManipulationPointService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationService",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'ManipulationService' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationService",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IGraphInternal, IServiceLocator)",
+      "New": "",
+      "Message": "Constructor of 'ManipulationService' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationService",
+      "Member": "InflatedSelectionBounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'InflatedSelectionBounds' removed from 'ManipulationService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ManipulationService",
+      "Member": "SelectionBounds",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'SelectionBounds' removed from 'ManipulationService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DownUpRouter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DownUpRouter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DownUpRouter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IConnection, Double)",
+      "New": "",
+      "Message": "Constructor of 'DownUpRouter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DownUpRouter",
+      "Member": "GetRoutePoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRoutePoints' removed from 'DownUpRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DownUpRouter",
+      "Member": "GetRouterSpecificRectHorizontalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectHorizontalPoints' removed from 'DownUpRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DownUpRouter",
+      "Member": "GetRouterSpecificRectVerticalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectVerticalPoints' removed from 'DownUpRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "DownUpRouter",
+      "Member": "SetSourceAndTargetConnectors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetSourceAndTargetConnectors' removed from 'DownUpRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "LeftRightRouter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'LeftRightRouter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "LeftRightRouter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IConnection, Double)",
+      "New": "",
+      "Message": "Constructor of 'LeftRightRouter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "LeftRightRouter",
+      "Member": "GetRoutePoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRoutePoints' removed from 'LeftRightRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "LeftRightRouter",
+      "Member": "GetRouterSpecificRectHorizontalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectHorizontalPoints' removed from 'LeftRightRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "LeftRightRouter",
+      "Member": "GetRouterSpecificRectVerticalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectVerticalPoints' removed from 'LeftRightRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "LeftRightRouter",
+      "Member": "SetSourceAndTargetConnectors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetSourceAndTargetConnectors' removed from 'LeftRightRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "RightLeftRouter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'RightLeftRouter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "RightLeftRouter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IConnection, Double)",
+      "New": "",
+      "Message": "Constructor of 'RightLeftRouter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "RightLeftRouter",
+      "Member": "GetRoutePoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRoutePoints' removed from 'RightLeftRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "RightLeftRouter",
+      "Member": "GetRouterSpecificRectHorizontalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectHorizontalPoints' removed from 'RightLeftRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "RightLeftRouter",
+      "Member": "GetRouterSpecificRectVerticalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectVerticalPoints' removed from 'RightLeftRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "RightLeftRouter",
+      "Member": "SetSourceAndTargetConnectors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetSourceAndTargetConnectors' removed from 'RightLeftRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TipOverTreeRouter",
+      "Member": "GetRoutePoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRoutePoints' removed from 'TipOverTreeRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TipOverTreeRouter",
+      "Member": "GetRouterSpecificRectHorizontalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectHorizontalPoints' removed from 'TipOverTreeRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TipOverTreeRouter",
+      "Member": "GetRouterSpecificRectVerticalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectVerticalPoints' removed from 'TipOverTreeRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TipOverTreeRouter",
+      "Member": "SetSourceAndTargetConnectors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetSourceAndTargetConnectors' removed from 'TipOverTreeRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "Connection",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Connection' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "ConnectionSpacing",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ConnectionSpacing' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "CreateRouter",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(TreeLayoutType, IConnection, Double)",
+      "New": "",
+      "Message": "The method 'CreateRouter' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "GetRoutePoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRoutePoints' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "GetRouterSpecificRectHorizontalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectHorizontalPoints' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "GetRouterSpecificRectVerticalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectVerticalPoints' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "SetConnectorsWhenShapesOverlap",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetConnectorsWhenShapesOverlap' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "TreeRouterBase",
+      "Member": "SetSourceAndTargetConnectors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetSourceAndTargetConnectors' removed from 'TreeRouterBase'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "UpDownRouter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'UpDownRouter' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "UpDownRouter",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(IConnection, Double)",
+      "New": "",
+      "Message": "Constructor of 'UpDownRouter' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "UpDownRouter",
+      "Member": "GetRoutePoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetRoutePoints' removed from 'UpDownRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "UpDownRouter",
+      "Member": "GetRouterSpecificRectHorizontalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectHorizontalPoints' removed from 'UpDownRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "UpDownRouter",
+      "Member": "GetRouterSpecificRectVerticalPoints",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Boolean, Rect)",
+      "New": "",
+      "Message": "The method 'GetRouterSpecificRectVerticalPoints' removed from 'UpDownRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core",
+      "Type": "UpDownRouter",
+      "Member": "SetSourceAndTargetConnectors",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SetSourceAndTargetConnectors' removed from 'UpDownRouter'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'Pen' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'Pen' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'Pen' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'Pen' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'Pen' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": "Brush",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Brush' removed from 'Pen'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": "Clone",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Clone' removed from 'Pen'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": "DashStyle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DashStyle' removed from 'Pen'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": "Thickness",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'Thickness' removed from 'Pen'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "Pen",
+      "Member": "ToString",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'ToString' removed from 'Pen'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "RectExtensions",
+      "Member": "RotationPoint",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Rect)",
+      "New": "",
+      "Message": "The method 'RotationPoint' removed from 'RectExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "RotationService",
+      "Member": "CurrentAngle",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'CurrentAngle' removed from 'RotationService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "RotationService",
+      "Member": "InitiateRotate",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'InitiateRotate' removed from 'RotationService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationExtensions",
+      "Member": "FromXml",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'FromXml' removed from 'SerializationExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationExtensions",
+      "Member": "FromXml",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(String)",
+      "New": "",
+      "Message": "The method 'FromXml' removed from 'SerializationExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationExtensions",
+      "Member": "GetBrush",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Object, String)",
+      "New": "",
+      "Message": "The method 'GetBrush' removed from 'SerializationExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationExtensions",
+      "Member": "GetBrushInfo",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Brush, String)",
+      "New": "",
+      "Message": "The method 'GetBrushInfo' removed from 'SerializationExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "SerializationExtensions",
+      "Member": "ToXml",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Brush)",
+      "New": "",
+      "Message": "The method 'ToXml' removed from 'SerializationExtensions'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ToolService",
+      "Member": "SuspendAllTools",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'SuspendAllTools' removed from 'ToolService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ToolService",
+      "Member": "SuspendOtherTools",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(ITool)",
+      "New": "",
+      "Message": "The method 'SuspendOtherTools' removed from 'ToolService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Diagrams.Core.dll",
+      "Type": "ToolService",
+      "Member": "UnsuspendAllTools",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'UnsuspendAllTools' removed from 'ToolService'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'DelayedExecution' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action, Int64)",
+      "New": "",
+      "Message": "Constructor of 'DelayedExecution' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Action, Int64)",
+      "New": "",
+      "Message": "Constructor of 'DelayedExecution' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Utils",
+      "Type": "<>c__DisplayClass2",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass2' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Utils",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<>4__this",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>4__this' removed from '<>c__DisplayClass2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Utils",
+      "Type": "<>c__DisplayClass2",
+      "Member": "<ExecuteAction>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method '<ExecuteAction>b__0' removed from '<>c__DisplayClass2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Utils",
+      "Type": "<>c__DisplayClass2",
+      "Member": "asynch",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'asynch' removed from '<>c__DisplayClass2'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'DelayedExecution'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": "Execute",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'Execute' removed from 'DelayedExecution'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Utils",
+      "Type": "HaltSwithc",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'HaltSwithc' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Utils",
+      "Type": "HaltSwithc",
+      "Member": "halted",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'halted' removed from 'HaltSwithc'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": "NextAction",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'NextAction' removed from 'DelayedExecution'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.dll",
+      "Type": "DelayedExecution",
+      "Member": "WaitInterval",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'WaitInterval' removed from 'DelayedExecution'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<>c__DisplayClass1",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of '<>c__DisplayClass1' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<>c__DisplayClass1",
+      "Member": "<GetChar>b__0",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "The method '<GetChar>b__0' removed from '<>c__DisplayClass1'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<>c__DisplayClass1",
+      "Member": "glyphId",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'glyphId' removed from '<>c__DisplayClass1'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<>c__DisplayClass1",
+      "Member": "typeface",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'typeface' removed from '<>c__DisplayClass1'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "(Int32)",
+      "New": "",
+      "Message": "Constructor of '<EnumerateChildrenOfType>d__3<T>' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": "<>3__collection",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>3__collection' removed from '<EnumerateChildrenOfType>d__3<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": "<>7__wrap6",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>7__wrap6' removed from '<EnumerateChildrenOfType>d__3<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": "<>7__wrap8",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<>7__wrap8' removed from '<EnumerateChildrenOfType>d__3<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": "<ce>5__4",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<ce>5__4' removed from '<EnumerateChildrenOfType>d__3<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": "<el>5__5",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field '<el>5__5' removed from '<EnumerateChildrenOfType>d__3<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Classes",
+      "Type": "<EnumerateChildrenOfType>d__3<T>",
+      "Member": "collection",
+      "MemberKind": "Field",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The field 'collection' removed from '<EnumerateChildrenOfType>d__3<T>'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "EmptyRangaGenerator",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'EmptyRangaGenerator' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "EmptyRangaGenerator",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'EmptyRangaGenerator' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "EmptyRangaGenerator",
+      "Member": "GetRanges",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "(IDateRange)",
+      "New": "",
+      "Message": "The method 'GetRanges' removed from 'EmptyRangaGenerator'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "DataConverter",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DataConverter' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "DragDropBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragDropBehavior' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "DragVisualProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DragVisualProvider' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "HighlightSlots",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'HighlightSlots' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "IsResizeFromEnd",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsResizeFromEnd' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "ItemsSource",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ItemsSource' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "ResizeBehavior",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ResizeBehavior' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "DragAndDropInteractionHelper",
+      "Member": "ResizeVisualProvider",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'ResizeVisualProvider' removed from 'DragAndDropInteractionHelper'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "",
+      "New": "",
+      "Message": "Type 'IteractionState' has been removed. Remove all usages and check release notes for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": ".ctor",
+      "MemberKind": "Constructor",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "Constructor of 'IteractionState' removed. Use the parameterless constructor or a static factory method instead."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": "DestinationSlot",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'DestinationSlot' removed from 'IteractionState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": "EditingEngine",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'EditingEngine' removed from 'IteractionState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": "GetItems",
+      "MemberKind": "Method",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The method 'GetItems' removed from 'IteractionState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": "IsControlDown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsControlDown' removed from 'IteractionState'. Check the updated API for a replacement."
+    },
+    {
+      "Assembly": "Telerik.Windows.Scheduling.Core.dll",
+      "Type": "IteractionState",
+      "Member": "IsShiftDown",
+      "MemberKind": "Property",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The property 'IsShiftDown' removed from 'IteractionState'. Check the updated API for a replacement."
+    }
+  ]
+}
