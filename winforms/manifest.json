@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "rules": [
     {
+      "fromVersion": "2026.4.1111",
+      "toVersion": "2026.4.1202",
+      "file": "2026.4.1111-to-2026.4.1202.json",
+      "commit": "4c48b570f0f40c06ce7647c4801db88df022a685",
+      "sha256": "8ea35443ca7e477b1999cc4ed870e8c00f99f7171b13a6b30047858f7c1c5543",
+      "dependencies": [
+        {
+          "product": "dpl",
+          "fromVersion": "2026.4.1109",
+          "toVersion": "2026.4.1127"
+        }
+      ]
+    },
+    {
       "fromVersion": "2026.3.1007",
       "toVersion": "2026.4.1111",
       "file": "2026.3.1007-to-2026.4.1111.json",

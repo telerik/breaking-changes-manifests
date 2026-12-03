@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "rules": [
     {
+      "fromVersion": "2026.4.1109",
+      "toVersion": "2026.4.1127",
+      "file": "2026.4.1109-to-2026.4.1127.json",
+      "commit": "3392c48bd46d9730009cc74677802190b9aa9e17",
+      "sha256": "6db001064eb7ce7eb0f7f6f8ab676ca8324e7984aa6d39e75e30a30fe663aa25"
+    },
+    {
       "fromVersion": "2026.3.1006",
       "toVersion": "2026.4.1109",
       "file": "2026.3.1006-to-2026.4.1109.json",

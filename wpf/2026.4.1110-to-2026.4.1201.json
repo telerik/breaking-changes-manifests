@@ -1,0 +1,176 @@
+{
+  "fromVersion": "2026.4.1110",
+  "toVersion": "2026.4.1201",
+  "changes": [
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "SemanticIconToXmlSourceConverter",
+      "Member": "",
+      "MemberKind": "",
+      "ChangeKind": "TypeRemoved",
+      "Old": "Telerik.Windows.Controls.Licensing.SemanticIconToXmlSourceConverter",
+      "New": "",
+      "Message": "Type 'SemanticIconToXmlSourceConverter' has been removed. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "Message",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Message' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ActionLink",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ActionLink' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "MessageIcon",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MessageIcon' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "Title",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'Title' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ButtonText",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ButtonText' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "SecondaryActionMessage",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SecondaryActionMessage' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "SecondaryActionKeyword",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SecondaryActionKeyword' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "SecondaryActionLink",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SecondaryActionLink' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "MessageProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MessageProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ActionLinkProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ActionLinkProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "MessageIconProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'MessageIconProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "TitleProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'TitleProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "ButtonTextProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'ButtonTextProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "SecondaryActionMessageProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SecondaryActionMessageProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "SecondaryActionKeywordProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SecondaryActionKeywordProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    },
+    {
+      "Assembly": "Telerik.Windows.Controls.dll",
+      "Type": "TrialMessageBanner",
+      "Member": "SecondaryActionLinkProperty",
+      "MemberKind": "",
+      "ChangeKind": "Removed",
+      "Old": "",
+      "New": "",
+      "Message": "The member 'SecondaryActionLinkProperty' removed from 'TrialMessageBanner'. Trial/licensing UI redesigned; not intended for public use."
+    }
+  ]
+}
