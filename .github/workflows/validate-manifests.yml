@@ -1,0 +1,62 @@
+name: Validate manifests
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    # Daily: detect pinned commits/URLs that stopped resolving (e.g. history rewrite).
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Override (repository/organization variable) when rules move off GitHub Raw.
+  MANIFEST_URL_TEMPLATE: ${{ vars.MANIFEST_URL_TEMPLATE }}
+
+jobs:
+  local:
+    name: Schema, semantics and Git pins
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Full history is required to resolve every pinned commit.
+          fetch-depth: 0
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate manifests and pinned revisions
+        run: python scripts/validate_manifests.py local
+
+  remote:
+    name: Raw URL reachability and digests
+    needs: local
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Verify pinned rule URLs
+        if: github.ref != 'refs/heads/main'
+        run: python scripts/validate_manifests.py remote
+
+      # On main, also wait for the mutable manifest URLs to serve the committed manifests.
+      - name: Verify pinned rule URLs and the main manifest URLs
+        if: github.ref == 'refs/heads/main'
+        run: python scripts/validate_manifests.py remote --main-ref main

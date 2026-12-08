@@ -69,6 +69,32 @@ The manifest catalogs the available rulesets, the product-version transitions th
 
 Commit rule files first, then calculate their SHA-256 digests and update the affected manifest entries with the full commit SHA and digest. Commit the manifest separately so it references an existing Git commit. Git history pins each file revision; unchanged entries can retain their existing commit SHAs.
 
+[`scripts/generate_manifest_entries.py`](scripts/generate_manifest_entries.py) automates the digest step. It finds rule files added or modified on the current branch (compared with the merge base of `origin/main`, or `--base <ref>`), pins each to the last commit on `HEAD` that touched it, and computes the SHA-256 of the file's bytes at that commit. Existing `dependencies` are kept; add or edit them by hand for new entries. Uncommitted rule files are skipped with a warning.
+
+```text
+python scripts/generate_manifest_entries.py                  # print changed entries in manifest.json format
+python scripts/generate_manifest_entries.py --product wpf    # limit to one product
+python scripts/generate_manifest_entries.py --write          # merge entries into each product's manifest.json
+```
+
+With several products, the printed output is an object keyed by product name.
+
+## Validation (CI)
+
+[`.github/workflows/validate-manifests.yml`](.github/workflows/validate-manifests.yml) runs on pull requests, pushes to `main`, daily, and on demand. It uses [`scripts/validate_manifests.py`](scripts/validate_manifests.py) (Python 3.10+, standard library only):
+
+```text
+python scripts/validate_manifests.py local                    # schema, semantics, paths, versions, Git pins
+python scripts/validate_manifests.py remote                   # pinned rule URLs resolve and match sha256
+python scripts/validate_manifests.py remote --main-ref main   # also: main manifest URLs serve the committed manifests
+python -m unittest discover -s tests                          # validator tests
+```
+
+- `local` fails if a manifest or rule file is malformed, if `file` does not equal `<fromVersion>-to-<toVersion>.json`, if a dependency references an unknown product or version, or if a pinned `commit` is missing, unreachable from `HEAD`, lacks the file, or has bytes that do not match `sha256`. It warns (does not fail) when a rule file is not yet registered or has changed since its pinned revision, which is expected between the rule commit and the manifest commit.
+- `remote` fetches `https://raw.githubusercontent.com/{owner}/{repo}/{commit}/{product}/{file}` for every entry, retrying transient errors and propagation delays. On `main` it also waits for `.../main/{product}/manifest.json` to serve the committed manifest.
+- The URL template is configurable with `--url-template` or the `MANIFEST_URL_TEMPLATE` environment variable / repository variable, using the `{repository}`, `{ref}`, `{product}`, and `{file}` placeholders.
+- Pinned commits must stay reachable: do not force-push or rewrite `main`, and merge PRs with merge commits so rule commits referenced by the manifest keep their SHAs.
+
 ## Consumers
 
 The manifests are primarily intended for Telerik tooling, including Telerik CLI's `migrate` command, to assist developers when upgrading Telerik UI products between versions.
