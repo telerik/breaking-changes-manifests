@@ -14,6 +14,14 @@ RULE = {"fromVersion": "1.0.0", "toVersion": "2.0.0", "changes": [{
     "Assembly": "A.dll", "Type": "T", "Member": "", "MemberKind": "", "ChangeKind": "TypeRemoved",
     "Old": "", "New": "", "Message": "m"}]}
 
+ASPNETCORE_RULE = {"fromVersion": "1.0.0", "toVersion": "2.0.0", "changes": [
+    {"changeType": "MemberRenamed", "surface": "HtmlHelper", "typeName": "T", "member": "Old",
+     "newMember": "New", "valueMap": {"old": "New"}, "autoFixable": True},
+    {"changeType": "MemberRemoved", "surface": "TagHelper", "attributeName": "color",
+     "valueTypeName": "T", "member": "Old", "replacement": "New", "autoFixable": False},
+    {"changeType": "TypeRemoved", "surface": "HtmlHelper", "typeName": "T", "autoFixable": False},
+]}
+
 
 def dump(obj) -> bytes:
     return (json.dumps(obj, indent=2) + "\n").encode()
@@ -102,6 +110,63 @@ class LocalTests(RepoTestCase):
         report = vm.check_local(self.root)
         self.assertEqual(report.errors, [])
         self.assertEqual(len(report.warnings), 2)
+
+    def add_aspnetcore_rule(self, rule):
+        (self.root / "aspnetcore").mkdir()
+        data = dump(rule)
+        name = "1.0.0-to-2.0.0.json"
+        self.write(f"aspnetcore/{name}", data)
+        commit = self.commit("aspnetcore rule")
+        entry = {"fromVersion": "1.0.0", "toVersion": "2.0.0", "file": name,
+                 "commit": commit, "sha256": hashlib.sha256(data).hexdigest()}
+        self.write("aspnetcore/manifest.json", dump({"schemaVersion": 1, "rules": [entry]}))
+        self.commit("aspnetcore manifest")
+
+    def test_aspnetcore_working_tree_and_pinned_rules_use_product_schema(self):
+        self.add_aspnetcore_rule(ASPNETCORE_RULE)
+        self.assertEqual(vm.check_local(self.root).errors, [])
+
+        invalid = {**ASPNETCORE_RULE, "changes": [{**ASPNETCORE_RULE["changes"][0], "autoFixable": "true"}]}
+        self.write("aspnetcore/1.0.0-to-2.0.0.json", dump(invalid))
+        report = vm.check_local(self.root)
+        self.assertEqual(len(report.errors), 1)
+        self.assertErrorContains(report, "'autoFixable' must be a boolean")
+
+    def test_aspnetcore_pinned_rules_are_validated_independently(self):
+        invalid = {**ASPNETCORE_RULE, "changes": [{**ASPNETCORE_RULE["changes"][0], "unexpected": "x"}]}
+        self.add_aspnetcore_rule(invalid)
+        self.write("aspnetcore/1.0.0-to-2.0.0.json", dump(ASPNETCORE_RULE))
+        report = vm.check_local(self.root)
+        self.assertEqual(len(report.errors), 1)
+        self.assertErrorContains(report, "unknown keys: ['unexpected']")
+        self.assertIn(" @ ", report.errors[0])
+
+
+class RuleSchemaTests(unittest.TestCase):
+    def validate(self, product, change):
+        report = vm.Report()
+        vm.validate_rule_file(product, {**RULE, "changes": [change]}, "rule.json", None, report)
+        return report.errors
+
+    def test_aspnetcore_invalid_fields_fail(self):
+        base = ASPNETCORE_RULE["changes"][0]
+        cases = [
+            ({k: v for k, v in base.items() if k != "surface"}, "missing keys: ['surface']"),
+            ({**base, "surfaec": "HtmlHelper"}, "unknown keys: ['surfaec']"),
+            ({**base, "typeName": 1}, "non-string values: ['typeName']"),
+            ({**base, "changeType": ""}, "'changeType' must be non-empty"),
+            ({**base, "autoFixable": 1}, "'autoFixable' must be a boolean"),
+            ({**base, "valueMap": []}, "'valueMap' must be an object with string keys and values"),
+            ({**base, "valueMap": {"old": 1}}, "'valueMap' must be an object with string keys and values"),
+        ]
+        for change, expected in cases:
+            with self.subTest(expected=expected, change=change):
+                self.assertTrue(any(expected in error for error in self.validate("aspnetcore", change)))
+
+    def test_other_products_keep_existing_change_schema(self):
+        self.assertEqual(self.validate("wpf", RULE["changes"][0]), [])
+        self.assertTrue(any("missing keys" in error
+                            for error in self.validate("wpf", ASPNETCORE_RULE["changes"][0])))
 
 
 class RemoteTests(RepoTestCase):
