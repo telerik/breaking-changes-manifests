@@ -1,0 +1,124 @@
+{
+  "fromVersion": "2026.1.212",
+  "toVersion": "2026.1.325",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CheckBoxTagHelper",
+      "tagName": "kendo-checkbox",
+      "member": "Value",
+      "attributeName": "value",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.EditorMessagesSettingsTagHelper",
+      "tagName": "editor-messages-settings",
+      "member": "Style",
+      "attributeName": "style",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.EditorMessagesSettingsTagHelper",
+      "tagName": "editor-messages-settings",
+      "member": "FormatBlock",
+      "attributeName": "format-block",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.OrgChartEditableSettingsTagHelper",
+      "tagName": "org-chart-editable-settings",
+      "member": "Form",
+      "attributeName": "form",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.TaskBoardEditableSettingsTagHelper",
+      "tagName": "task-board-editable-settings",
+      "member": "Form",
+      "attributeName": "form",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.TextAreaTagHelper",
+      "tagName": "kendo-textarea",
+      "member": "Cols",
+      "attributeName": "cols",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.WizardStepTagHelper",
+      "tagName": "wizard-step",
+      "member": "Form",
+      "attributeName": "form",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.TextAreaBuilder",
+      "member": "Cols",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatBuilder",
+      "member": "SuggestedActionsScrollable",
+      "newMember": "SuggestedActionsLayoutMode",
+      "valueMap": {
+        "true": "SuggestionsLayoutMode.Scrollable"
+      },
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatBuilder",
+      "member": "SuggestionsScrollable",
+      "newMember": "SuggestionsLayoutMode",
+      "valueMap": {
+        "true": "SuggestionsLayoutMode.Scrollable"
+      },
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "tagName": "kendo-chat",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "member": "SuggestedActionsScrollable",
+      "newMember": "SuggestedActionsLayoutMode",
+      "attributeName": "suggested-actions-scrollable",
+      "valueMap": {
+        "true": "SuggestionsLayoutMode.Scrollable"
+      },
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "tagName": "kendo-chat",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "member": "SuggestionsScrollable",
+      "newMember": "SuggestionsLayoutMode",
+      "attributeName": "suggestions-scrollable",
+      "valueMap": {
+        "true": "SuggestionsLayoutMode.Scrollable"
+      },
+      "autoFixable": true
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "fromVersion": "2025.2.702",
+  "toVersion": "2025.3.812",
+  "changes": [
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ActionSheetActionButtonTagHelper",
+      "tagName": "action-button",
+      "member": "FillMode",
+      "attributeName": "fill-mode",
+      "enumType": "Kendo.Mvc.UI.ButtonFillMode",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ActionSheetActionButtonTagHelper",
+      "tagName": "action-button",
+      "member": "Rounded",
+      "attributeName": "rounded",
+      "enumType": "Kendo.Mvc.UI.Rounded",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ActionSheetActionButtonTagHelper",
+      "tagName": "action-button",
+      "member": "Size",
+      "attributeName": "size",
+      "enumType": "Kendo.Mvc.UI.ComponentSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ActionSheetActionButtonTagHelper",
+      "tagName": "action-button",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "enumType": "Kendo.Mvc.UI.ThemeColor",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ActionSheetItemTagHelper",
+      "tagName": "action-sheet-item",
+      "member": "Group",
+      "attributeName": "group",
+      "enumType": "Kendo.Mvc.UI.ActionSheetItemGroup",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartLegendItemHighlightMarkersBorderSettingsTagHelper",
+      "tagName": "chart-legend-item-highlight-markers-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartLegendItemMarkersBorderSettingsTagHelper",
+      "tagName": "chart-legend-item-markers-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartSeriesLabelsToBorderSettingsTagHelper",
+      "tagName": "chart-series-labels-to-border-settings",
+      "member": "DashTypeHandler",
+      "attributeName": "dash-type-handler",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartSeriesLegendItemHighlightMarkersBorderSettingsTagHelper",
+      "tagName": "chart-series-legend-item-highlight-markers-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CircularGaugeGaugeAreaBorderSettingsTagHelper",
+      "tagName": "circular-gauge-gauge-area-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CircularGaugeScaleLabelsBorderSettingsTagHelper",
+      "tagName": "circular-gauge-scale-labels-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CircularGaugeScaleLabelsSettingsTagHelper",
+      "tagName": "circular-gauge-scale-labels-settings",
+      "member": "Position",
+      "attributeName": "position",
+      "enumType": "Kendo.Mvc.UI.CircularGaugeScaleLabelsPosition",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CircularGaugeTagHelper",
+      "tagName": "kendo-circulargauge",
+      "member": "RenderAs",
+      "attributeName": "render-as",
+      "enumType": "Kendo.Mvc.UI.RenderingMode",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.RadioButtonTagHelper",
+      "tagName": "kendo-radiobutton",
+      "member": "Size",
+      "attributeName": "size",
+      "enumType": "Kendo.Mvc.UI.ComponentSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisCrosshairTooltipBorderSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-crosshair-tooltip-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorSelectMousewheelSettingsTagHelper",
+      "tagName": "stock-chart-navigator-select-mousewheel-settings",
+      "member": "Zoom",
+      "attributeName": "zoom",
+      "enumType": "Kendo.Mvc.UI.ChartZoomDirection",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ActionSheetActionButtonBuilder",
+      "member": "FillMode",
+      "enumType": "Kendo.Mvc.UI.ButtonFillMode",
+      "parentComponent": "ActionSheet",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ActionSheetActionButtonBuilder",
+      "member": "Rounded",
+      "enumType": "Kendo.Mvc.UI.Rounded",
+      "parentComponent": "ActionSheet",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ActionSheetActionButtonBuilder",
+      "member": "Size",
+      "enumType": "Kendo.Mvc.UI.ComponentSize",
+      "parentComponent": "ActionSheet",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ActionSheetActionButtonBuilder",
+      "member": "ThemeColor",
+      "enumType": "Kendo.Mvc.UI.ThemeColor",
+      "parentComponent": "ActionSheet",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ActionSheetItemBuilder",
+      "member": "Group",
+      "enumType": "Kendo.Mvc.UI.ActionSheetItemGroup",
+      "parentComponent": "ActionSheet",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChartSeriesLabelsToBorderSettingsBuilder",
+      "member": "DashTypeHandler",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.CircularGaugeBuilder",
+      "member": "RenderAs",
+      "enumType": "Kendo.Mvc.UI.RenderingMode",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.CircularGaugeGaugeAreaBorderSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.CircularGaugeScaleLabelsBorderSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.CircularGaugeScaleLabelsSettingsBuilder",
+      "member": "Position",
+      "enumType": "Kendo.Mvc.UI.CircularGaugeScaleLabelsPosition",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.EditorToolBuilder",
+      "member": "ToolTip",
+      "autoFixable": true
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.FormGridGutterSettingsTagHelper",
+      "tagName": "form-grid-gutter-settings",
+      "member": "Rows",
+      "attributeName": "rows",
+      "autoFixable": false
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.FormGridGutterSettingsTagHelper",
+      "tagName": "form-grid-gutter-settings",
+      "member": "Cols",
+      "attributeName": "cols",
+      "autoFixable": false
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.FormGridGutterSettingsBuilder",
+      "member": "Rows",
+      "autoFixable": false
+    }
+  ]
+}

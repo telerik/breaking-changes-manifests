@@ -1,0 +1,22 @@
+{
+  "fromVersion": "2026.3.811",
+  "toVersion": "2026.3.1015",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChainOfThoughtThoughtBuilder",
+      "member": "Children",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChainOfThoughtThoughtTagHelper",
+      "tagName": "thought",
+      "member": "Children",
+      "attributeName": "children",
+      "autoFixable": true
+    }
+  ]
+}
