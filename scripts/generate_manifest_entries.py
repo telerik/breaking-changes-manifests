@@ -82,7 +82,7 @@ def generate(root: Path, base: str, products: set[str] | None = None,
         report = vm.Report()
         doc = vm.load_json(data, path, report)
         if doc is not None:
-            vm.validate_rule_file(doc, path, name, report)
+            vm.validate_rule_file(product, doc, path, name, report)
         for err in report.errors:
             warn(err)
 

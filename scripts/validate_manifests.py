@@ -44,6 +44,12 @@ ENTRY_OPTIONAL = {"dependencies"}
 DEPENDENCY_KEYS = {"product", "fromVersion", "toVersion"}
 RULE_KEYS = {"fromVersion", "toVersion", "changes"}
 CHANGE_KEYS = {"Assembly", "Type", "Member", "MemberKind", "ChangeKind", "Old", "New", "Message"}
+ASPNETCORE_CHANGE_REQUIRED = {"changeType", "surface", "autoFixable"}
+ASPNETCORE_STRING_KEYS = {
+    "changeType", "surface", "typeName", "member", "newMember", "tagName", "attributeName",
+    "enumType", "oldEnumType", "parentComponent", "replacement", "valueTypeName",
+}
+ASPNETCORE_CHANGE_KEYS = ASPNETCORE_STRING_KEYS | {"autoFixable", "valueMap"}
 
 
 @dataclass
@@ -134,7 +140,29 @@ class Git:
 # Schema validation
 # ---------------------------------------------------------------------------
 
-def validate_rule_file(doc: object, where: str, expected_name: str | None, report: Report) -> None:
+def validate_aspnetcore_change(change: dict, where: str, index: int, report: Report) -> None:
+    missing = ASPNETCORE_CHANGE_REQUIRED - change.keys()
+    extra = change.keys() - ASPNETCORE_CHANGE_KEYS
+    if missing:
+        report.error(where, f"changes[{index}] missing keys: {sorted(missing)}")
+    if extra:
+        report.error(where, f"changes[{index}] unknown keys: {sorted(extra)}")
+    bad = [k for k in ASPNETCORE_STRING_KEYS & change.keys() if not isinstance(change[k], str)]
+    if bad:
+        report.error(where, f"changes[{index}] non-string values: {sorted(bad)}")
+    for key in ("changeType", "surface"):
+        if key in change and isinstance(change[key], str) and not change[key]:
+            report.error(where, f"changes[{index}] {key!r} must be non-empty")
+    if "autoFixable" in change and not isinstance(change["autoFixable"], bool):
+        report.error(where, f"changes[{index}] 'autoFixable' must be a boolean")
+    if "valueMap" in change:
+        value_map = change["valueMap"]
+        if not isinstance(value_map, dict) or any(
+                not isinstance(k, str) or not isinstance(v, str) for k, v in value_map.items()):
+            report.error(where, f"changes[{index}] 'valueMap' must be an object with string keys and values")
+
+
+def validate_rule_file(product: str, doc: object, where: str, expected_name: str | None, report: Report) -> None:
     if not isinstance(doc, dict):
         report.error(where, "rule file must be a JSON object")
         return
@@ -158,6 +186,9 @@ def validate_rule_file(doc: object, where: str, expected_name: str | None, repor
     for i, change in enumerate(changes):
         if not isinstance(change, dict):
             report.error(where, f"changes[{i}] must be an object")
+            continue
+        if product == "aspnetcore":
+            validate_aspnetcore_change(change, where, i, report)
             continue
         missing, extra = CHANGE_KEYS - change.keys(), change.keys() - CHANGE_KEYS
         if missing:
@@ -305,7 +336,7 @@ def check_local(root: Path, head: str = "HEAD") -> Report:
                 continue
             doc = load_json(path.read_bytes(), where, report)
             if doc is not None:
-                validate_rule_file(doc, where, path.name, report)
+                validate_rule_file(product, doc, where, path.name, report)
             if path.name not in listed:
                 report.warn(where, f"rule file is not registered in {product}/{MANIFEST_NAME}")
 
@@ -338,7 +369,7 @@ def check_local(root: Path, head: str = "HEAD") -> Report:
             pinned_where = f"{where} @ {e['commit'][:12]}"
             pinned = load_json(blob, pinned_where, report)
             if pinned is not None:
-                validate_rule_file(pinned, pinned_where, e["file"], report)
+                validate_rule_file(product, pinned, pinned_where, e["file"], report)
             current = root / product / e["file"]
             if not current.is_file():
                 report.warn(where, "file is no longer present in the working tree; pinned revision still resolves")

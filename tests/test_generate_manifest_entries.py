@@ -7,7 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import generate_manifest_entries as gen  # noqa: E402
 import validate_manifests as vm  # noqa: E402
-from test_validate_manifests import RULE, RepoTestCase, dump  # noqa: E402
+from test_validate_manifests import ASPNETCORE_RULE, RULE, RepoTestCase, dump  # noqa: E402
 
 DEPS = [{"product": "q", "fromVersion": "1.0.0", "toVersion": "2.0.0"}]
 
@@ -54,6 +54,18 @@ class GenerateTests(RepoTestCase):
         self.write("p/2.0.0-to-3.0.0.json", dump({**RULE, "fromVersion": "2.0.0", "toVersion": "3.0.0"}))
         self.assertEqual(self.generate(), {})
         self.assertTrue(any("uncommitted" in w for w in self.warnings), self.warnings)
+
+    def test_aspnetcore_rule_validation_uses_product_schema(self):
+        (self.root / "aspnetcore").mkdir()
+        self.write("aspnetcore/1.0.0-to-2.0.0.json", dump(ASPNETCORE_RULE))
+        invalid = {**ASPNETCORE_RULE, "fromVersion": "2.0.0", "toVersion": "3.0.0",
+                   "changes": [{**ASPNETCORE_RULE["changes"][0], "autoFixable": "true"}]}
+        self.write("aspnetcore/2.0.0-to-3.0.0.json", dump(invalid))
+        self.commit("aspnetcore rules")
+
+        self.assertEqual(len(self.generate()["aspnetcore"]), 2)
+        self.assertEqual(len(self.warnings), 1)
+        self.assertIn("'autoFixable' must be a boolean", self.warnings[0])
 
     def test_write_merges_into_manifest_and_validates(self):
         self.write("p/2.0.0-to-3.0.0.json", dump({**RULE, "fromVersion": "2.0.0", "toVersion": "3.0.0"}))
