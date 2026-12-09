@@ -91,6 +91,7 @@ python -m unittest discover -s tests                          # validator tests
 ```
 
 - `local` fails if a manifest or rule file is malformed, if `file` does not equal `<fromVersion>-to-<toVersion>.json`, if a dependency references an unknown product or version, or if a pinned `commit` is missing, unreachable from `HEAD`, lacks the file, or has bytes that do not match `sha256`. It warns (does not fail) when a rule file is not yet registered or has changed since its pinned revision, which is expected between the rule commit and the manifest commit.
+- Rule files share the same version-transition structure, but ASP.NET Core change records use their own field names and types. Local validation applies the product's change-record schema to both working-tree and pinned rule files.
 - `remote` fetches `https://raw.githubusercontent.com/{owner}/{repo}/{commit}/{product}/{file}` for every entry, retrying transient errors and propagation delays. On `main` it also waits for `.../main/{product}/manifest.json` to serve the committed manifest.
 - The URL template is configurable with `--url-template` or the `MANIFEST_URL_TEMPLATE` environment variable / repository variable, using the `{repository}`, `{ref}`, `{product}`, and `{file}` placeholders.
 - Pinned commits must stay reachable: do not force-push or rewrite `main`, and merge PRs with merge commits so rule commits referenced by the manifest keep their SHAs.
