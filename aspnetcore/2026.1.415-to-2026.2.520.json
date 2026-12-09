@@ -1,0 +1,655 @@
+{
+  "fromVersion": "2026.1.415",
+  "toVersion": "2026.2.520",
+  "changes": [
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.AvatarTagHelper",
+      "tagName": "kendo-avatar",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "oldEnumType": "Kendo.Mvc.UI.ThemeColor",
+      "enumType": "Kendo.Mvc.UI.AvatarThemeColor",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ButtonTagHelper",
+      "tagName": "kendo-button",
+      "member": "Size",
+      "attributeName": "size",
+      "oldEnumType": "Kendo.Mvc.UI.ComponentSize",
+      "enumType": "Kendo.Mvc.UI.ButtonSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DialogTagHelper",
+      "tagName": "kendo-dialog",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.SmartPasteButtonTagHelper",
+      "tagName": "kendo-smartpastebutton",
+      "member": "Size",
+      "attributeName": "size",
+      "oldEnumType": "Kendo.Mvc.UI.ComponentSize",
+      "enumType": "Kendo.Mvc.UI.ButtonSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ToggleButtonTagHelper",
+      "tagName": "kendo-togglebutton",
+      "member": "Size",
+      "attributeName": "size",
+      "oldEnumType": "Kendo.Mvc.UI.ComponentSize",
+      "enumType": "Kendo.Mvc.UI.ButtonSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.WindowTagHelper",
+      "tagName": "kendo-window",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.AvatarBuilder",
+      "member": "ThemeColor",
+      "oldEnumType": "Kendo.Mvc.UI.ThemeColor",
+      "enumType": "Kendo.Mvc.UI.AvatarThemeColor",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ButtonBuilder",
+      "member": "Size",
+      "oldEnumType": "Kendo.Mvc.UI.ComponentSize",
+      "enumType": "Kendo.Mvc.UI.ButtonSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DialogBuilder",
+      "member": "ThemeColor",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.SmartPasteButtonBuilder",
+      "member": "Size",
+      "oldEnumType": "Kendo.Mvc.UI.ComponentSize",
+      "enumType": "Kendo.Mvc.UI.ButtonSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ToggleButtonBuilder",
+      "member": "Size",
+      "oldEnumType": "Kendo.Mvc.UI.ComponentSize",
+      "enumType": "Kendo.Mvc.UI.ButtonSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.WindowBuilder",
+      "member": "ThemeColor",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AppBarThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AppBarThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AppBarThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Info",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Success",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Warning",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Error",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Null",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Default",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Inverted",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Default",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Info",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Success",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Warning",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Error",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Info",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Success",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Warning",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Error",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Info",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Success",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Warning",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Error",
+      "autoFixable": false
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AppBarThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AppBarThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AppBarThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Null",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Light",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BadgeColor",
+      "member": "Default",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.BottomNavigationThemeColor",
+      "member": "Default",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.AvatarThemeColor",
+      "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "fromVersion": "2024.4.1112",
+  "toVersion": "2025.1.211",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CalendarTagHelper",
+      "tagName": "kendo-calendar",
+      "member": "Month",
+      "attributeName": "month",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.MultiViewCalendarTagHelper",
+      "tagName": "kendo-multiviewcalendar",
+      "member": "Month",
+      "attributeName": "month",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridColumnGroupBuilder",
+      "member": "Column",
+      "autoFixable": true
+    }
+  ]
+}

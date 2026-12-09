@@ -1,0 +1,353 @@
+{
+  "fromVersion": "2025.4.1321",
+  "toVersion": "2026.1.212",
+  "changes": [
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramConnectionDefaultsEndCapStrokeSettingsTagHelper",
+      "tagName": "diagram-connection-defaults-end-cap-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramConnectionDefaultsStartCapStrokeSettingsTagHelper",
+      "tagName": "diagram-connection-defaults-start-cap-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramConnectionEndCapStrokeSettingsTagHelper",
+      "tagName": "diagram-connection-end-cap-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramConnectionStartCapStrokeSettingsTagHelper",
+      "tagName": "diagram-connection-start-cap-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramEditableResizeHandlesHoverStrokeSettingsTagHelper",
+      "tagName": "diagram-editable-resize-handles-hover-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramEditableResizeHandlesStrokeSettingsTagHelper",
+      "tagName": "diagram-editable-resize-handles-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramSelectableStrokeSettingsTagHelper",
+      "tagName": "diagram-selectable-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeConnectorDefaultsHoverStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-connector-defaults-hover-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeConnectorDefaultsStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-connector-defaults-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeConnectorHoverStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-connector-hover-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeConnectorStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-connector-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeDefaultsConnectorDefaultsHoverStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-defaults-connector-defaults-hover-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeDefaultsConnectorDefaultsStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-defaults-connector-defaults-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeDefaultsConnectorHoverStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-defaults-connector-hover-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeDefaultsConnectorStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-defaults-connector-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeDefaultsStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-defaults-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.DiagramShapeStrokeSettingsTagHelper",
+      "tagName": "diagram-shape-stroke-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridTagHelper",
+      "tagName": "kendo-grid",
+      "member": "StatusBarTemplate",
+      "attributeName": "status-bar-template",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridTagHelper",
+      "tagName": "kendo-grid",
+      "member": "StatusBarTemplateId",
+      "attributeName": "status-bar-template-id",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridTagHelper",
+      "tagName": "kendo-grid",
+      "member": "StatusBarTemplateView",
+      "attributeName": "status-bar-template-view",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramConnectionDefaultsEndCapStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramConnectionDefaultsStartCapStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramConnectionEndCapStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramConnectionStartCapStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramEditableResizeHandlesHoverStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramEditableResizeHandlesStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramSelectableStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeConnectorDefaultsHoverStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeConnectorDefaultsStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeConnectorHoverStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeConnectorStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeDefaultsConnectorDefaultsHoverStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeDefaultsConnectorDefaultsStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeDefaultsConnectorHoverStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeDefaultsConnectorStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeDefaultsStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.DiagramShapeStrokeSettingsBuilder",
+      "member": "DashType",
+      "enumType": "Kendo.Mvc.UI.DiagramDashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridBuilder",
+      "member": "StatusBarTemplateId",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridBuilder",
+      "member": "StatusBarTemplateView",
+      "autoFixable": true
+    }
+  ]
+}

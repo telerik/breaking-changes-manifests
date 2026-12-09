@@ -1,0 +1,43 @@
+{
+  "fromVersion": "2026.2.520",
+  "toVersion": "2026.3.811",
+  "changes": [
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
+      "tagName": "grid-messages-commands-settings",
+      "member": "Canceledit",
+      "newMember": "CancelEdit",
+      "attributeName": "cancel-edit",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
+      "tagName": "grid-messages-commands-settings",
+      "member": "Columnchooser",
+      "newMember": "ColumnChooser",
+      "attributeName": "column-chooser",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
+      "tagName": "grid-messages-commands-settings",
+      "member": "Selectall",
+      "newMember": "SelectAll",
+      "attributeName": "select-all",
+      "autoFixable": true
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.SchedulerEditableSettingsBuilder",
+      "member": "Window",
+      "autoFixable": false
+    }
+  ]
+}

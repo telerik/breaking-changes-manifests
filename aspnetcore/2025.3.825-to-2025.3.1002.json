@@ -1,0 +1,150 @@
+{
+  "fromVersion": "2025.3.825",
+  "toVersion": "2025.3.1002",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsDateSettingsTagHelper",
+      "tagName": "grid-filterable-operators-date-settings",
+      "member": "Eq",
+      "attributeName": "eq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsDateSettingsTagHelper",
+      "tagName": "grid-filterable-operators-date-settings",
+      "member": "Neq",
+      "attributeName": "neq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsDateSettingsTagHelper",
+      "tagName": "grid-filterable-operators-date-settings",
+      "member": "Isnull",
+      "attributeName": "isnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsDateSettingsTagHelper",
+      "tagName": "grid-filterable-operators-date-settings",
+      "member": "Isnotnull",
+      "attributeName": "isnotnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsEnumsSettingsTagHelper",
+      "tagName": "grid-filterable-operators-enums-settings",
+      "member": "Eq",
+      "attributeName": "eq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsEnumsSettingsTagHelper",
+      "tagName": "grid-filterable-operators-enums-settings",
+      "member": "Neq",
+      "attributeName": "neq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsEnumsSettingsTagHelper",
+      "tagName": "grid-filterable-operators-enums-settings",
+      "member": "Isnull",
+      "attributeName": "isnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsEnumsSettingsTagHelper",
+      "tagName": "grid-filterable-operators-enums-settings",
+      "member": "Isnotnull",
+      "attributeName": "isnotnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsNumberSettingsTagHelper",
+      "tagName": "grid-filterable-operators-number-settings",
+      "member": "Eq",
+      "attributeName": "eq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsNumberSettingsTagHelper",
+      "tagName": "grid-filterable-operators-number-settings",
+      "member": "Neq",
+      "attributeName": "neq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsNumberSettingsTagHelper",
+      "tagName": "grid-filterable-operators-number-settings",
+      "member": "Isnull",
+      "attributeName": "isnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsNumberSettingsTagHelper",
+      "tagName": "grid-filterable-operators-number-settings",
+      "member": "Isnotnull",
+      "attributeName": "isnotnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsStringSettingsTagHelper",
+      "tagName": "grid-filterable-operators-string-settings",
+      "member": "Eq",
+      "attributeName": "eq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsStringSettingsTagHelper",
+      "tagName": "grid-filterable-operators-string-settings",
+      "member": "Neq",
+      "attributeName": "neq",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsStringSettingsTagHelper",
+      "tagName": "grid-filterable-operators-string-settings",
+      "member": "Isnull",
+      "attributeName": "isnull",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsStringSettingsTagHelper",
+      "tagName": "grid-filterable-operators-string-settings",
+      "member": "Isnotnull",
+      "attributeName": "isnotnull",
+      "autoFixable": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "fromVersion": "2025.3.1002",
+  "toVersion": "2025.4.1111",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ButtonBadgeSettingsTagHelper",
+      "tagName": "badge",
+      "member": "Fill",
+      "attributeName": "fill",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ButtonBadgeSettingsBuilder",
+      "member": "Fill",
+      "autoFixable": true
+    }
+  ]
+}

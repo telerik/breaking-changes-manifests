@@ -1,0 +1,88 @@
+{
+  "fromVersion": "2026.3.1015",
+  "toVersion": "2026.4.1111",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ButtonBadgeSettingsBuilder",
+      "member": "Shape",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ButtonGroupItemBadgeSettingsBuilder",
+      "member": "Shape",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ToggleButtonBadgeSettingsBuilder",
+      "member": "Shape",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ButtonBadgeSettingsTagHelper",
+      "tagName": "badge",
+      "member": "Shape",
+      "attributeName": "shape",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ButtonGroupItemBadgeSettingsTagHelper",
+      "tagName": "badge",
+      "member": "Shape",
+      "attributeName": "shape",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ToggleButtonBadgeSettingsTagHelper",
+      "tagName": "badge",
+      "member": "Shape",
+      "attributeName": "shape",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
+      "tagName": "commands",
+      "member": "ColumnChooser",
+      "newMember": "Columnchooser",
+      "attributeName": "column-chooser",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
+      "tagName": "commands",
+      "member": "SelectAll",
+      "newMember": "Selectall",
+      "attributeName": "select-all",
+      "autoFixable": true
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridPinnableSettingsBuilder",
+      "member": "Bottom",
+      "autoFixable": false
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridPinnableSettingsBuilder",
+      "member": "Top",
+      "autoFixable": false
+    }
+  ]
+}

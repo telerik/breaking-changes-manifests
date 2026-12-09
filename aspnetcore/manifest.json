@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "fromVersion": "2026.3.1015",
+      "toVersion": "2026.4.1111",
+      "file": "2026.3.1015-to-2026.4.1111.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "3e7cf69a892901073bbd250ca8d9e2e5475def8ac3514b02c029604a332a0ecd"
+    },
+    {
+      "fromVersion": "2026.3.811",
+      "toVersion": "2026.3.1015",
+      "file": "2026.3.811-to-2026.3.1015.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "a7e793e59a84248865b415dcc2f7a0c7ceee121f468550beab86edb675a0c754"
+    },
+    {
+      "fromVersion": "2026.2.520",
+      "toVersion": "2026.3.811",
+      "file": "2026.2.520-to-2026.3.811.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "3c4428761939f97fe5e0aa5d76610c0cbc56114324faa3d89b310e83c3fd2358"
+    },
+    {
+      "fromVersion": "2026.1.415",
+      "toVersion": "2026.2.520",
+      "file": "2026.1.415-to-2026.2.520.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "f59e8c5b4fb4b8660b21f7c05316cecb2ce86d368e9caba6ea47da3a8a4b501e"
+    },
+    {
+      "fromVersion": "2026.1.325",
+      "toVersion": "2026.1.415",
+      "file": "2026.1.325-to-2026.1.415.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "86407f30f5c17e9839fb8ed742b343658d239d874b3bf51157e217329abfec4f"
+    },
+    {
+      "fromVersion": "2026.1.212",
+      "toVersion": "2026.1.325",
+      "file": "2026.1.212-to-2026.1.325.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "e5dc50e54485976eb09fcf4ce12559044d2629d581a2216c72b212fb302599c4"
+    },
+    {
+      "fromVersion": "2025.4.1321",
+      "toVersion": "2026.1.212",
+      "file": "2025.4.1321-to-2026.1.212.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "6e356ba882545fa94d3d5e40a6ef4ac7ef3fee32e0d7eb1044aacacc94af96c3"
+    },
+    {
+      "fromVersion": "2025.4.1217",
+      "toVersion": "2025.4.1321",
+      "file": "2025.4.1217-to-2025.4.1321.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "7ce36c56ae4660b567062dc8c11c9f97c1802a302f7c0336fb8fe25988a5d54c"
+    },
+    {
+      "fromVersion": "2025.4.1111",
+      "toVersion": "2025.4.1217",
+      "file": "2025.4.1111-to-2025.4.1217.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "a757677b30ae10e3ad0a41f8d94c1a4b908651629d14b4240d58eb8d4ca0a15c"
+    },
+    {
+      "fromVersion": "2025.3.1002",
+      "toVersion": "2025.4.1111",
+      "file": "2025.3.1002-to-2025.4.1111.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "ca352c5f7600d548dad2b024f0c112331ce53ed0a0d6ac79d00f1125a08b4768"
+    },
+    {
+      "fromVersion": "2025.3.825",
+      "toVersion": "2025.3.1002",
+      "file": "2025.3.825-to-2025.3.1002.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "85ab33cec97c109b242f6bb010bf51f6ab7b56e1f1125a29a9aeb2430cf5c5b5"
+    },
+    {
+      "fromVersion": "2025.3.812",
+      "toVersion": "2025.3.825",
+      "file": "2025.3.812-to-2025.3.825.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "f7ca44a5b8afb582f6b90d66047ae0b73fca205d4b8b760ee972342f6a914d65"
+    },
+    {
+      "fromVersion": "2025.2.702",
+      "toVersion": "2025.3.812",
+      "file": "2025.2.702-to-2025.3.812.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "4152c71cb54633bfc331fc045602f5abdb39f56d66ab49a6ee8bf6806f0b4665"
+    },
+    {
+      "fromVersion": "2025.2.520",
+      "toVersion": "2025.2.702",
+      "file": "2025.2.520-to-2025.2.702.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "473fee487476dcb13f29e9460709084d3313152300d0bfe4bf49772461040607"
+    },
+    {
+      "fromVersion": "2025.1.227",
+      "toVersion": "2025.2.520",
+      "file": "2025.1.227-to-2025.2.520.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "024654ac4192bebe86ceeccbdba637f7c736e133aa805c2f183d598b1a9fb542"
+    },
+    {
+      "fromVersion": "2025.1.211",
+      "toVersion": "2025.1.227",
+      "file": "2025.1.211-to-2025.1.227.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "2cc4e42433a65eafbcd8b8ca5f61277e6bfef0bbe3f9cabaf98106700ae4246e"
+    },
+    {
+      "fromVersion": "2024.4.1112",
+      "toVersion": "2025.1.211",
+      "file": "2024.4.1112-to-2025.1.211.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "82aa2d3d7181357d7c5a5b97534e812a5b390ed914d819969bf8b51f24b15a67"
+    },
+    {
+      "fromVersion": "2024.3.1015",
+      "toVersion": "2024.4.1112",
+      "file": "2024.3.1015-to-2024.4.1112.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "351075cb499bf5626291c482958b85a89ff91dd1ee2581d48d8840e197913897"
+    },
+    {
+      "fromVersion": "2024.3.806",
+      "toVersion": "2024.3.1015",
+      "file": "2024.3.806-to-2024.3.1015.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "efd9dbabf76e74081d7a29e9a6f3b2ac2d4250c239e3f0e6758b4b030483d714"
+    },
+    {
+      "fromVersion": "2024.2.514",
+      "toVersion": "2024.3.806",
+      "file": "2024.2.514-to-2024.3.806.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "8d6010cc7aece44053102f81bc5f7b616b3ae4feab14ca5a86af42268e9f063d"
+    },
+    {
+      "fromVersion": "2024.1.319",
+      "toVersion": "2024.2.514",
+      "file": "2024.1.319-to-2024.2.514.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "a92e07f50e1fa7f1831de8f89e35b16e036fbfaf807bd119f946311f787bdd19"
+    },
+    {
+      "fromVersion": "2024.1.130",
+      "toVersion": "2024.1.319",
+      "file": "2024.1.130-to-2024.1.319.json",
+      "commit": "33cf2d28fccf047bfd7b8fbb7b5967525d68f1ea",
+      "sha256": "a7f6d821f1cd2d1b960e95b2c328204a0e16dc3aa05faebda45314fcd4d357f0"
+    }
+  ]
+}

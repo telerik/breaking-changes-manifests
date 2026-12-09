@@ -1,0 +1,15 @@
+{
+  "fromVersion": "2026.1.325",
+  "toVersion": "2026.1.415",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.EditorTagHelper",
+      "tagName": "kendo-editor",
+      "member": "StyleSheets",
+      "attributeName": "style-sheets",
+      "autoFixable": true
+    }
+  ]
+}

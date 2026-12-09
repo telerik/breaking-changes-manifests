@@ -1,0 +1,125 @@
+{
+  "fromVersion": "2025.4.1111",
+  "toVersion": "2025.4.1217",
+  "changes": [
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ArcGaugeScaleLabelsSettingsTagHelper",
+      "tagName": "arc-gauge-scale-labels-settings",
+      "member": "Position",
+      "attributeName": "position",
+      "oldEnumType": "Kendo.Mvc.UI.ArcGaugeScaleLabelsPosition",
+      "enumType": "Kendo.Mvc.UI.GaugeScaleLabelsPosition",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.CircularGaugeScaleLabelsSettingsTagHelper",
+      "tagName": "circular-gauge-scale-labels-settings",
+      "member": "Position",
+      "attributeName": "position",
+      "oldEnumType": "Kendo.Mvc.UI.CircularGaugeScaleLabelsPosition",
+      "enumType": "Kendo.Mvc.UI.GaugeScaleLabelsPosition",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisLabelsBorderSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-labels-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisLineSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-line-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisMajorGridLinesSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-major-grid-lines-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisMinorGridLinesSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-minor-grid-lines-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisNotesLabelBorderSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-notes-label-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorCategoryAxisTitleBorderSettingsTagHelper",
+      "tagName": "stock-chart-navigator-category-axis-title-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorPaneBorderSettingsTagHelper",
+      "tagName": "stock-chart-navigator-pane-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.StockChartNavigatorPaneTitleBorderSettingsTagHelper",
+      "tagName": "stock-chart-navigator-pane-title-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "oldEnumType": "Kendo.Mvc.UI.ChartDashType",
+      "enumType": "Kendo.Mvc.UI.DashType",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ArcGaugeScaleLabelsSettingsBuilder",
+      "member": "Position",
+      "oldEnumType": "Kendo.Mvc.UI.ArcGaugeScaleLabelsPosition",
+      "enumType": "Kendo.Mvc.UI.GaugeScaleLabelsPosition",
+      "autoFixable": true
+    }
+  ]
+}

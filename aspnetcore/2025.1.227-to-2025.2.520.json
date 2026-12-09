@@ -1,0 +1,87 @@
+{
+  "fromVersion": "2025.1.227",
+  "toVersion": "2025.2.520",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartAxisDefaultsCrosshairTooltipBorderSettingsTagHelper",
+      "tagName": "chart-axis-defaults-crosshair-tooltip-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartCategoryAxisCrosshairTooltipBorderSettingsTagHelper",
+      "tagName": "chart-category-axis-crosshair-tooltip-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartValueAxisCrosshairTooltipBorderSettingsTagHelper",
+      "tagName": "chart-value-axis-crosshair-tooltip-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartXAxisCrosshairTooltipBorderSettingsTagHelper",
+      "tagName": "chart-x-axis-crosshair-tooltip-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChartYAxisCrosshairTooltipBorderSettingsTagHelper",
+      "tagName": "chart-y-axis-crosshair-tooltip-border-settings",
+      "member": "DashType",
+      "attributeName": "dash-type",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.GridPageableSettingsTagHelper",
+      "tagName": "grid-pageable-settings",
+      "member": "Position",
+      "attributeName": "position",
+      "oldEnumType": "Kendo.Mvc.UI.GridPagerPosition",
+      "enumType": "Kendo.Mvc.UI.PagerPosition",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.PagerMessagesSettingsTagHelper",
+      "tagName": "pager-messages-settings",
+      "member": "NumbersSelectLabel",
+      "attributeName": "numbers-select-label",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridPageableSettingsBuilder",
+      "member": "Position",
+      "oldEnumType": "Kendo.Mvc.UI.GridPagerPosition",
+      "enumType": "Kendo.Mvc.UI.PagerPosition",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.PagerMessagesSettingsBuilder",
+      "member": "NumbersSelectLabel",
+      "autoFixable": true
+    }
+  ]
+}

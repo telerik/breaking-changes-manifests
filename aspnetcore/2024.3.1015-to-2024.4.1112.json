@@ -1,0 +1,25 @@
+{
+  "fromVersion": "2024.3.1015",
+  "toVersion": "2024.4.1112",
+  "changes": [
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.FormTagHelper",
+      "tagName": "kendo-form",
+      "member": "Size",
+      "attributeName": "size",
+      "enumType": "Kendo.Mvc.UI.ComponentSize",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.CheckBoxBuilder",
+      "member": "Rounded",
+      "oldEnumType": "Kendo.Mvc.UI.BasicRounded",
+      "enumType": "Kendo.Mvc.UI.Rounded",
+      "autoFixable": true
+    }
+  ]
+}

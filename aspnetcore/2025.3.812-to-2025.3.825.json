@@ -1,0 +1,225 @@
+{
+  "fromVersion": "2025.3.812",
+  "toVersion": "2025.3.825",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
+      "tagName": "chat-messages-settings",
+      "member": "And",
+      "attributeName": "and",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
+      "tagName": "chat-messages-settings",
+      "member": "IsTyping",
+      "attributeName": "is-typing",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
+      "tagName": "chat-messages-settings",
+      "member": "AreTyping",
+      "attributeName": "are-typing",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
+      "tagName": "chat-messages-settings",
+      "member": "ToggleButton",
+      "attributeName": "toggle-button",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "OnActionClick",
+      "attributeName": "on-action-click",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "OnPost",
+      "newMember": "OnSendMessage",
+      "attributeName": "on-post",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "OnTypingEnd",
+      "newMember": "OnInput",
+      "attributeName": "on-typing-end",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "OnTypingStart",
+      "newMember": "OnInput",
+      "attributeName": "on-typing-start",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "OnToolClick",
+      "attributeName": "on-tool-click",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "User",
+      "attributeName": "user",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "Toolbar",
+      "attributeName": "toolbar",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatBuilder",
+      "member": "User",
+      "autoFixable": true
+    },
+    {
+      "changeType": "TypeRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatUserSettingsBuilder",
+      "autoFixable": true
+    },
+    {
+      "changeType": "TypeRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatToolbarSettingsBuilder",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatBuilder",
+      "member": "Toolbar",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatEventBuilder",
+      "member": "ActionClick",
+      "newMember": "SuggestionClick",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatEventBuilder",
+      "member": "Post",
+      "newMember": "SendMessage",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatEventBuilder",
+      "member": "TypingEnd",
+      "newMember": "Input",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatEventBuilder",
+      "member": "TypingStart",
+      "newMember": "Input",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatEventBuilder",
+      "member": "ToolClick",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatMessagesSettingsBuilder",
+      "member": "AreTyping",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatMessagesSettingsBuilder",
+      "member": "And",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatMessagesSettingsBuilder",
+      "member": "IsTyping",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatMessagesSettingsBuilder",
+      "member": "ToggleButton",
+      "autoFixable": true
+    },
+    {
+      "changeType": "TypeRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatUserSettingsBuilder",
+      "autoFixable": true
+    },
+    {
+      "changeType": "TypeRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatToolbarSettingsBuilder",
+      "autoFixable": true
+    },
+    {
+      "changeType": "TypeRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatUserSettingsTagHelper",
+      "autoFixable": true
+    },
+    {
+      "changeType": "TypeRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatToolbarSettingsTagHelper",
+      "autoFixable": true
+    }
+  ]
+}

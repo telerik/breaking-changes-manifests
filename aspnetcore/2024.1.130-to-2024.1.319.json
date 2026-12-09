@@ -1,0 +1,36 @@
+{
+  "fromVersion": "2024.1.130",
+  "toVersion": "2024.1.319",
+  "changes": [
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.TextAreaBuilder",
+      "member": "Resizable",
+      "newMember": "Resize",
+      "valueMap": {
+        "none": "TextAreaResize.None",
+        "both": "TextAreaResize.Both",
+        "horizontal": "TextAreaResize.Horizontal",
+        "vertical": "TextAreaResize.Vertical"
+      },
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "tagName": "kendo-textarea",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.TextAreaTagHelper",
+      "member": "Resizable",
+      "newMember": "Resize",
+      "attributeName": "resizable",
+      "valueMap": {
+        "none": "TextAreaResize.None",
+        "both": "TextAreaResize.Both",
+        "horizontal": "TextAreaResize.Horizontal",
+        "vertical": "TextAreaResize.Vertical"
+      },
+      "autoFixable": true
+    }
+  ]
+}
