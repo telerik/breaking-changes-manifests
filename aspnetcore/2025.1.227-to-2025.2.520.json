@@ -6,7 +6,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChartAxisDefaultsCrosshairTooltipBorderSettingsTagHelper",
-      "tagName": "chart-axis-defaults-crosshair-tooltip-border-settings",
+      "tagName": "border",
       "member": "DashType",
       "attributeName": "dash-type",
       "autoFixable": true
@@ -15,7 +15,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChartCategoryAxisCrosshairTooltipBorderSettingsTagHelper",
-      "tagName": "chart-category-axis-crosshair-tooltip-border-settings",
+      "tagName": "border",
       "member": "DashType",
       "attributeName": "dash-type",
       "autoFixable": true
@@ -24,7 +24,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChartValueAxisCrosshairTooltipBorderSettingsTagHelper",
-      "tagName": "chart-value-axis-crosshair-tooltip-border-settings",
+      "tagName": "border",
       "member": "DashType",
       "attributeName": "dash-type",
       "autoFixable": true
@@ -33,7 +33,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChartXAxisCrosshairTooltipBorderSettingsTagHelper",
-      "tagName": "chart-x-axis-crosshair-tooltip-border-settings",
+      "tagName": "border",
       "member": "DashType",
       "attributeName": "dash-type",
       "autoFixable": true
@@ -42,7 +42,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChartYAxisCrosshairTooltipBorderSettingsTagHelper",
-      "tagName": "chart-y-axis-crosshair-tooltip-border-settings",
+      "tagName": "border",
       "member": "DashType",
       "attributeName": "dash-type",
       "autoFixable": true
@@ -51,7 +51,7 @@
       "changeType": "EnumTypeChanged",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.GridPageableSettingsTagHelper",
-      "tagName": "grid-pageable-settings",
+      "tagName": "pageable",
       "member": "Position",
       "attributeName": "position",
       "oldEnumType": "Kendo.Mvc.UI.GridPagerPosition",
@@ -62,7 +62,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.PagerMessagesSettingsTagHelper",
-      "tagName": "pager-messages-settings",
+      "tagName": "messages",
       "member": "NumbersSelectLabel",
       "attributeName": "numbers-select-label",
       "autoFixable": true

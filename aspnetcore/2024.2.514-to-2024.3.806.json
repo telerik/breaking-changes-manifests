@@ -5,33 +5,6 @@
     {
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
-      "typeName": "Kendo.Mvc.TagHelpers.ChartSeriesTrendlineSettingsTagHelper",
-      "tagName": "chart-series-trendline-settings",
-      "member": "Order",
-      "attributeName": "order",
-      "autoFixable": true
-    },
-    {
-      "changeType": "MemberRemoved",
-      "surface": "TagHelper",
-      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsStringSettingsTagHelper",
-      "tagName": "grid-filterable-operators-string-settings",
-      "member": "IsNullOrEmpty",
-      "attributeName": "is-null-or-empty",
-      "autoFixable": true
-    },
-    {
-      "changeType": "MemberRemoved",
-      "surface": "TagHelper",
-      "typeName": "Kendo.Mvc.TagHelpers.GridFilterableOperatorsStringSettingsTagHelper",
-      "tagName": "grid-filterable-operators-string-settings",
-      "member": "IsNotNullOrEmpty",
-      "attributeName": "is-not-null-or-empty",
-      "autoFixable": true
-    },
-    {
-      "changeType": "MemberRemoved",
-      "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.GridTagHelper",
       "tagName": "kendo-grid",
       "member": "ResizableSettings",
@@ -51,27 +24,9 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.SchedulerEditableSettingsTagHelper",
-      "tagName": "scheduler-editable-settings",
+      "tagName": "editable",
       "member": "Window",
       "attributeName": "window",
-      "autoFixable": true
-    },
-    {
-      "changeType": "MemberRemoved",
-      "surface": "TagHelper",
-      "typeName": "Kendo.Mvc.TagHelpers.TimelineTagHelper",
-      "tagName": "kendo-timeline",
-      "member": "DataSubTitleField",
-      "attributeName": "data-sub-title-field",
-      "autoFixable": true
-    },
-    {
-      "changeType": "MemberRemoved",
-      "surface": "TagHelper",
-      "typeName": "Kendo.Mvc.TagHelpers.TreeMapTagHelper",
-      "tagName": "kendo-treemap",
-      "member": "DatasourceId",
-      "attributeName": "datasource-id",
       "autoFixable": true
     }
   ]

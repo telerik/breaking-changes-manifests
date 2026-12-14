@@ -6,7 +6,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
-      "tagName": "chat-messages-settings",
+      "tagName": "messages",
       "member": "And",
       "attributeName": "and",
       "autoFixable": true
@@ -15,7 +15,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
-      "tagName": "chat-messages-settings",
+      "tagName": "messages",
       "member": "IsTyping",
       "attributeName": "is-typing",
       "autoFixable": true
@@ -24,7 +24,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
-      "tagName": "chat-messages-settings",
+      "tagName": "messages",
       "member": "AreTyping",
       "attributeName": "are-typing",
       "autoFixable": true
@@ -33,17 +33,18 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChatMessagesSettingsTagHelper",
-      "tagName": "chat-messages-settings",
+      "tagName": "messages",
       "member": "ToggleButton",
       "attributeName": "toggle-button",
       "autoFixable": true
     },
     {
-      "changeType": "MemberRemoved",
+      "changeType": "MemberRenamed",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
       "tagName": "kendo-chat",
       "member": "OnActionClick",
+      "newMember": "OnSuggestionClick",
       "attributeName": "on-action-click",
       "autoFixable": true
     },

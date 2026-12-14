@@ -3,12 +3,23 @@
   "toVersion": "2026.1.415",
   "changes": [
     {
-      "changeType": "MemberRemoved",
+      "changeType": "EnumTypeChanged",
       "surface": "TagHelper",
-      "typeName": "Kendo.Mvc.TagHelpers.EditorTagHelper",
-      "tagName": "kendo-editor",
-      "member": "StyleSheets",
-      "attributeName": "style-sheets",
+      "typeName": "Kendo.Mvc.TagHelpers.ChatTagHelper",
+      "tagName": "kendo-chat",
+      "member": "MessageWidthMode",
+      "attributeName": "message-width-mode",
+      "oldEnumType": "Kendo.Mvc.UI.MessageWidthMode",
+      "enumType": "Kendo.Mvc.UI.ChatMessageWidth",
+      "autoFixable": true
+    },
+    {
+      "changeType": "EnumTypeChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ChatBuilder",
+      "member": "MessageWidthMode",
+      "oldEnumType": "Kendo.Mvc.UI.MessageWidthMode",
+      "enumType": "Kendo.Mvc.UI.ChatMessageWidth",
       "autoFixable": true
     }
   ]

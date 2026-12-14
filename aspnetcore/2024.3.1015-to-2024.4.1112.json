@@ -13,6 +13,16 @@
       "autoFixable": true
     },
     {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.FormTagHelper",
+      "tagName": "wizard-step-form",
+      "member": "Size",
+      "attributeName": "size",
+      "enumType": "Kendo.Mvc.UI.ComponentSize",
+      "autoFixable": true
+    },
+    {
       "changeType": "EnumTypeChanged",
       "surface": "HtmlHelper",
       "typeName": "Kendo.Mvc.UI.Fluent.CheckBoxBuilder",
