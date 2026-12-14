@@ -6,30 +6,30 @@
       "changeType": "MemberRenamed",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
-      "tagName": "grid-messages-commands-settings",
+      "tagName": "commands",
       "member": "Canceledit",
       "newMember": "CancelEdit",
-      "attributeName": "cancel-edit",
+      "attributeName": "canceledit",
       "autoFixable": true
     },
     {
       "changeType": "MemberRenamed",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
-      "tagName": "grid-messages-commands-settings",
+      "tagName": "commands",
       "member": "Columnchooser",
       "newMember": "ColumnChooser",
-      "attributeName": "column-chooser",
+      "attributeName": "columnchooser",
       "autoFixable": true
     },
     {
       "changeType": "MemberRenamed",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.GridMessagesCommandsSettingsTagHelper",
-      "tagName": "grid-messages-commands-settings",
+      "tagName": "commands",
       "member": "Selectall",
       "newMember": "SelectAll",
-      "attributeName": "select-all",
+      "attributeName": "selectall",
       "autoFixable": true
     },
     {

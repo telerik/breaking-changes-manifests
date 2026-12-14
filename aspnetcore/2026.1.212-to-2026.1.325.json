@@ -15,7 +15,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.EditorMessagesSettingsTagHelper",
-      "tagName": "editor-messages-settings",
+      "tagName": "messages",
       "member": "Style",
       "attributeName": "style",
       "autoFixable": true
@@ -24,7 +24,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.EditorMessagesSettingsTagHelper",
-      "tagName": "editor-messages-settings",
+      "tagName": "messages",
       "member": "FormatBlock",
       "attributeName": "format-block",
       "autoFixable": true
@@ -33,7 +33,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.OrgChartEditableSettingsTagHelper",
-      "tagName": "org-chart-editable-settings",
+      "tagName": "editable",
       "member": "Form",
       "attributeName": "form",
       "autoFixable": true
@@ -42,7 +42,7 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.TaskBoardEditableSettingsTagHelper",
-      "tagName": "task-board-editable-settings",
+      "tagName": "editable",
       "member": "Form",
       "attributeName": "form",
       "autoFixable": true
@@ -52,6 +52,15 @@
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.TextAreaTagHelper",
       "tagName": "kendo-textarea",
+      "member": "Cols",
+      "attributeName": "cols",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.TextAreaTagHelper",
+      "tagName": "textarea-editor",
       "member": "Cols",
       "attributeName": "cols",
       "autoFixable": true
@@ -79,7 +88,7 @@
       "member": "SuggestedActionsScrollable",
       "newMember": "SuggestedActionsLayoutMode",
       "valueMap": {
-        "true": "SuggestionsLayoutMode.Scrollable"
+        "true": "SuggestionsLayoutMode.Scroll"
       },
       "autoFixable": true
     },
@@ -90,7 +99,7 @@
       "member": "SuggestionsScrollable",
       "newMember": "SuggestionsLayoutMode",
       "valueMap": {
-        "true": "SuggestionsLayoutMode.Scrollable"
+        "true": "SuggestionsLayoutMode.Scroll"
       },
       "autoFixable": true
     },
@@ -103,7 +112,7 @@
       "newMember": "SuggestedActionsLayoutMode",
       "attributeName": "suggested-actions-scrollable",
       "valueMap": {
-        "true": "SuggestionsLayoutMode.Scrollable"
+        "true": "SuggestionsLayoutMode.Scroll"
       },
       "autoFixable": true
     },
@@ -116,7 +125,7 @@
       "newMember": "SuggestionsLayoutMode",
       "attributeName": "suggestions-scrollable",
       "valueMap": {
-        "true": "SuggestionsLayoutMode.Scrollable"
+        "true": "SuggestionsLayoutMode.Scroll"
       },
       "autoFixable": true
     }

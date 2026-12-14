@@ -31,6 +31,22 @@
         "vertical": "TextAreaResize.Vertical"
       },
       "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "tagName": "textarea-editor",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.TextAreaTagHelper",
+      "member": "Resizable",
+      "newMember": "Resize",
+      "attributeName": "resizable",
+      "valueMap": {
+        "none": "TextAreaResize.None",
+        "both": "TextAreaResize.Both",
+        "horizontal": "TextAreaResize.Horizontal",
+        "vertical": "TextAreaResize.Vertical"
+      },
+      "autoFixable": true
     }
   ]
 }

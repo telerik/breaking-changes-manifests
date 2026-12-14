@@ -59,7 +59,34 @@
       "changeType": "MemberRemoved",
       "surface": "TagHelper",
       "typeName": "Kendo.Mvc.TagHelpers.WindowTagHelper",
+      "tagName": "ai-assistant-window",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.WindowTagHelper",
+      "tagName": "editable-window",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.WindowTagHelper",
       "tagName": "kendo-window",
+      "member": "ThemeColor",
+      "attributeName": "theme-color",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.WindowTagHelper",
+      "tagName": "window",
       "member": "ThemeColor",
       "attributeName": "theme-color",
       "autoFixable": true
