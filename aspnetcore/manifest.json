@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "rules": [
     {
+      "fromVersion": "2026.4.1111",
+      "toVersion": "2026.4.1214",
+      "file": "2026.4.1111-to-2026.4.1214.json",
+      "commit": "097ca2ab7633e36d5caab130ed0db11247a750df",
+      "sha256": "5ea85eda99bd7561b7dc3b773c87fc71da8bf349ac1e5378e1c25c7785d04acd"
+    },
+    {
       "fromVersion": "2026.3.1015",
       "toVersion": "2026.4.1111",
       "file": "2026.3.1015-to-2026.4.1111.json",
@@ -26,8 +33,8 @@
       "fromVersion": "2026.1.415",
       "toVersion": "2026.2.520",
       "file": "2026.1.415-to-2026.2.520.json",
-      "commit": "74b356bb2b66327a41033649f0f977a1399242e1",
-      "sha256": "1010bc109e1beea9f8c8be4b34f4496db8f1f975f6c7f90542c8ff8a1df6136b"
+      "commit": "097ca2ab7633e36d5caab130ed0db11247a750df",
+      "sha256": "d909575e727e6d62a6ef94d18969ba45918852dbe253bf90de7f8e827418606c"
     },
     {
       "fromVersion": "2026.1.325",
