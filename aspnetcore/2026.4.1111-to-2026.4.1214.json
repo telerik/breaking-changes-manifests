@@ -1,0 +1,162 @@
+{
+  "fromVersion": "2026.4.1111",
+  "toVersion": "2026.4.1214",
+  "changes": [
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridMessagesBuilder",
+      "member": "GroupHeader",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.GridMessagesBuilder",
+      "member": "UngroupHeader",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ImageEditorMessagesToolbarSettingsTagHelper",
+      "tagName": "toolbar",
+      "member": "ZoomActualSize",
+      "attributeName": "zoom-actual-size",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberObsolete",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ImageEditorMessagesToolbarSettingsTagHelper",
+      "tagName": "toolbar",
+      "member": "ZoomFitToScreen",
+      "attributeName": "zoom-fit-to-screen",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.SchedulerBuilder",
+      "member": "RecurrenceRuleLabelTemplate",
+      "newMember": "RecurrenceSummaryTemplate",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.SchedulerBuilder",
+      "member": "RecurrenceRuleLabelTemplateHandler",
+      "newMember": "RecurrenceSummaryTemplateHandler",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.SchedulerBuilder",
+      "member": "RecurrenceRuleLabelTemplateId",
+      "newMember": "RecurrenceSummaryTemplateId",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.SchedulerBuilder",
+      "member": "RecurrenceRuleLabelTemplateView",
+      "newMember": "RecurrenceSummaryTemplateView",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.SchedulerTagHelper",
+      "tagName": "kendo-scheduler",
+      "member": "RecurrenceRuleLabelTemplate",
+      "newMember": "RecurrenceSummaryTemplate",
+      "attributeName": "recurrence-rule-label-template",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.SchedulerTagHelper",
+      "tagName": "kendo-scheduler",
+      "member": "RecurrenceRuleLabelTemplateHandler",
+      "newMember": "RecurrenceSummaryTemplateHandler",
+      "attributeName": "recurrence-rule-label-template-handler",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.SchedulerTagHelper",
+      "tagName": "kendo-scheduler",
+      "member": "RecurrenceRuleLabelTemplateId",
+      "newMember": "RecurrenceSummaryTemplateId",
+      "attributeName": "recurrence-rule-label-template-id",
+      "autoFixable": true
+    },
+    {
+      "changeType": "MemberRenamed",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.SchedulerTagHelper",
+      "tagName": "kendo-scheduler",
+      "member": "RecurrenceRuleLabelTemplateView",
+      "newMember": "RecurrenceSummaryTemplateView",
+      "attributeName": "recurrence-rule-label-template-view",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.MultiSelectTagHelper",
+      "tagName": "kendo-multiselect",
+      "member": "TagMode",
+      "attributeName": "tag-mode",
+      "enumType": "Kendo.Mvc.UI.MultiSelectTagMode",
+      "autoFixable": true
+    },
+    {
+      "changeType": "StringToEnum",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.MultiSelectTagHelper",
+      "tagName": "multiselect-editor",
+      "member": "TagMode",
+      "attributeName": "tag-mode",
+      "enumType": "Kendo.Mvc.UI.MultiSelectTagMode",
+      "autoFixable": true
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ImageEditorBuilder",
+      "member": "Height",
+      "autoFixable": false
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.Fluent.ImageEditorBuilder",
+      "member": "Width",
+      "autoFixable": false
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ImageEditorTagHelper",
+      "tagName": "kendo-imageeditor",
+      "member": "Height",
+      "attributeName": "height",
+      "autoFixable": false
+    },
+    {
+      "changeType": "SignatureChanged",
+      "surface": "TagHelper",
+      "typeName": "Kendo.Mvc.TagHelpers.ImageEditorTagHelper",
+      "tagName": "kendo-imageeditor",
+      "member": "Width",
+      "attributeName": "width",
+      "autoFixable": false
+    }
+  ]
+}

@@ -539,6 +539,15 @@
       "surface": "TagHelper",
       "attributeName": "theme-color",
       "valueTypeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.FloatingActionButtonThemeColor",
       "member": "Light",
       "autoFixable": true,
       "replacement": "Primary"
@@ -557,6 +566,15 @@
       "surface": "TagHelper",
       "attributeName": "theme-color",
       "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
       "member": "Light",
       "autoFixable": true,
       "replacement": "Primary"
@@ -567,6 +585,15 @@
       "attributeName": "theme-color",
       "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
       "member": "Dark",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Inherit",
       "autoFixable": true,
       "replacement": "Primary"
     },
@@ -629,6 +656,15 @@
       "surface": "TagHelper",
       "attributeName": "theme-color",
       "valueTypeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Inherit",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "TagHelper",
+      "attributeName": "theme-color",
+      "valueTypeName": "Kendo.Mvc.UI.ThemeColor",
       "member": "Light",
       "autoFixable": true,
       "replacement": "Primary"
@@ -675,6 +711,14 @@
       "attributeName": "theme-color",
       "valueTypeName": "Kendo.Mvc.UI.LoaderThemeColor",
       "member": "Inverse",
+      "autoFixable": true,
+      "replacement": "Primary"
+    },
+    {
+      "changeType": "MemberRemoved",
+      "surface": "HtmlHelper",
+      "typeName": "Kendo.Mvc.UI.ThemeColor",
+      "member": "Inherit",
       "autoFixable": true,
       "replacement": "Primary"
     }
